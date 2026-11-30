@@ -468,6 +468,2234 @@
     }
   },
   {
+    "id": "dc56beb5-82ea-5424-a84a-4ac5411f2277",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You create a calculated table with Ship Date = 'Date'. What happens to Ship Date when the Date table is refreshed?",
+      "options": {
+        "A": "Nothing; Ship Date keeps the rows it had when it was created",
+        "B": "It is recalculated so it stays synchronized with Date",
+        "C": "It is deleted and must be created again",
+        "D": "It becomes a DirectQuery table"
+      },
+      "correct": "B",
+      "explanation": "A calculated table that duplicates another is recalculated whenever its source refreshes. Its extra size and refresh time are the cost of letting users filter by a second date role."
+    }
+  },
+  {
+    "id": "1fdb6121-dcfd-5699-bbda-5f069270907e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does the argument in CALENDARAUTO(6) specify?",
+      "options": {
+        "A": "The number of years the table covers",
+        "B": "The first month of the financial year",
+        "C": "The number of columns to generate",
+        "D": "The last month of the financial year"
+      },
+      "correct": "D",
+      "explanation": "Passing 6 sets June as the year end; without the argument the year ends in December. CALENDARAUTO scans the model's date columns to find the range."
+    }
+  },
+  {
+    "id": "947a40c2-a762-5dd5-992a-e359a860ad0d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "The earliest date in a model is October 15, 2021, and the latest is June 15, 2022. Which dates does CALENDARAUTO(6) return?",
+      "options": {
+        "A": "July 1, 2021, to June 30, 2022",
+        "B": "October 15, 2021, to June 15, 2022",
+        "C": "January 1, 2021, to December 31, 2022",
+        "D": "October 1, 2021, to June 30, 2022"
+      },
+      "correct": "A",
+      "explanation": "CALENDARAUTO returns complete financial years that span the data, which marking a date table requires. With June as the year end, that is July 1 through June 30."
+    }
+  },
+  {
+    "id": "4ced151b-bf3c-52e5-8702-47d641d16d85",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Custom columns in Power Query are generally preferred over DAX calculated columns. When is a calculated column the recommended choice?",
+      "options": {
+        "A": "When the column only concatenates two text columns",
+        "B": "When the data source is a SQL database",
+        "C": "When the formula needs a DAX-only function such as RELATED, or depends on summarized model data",
+        "D": "When you want the smallest possible model size"
+      },
+      "correct": "C",
+      "explanation": "Power Query columns load more compactly, so calculated columns are reserved for DAX-only logic or for columns added to calculated tables. Simple concatenation can be done in Power Query."
+    }
+  },
+  {
+    "id": "7e859108-29d9-52dd-996d-856b914ba106",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does the RELATED function return?",
+      "options": {
+        "A": "A value from the one side of a relationship",
+        "B": "A table of values from the many side of a relationship",
+        "C": "A value from a table that has no relationship",
+        "D": "The relationship's cardinality"
+      },
+      "correct": "A",
+      "explanation": "RELATED works in row context to fetch a related value, such as a product's list price for each sale. RELATEDTABLE returns a table of rows from the many side."
+    }
+  },
+  {
+    "id": "4da8d835-729f-5d6c-87a5-1f00634f3051",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A calculated column needs a value from another table, but no relationship exists between the tables. Which function should you use?",
+      "options": {
+        "A": "RELATED",
+        "B": "RELATEDTABLE",
+        "C": "USERELATIONSHIP",
+        "D": "LOOKUPVALUE"
+      },
+      "correct": "D",
+      "explanation": "LOOKUPVALUE finds a value without a relationship. When a relationship exists, RELATED is preferred because it is usually faster."
+    }
+  },
+  {
+    "id": "cdc248f0-f599-56e9-a5ca-0aaf29c0156b",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why would a modeler set the default summarization of a Unit Price column to Average?",
+      "options": {
+        "A": "Average is the only summarization available for decimal columns",
+        "B": "Unit prices are rates, so adding them together gives a meaningless result",
+        "C": "It turns the column into an explicit measure",
+        "D": "It removes the sigma symbol from the Data pane"
+      },
+      "correct": "B",
+      "explanation": "Prices are non-additive, so Average is a sensible default. Report authors can still change it, which is a limit of implicit measures."
+    }
+  },
+  {
+    "id": "e9cf0e8c-429a-58f8-a139-5641f02bd1be",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A report author adds a text column to a visual. Which summarizations can they choose for it?",
+      "options": {
+        "A": "Sum, Average, and Median",
+        "B": "Earliest and Latest",
+        "C": "First, Last, Count, and Count (Distinct)",
+        "D": "None; text columns can't be summarized"
+      },
+      "correct": "C",
+      "explanation": "Non-numeric columns can still be summarized even without the sigma symbol. Earliest and Latest are the options for date columns."
+    }
+  },
+  {
+    "id": "92747558-4a84-5869-9654-fe662bd179db",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "An order can have several order lines in the Sales table. Which measure returns the number of orders?",
+      "options": {
+        "A": "COUNT(Sales[SalesOrderLineKey])",
+        "B": "COUNTROWS(Sales)",
+        "C": "SUM(Sales[Order Quantity])",
+        "D": "DISTINCTCOUNT('Sales Order'[Sales Order])"
+      },
+      "correct": "D",
+      "explanation": "The sales order number repeats for each line, so counting distinct values gives the order count. COUNT and COUNTROWS on Sales give the order line count."
+    }
+  },
+  {
+    "id": "1ff7ae38-bf4f-5cf5-854c-f84c51f3afb8",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is a compound measure?",
+      "options": {
+        "A": "A measure that references one or more other measures",
+        "B": "A measure that aggregates a single column",
+        "C": "A measure stored in a calculated table",
+        "D": "A measure created with Quick measures"
+      },
+      "correct": "A",
+      "explanation": "For example, Profit = [Revenue] - [Cost]. A simple measure aggregates a single column or table."
+    }
+  },
+  {
+    "id": "75c2fcd0-25cb-54ac-95db-0252134573ae",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "By default, how does RANKX order values and handle ties?",
+      "options": {
+        "A": "Ascending order, and ties share the next rank without skipping",
+        "B": "Ascending order, and ties are broken alphabetically",
+        "C": "Descending order, and the rank after a tie is skipped",
+        "D": "Descending order, and ties receive no rank"
+      },
+      "correct": "C",
+      "explanation": "Descending order ranks the highest value first. After two products tie for tenth, the next is twelfth unless you use dense ranking."
+    }
+  },
+  {
+    "id": "086799a8-4522-57a9-b4ec-6a83baf68098",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Two products tie for tenth place. Which RANKX argument makes the next product rank eleventh instead of twelfth?",
+      "options": {
+        "A": "SKIP",
+        "B": "DENSE",
+        "C": "ASC",
+        "D": "ALL"
+      },
+      "correct": "B",
+      "explanation": "The DENSE argument assigns the next rank after a tie without skipping numbers. ALL is used inside RANKX to rank across all products, not to change tie handling."
+    }
+  },
+  {
+    "id": "b67b1761-da83-575d-93e0-d58c450f444f",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Power BI internally converts SUM(Sales[Sales Amount]) to the equivalent SUMX expression, so both forms perform the same.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Single-column summarization functions such as SUM are shorthand for their X iterator equivalents. The two Revenue measures return the same result with the same performance."
+    }
+  },
+  {
+    "id": "36de9cbc-78f6-5074-888d-4b2714173d3f",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Calculated columns are evaluated using filter context at query time.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Calculated columns use row context and are evaluated at data refresh time. Measures are the ones evaluated in filter context at query time."
+    }
+  },
+  {
+    "id": "95280001-20ed-56be-ade7-980c3c891ab0",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? A measure can return a column directly, as in Amount = Sales[Sales Amount], without an aggregation function.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Measures can't reference a column directly; they must summarize it with a function such as SUM, even when only one row is in context."
+    }
+  },
+  {
+    "id": "4d04b2f2-dd26-5948-ba56-6e32cecded5f",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-1",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? A Quick measure generates a DAX formula that you can review after the measure is created. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Power BI generates the DAX expression, such as DIVIDE([Profit], [Revenue]) for a division Quick measure, and you can review it. This helps you learn DAX."
+    }
+  },
+  {
+    "id": "f16944be-16dd-57b8-9d09-902db2a9ca9d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A model has a Profit Amount calculated column in Sales, and a Profit measure that sums it. Revenue and Cost measures already exist. How should you optimize the model?",
+      "options": {
+        "A": "Convert the Profit measure into a second calculated column",
+        "B": "Add an index to the Profit Amount column",
+        "C": "Redefine Profit as [Revenue] - [Cost] and remove the calculated column",
+        "D": "Move the Profit measure to a different home table"
+      },
+      "correct": "C",
+      "explanation": "The compound measure gives the same result without storing a value per row, so the model gets smaller and refreshes faster. Another calculated column would make the model bigger."
+    }
+  },
+  {
+    "id": "a983f6d3-d57b-5faf-a7b1-4fc48e71f9ea",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "The Sales table has one row per order line. You need average revenue per sales order, not per line. Which measure fits?",
+      "options": {
+        "A": "AVERAGEX(Sales, Sales[Order Quantity] * Sales[Unit Price])",
+        "B": "AVERAGEX(VALUES('Sales Order'[Sales Order]), [Revenue])",
+        "C": "AVERAGE(Sales[Sales Amount])",
+        "D": "DIVIDE([Revenue], COUNTROWS(Sales))"
+      },
+      "correct": "B",
+      "explanation": "VALUES returns the unique orders in filter context, and AVERAGEX averages revenue per order. Iterating the Sales table directly averages per line instead."
+    }
+  },
+  {
+    "id": "77c26563-5eda-51f5-908b-88c353c4208d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A Product Quantity Rank measure shows 1 in the table's total row, which confuses users. How do you show BLANK in the total instead?",
+      "options": {
+        "A": "Change the RANKX order to ascending",
+        "B": "Remove the ALL function from the measure",
+        "C": "Use RANKX on the Sales table instead of the Product column",
+        "D": "Wrap the RANKX expression in IF(HASONEVALUE('Product'[Product]), ...)"
+      },
+      "correct": "D",
+      "explanation": "HASONEVALUE is true for each product row but not for the total, so the total returns BLANK. Changing the sort order doesn't affect the total."
+    }
+  },
+  {
+    "id": "a5e5ea35-e925-5aac-a52d-efb0ce0005cd",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Create DAX calculations in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "create-dax-calculations-in-semantic-models",
+      "level-2",
+      "order:10",
+      "module:dax-power-bi-create-calculations",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You need a Discount measure: for each sales row, order quantity times the difference between the product's list price (in the Product table) and the sale's unit price, summed. Which formula fits?",
+      "options": {
+        "A": "SUMX(Sales, Sales[Order Quantity] * (RELATED('Product'[List Price]) - Sales[Unit Price]))",
+        "B": "SUM(Sales[Order Quantity]) * (SUM('Product'[List Price]) - SUM(Sales[Unit Price]))",
+        "C": "SUMX('Product', 'Product'[List Price] - Sales[Unit Price])",
+        "D": "LOOKUPVALUE('Product'[List Price], Sales[Order Quantity])"
+      },
+      "correct": "A",
+      "explanation": "SUMX evaluates the expression for each sales row and RELATED fetches the list price from the one side. Multiplying sums of columns gives the wrong result."
+    }
+  },
+  {
+    "id": "cead99d9-b5a9-5846-8fe2-7db0d9272d53",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "In DAX calculations, what does time intelligence refer to?",
+      "options": {
+        "A": "Modifying the filter context for date filters",
+        "B": "Refreshing the model on a time-based schedule",
+        "C": "Storing time values to the millisecond",
+        "D": "Converting text columns to dates"
+      },
+      "correct": "A",
+      "explanation": "For example, YTD revenue for August changes the filter from August's dates to the first day of the year through August 31. Refresh schedules aren't time intelligence."
+    }
+  },
+  {
+    "id": "94270d9e-2d80-53fa-ba85-1290e392578d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which requirement must the date column of a marked date table meet?",
+      "options": {
+        "A": "It must start on January 1",
+        "B": "It must use the Text data type",
+        "C": "It must span full years with no missing dates and no BLANKs",
+        "D": "It must have a relationship to every table in the model"
+      },
+      "correct": "C",
+      "explanation": "The date column must also hold unique values and use the Date or Date/Time data type. It doesn't have to start on January 1, since financial years can end in other months."
+    }
+  },
+  {
+    "id": "aedb4ccd-9e72-5705-99f2-5ebd261ba098",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "In TOTALYTD([Revenue], 'Date'[Date], \"6-30\"), what does \"6-30\" represent?",
+      "options": {
+        "A": "The first date of the financial year",
+        "B": "The year-end date, June 30",
+        "C": "A filter that keeps only June data",
+        "D": "The number of months to accumulate"
+      },
+      "correct": "B",
+      "explanation": "The optional year_end_date argument is only needed when the year doesn't end on December 31. The function always needs an expression and the date column of a marked date table."
+    }
+  },
+  {
+    "id": "dec9fc24-b20b-51c2-b73e-adb0cdbe09c0",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is a limitation of the TOTALYTD function?",
+      "options": {
+        "A": "It can't be used with a marked date table",
+        "B": "It only works for calendar years ending December 31",
+        "C": "It returns a table instead of a value",
+        "D": "You can pass in only one filter expression"
+      },
+      "correct": "D",
+      "explanation": "When you need several filters, use CALCULATE and pass DATESYTD as one of its filter arguments. TOTALYTD does support non-calendar year ends through year_end_date."
+    }
+  },
+  {
+    "id": "caf04988-467f-5c24-b10f-dca1817cfc21",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which function returns a table of dates shifted forward or backward by a specified number of intervals from the dates in the current filter context?",
+      "options": {
+        "A": "DATESYTD",
+        "B": "LASTDATE",
+        "C": "DATEADD",
+        "D": "CALENDAR"
+      },
+      "correct": "C",
+      "explanation": "DATEADD shifts the dates in filter context by a number of intervals in either direction. DATESYTD returns year-to-date dates, and LASTDATE returns a single date."
+    }
+  },
+  {
+    "id": "ffd26dd1-332d-5109-bef7-1f7074c8fdfa",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Your financial months don't match calendar months, and you also report by week. Built-in time intelligence functions don't fit. What should you use?",
+      "options": {
+        "A": "CALCULATE with custom date filters",
+        "B": "TOTALMTD",
+        "C": "SAMEPERIODLASTYEAR",
+        "D": "The auto date/time feature"
+      },
+      "correct": "A",
+      "explanation": "Built-in functions work with standard years, quarters, and months, so irregular periods and weeks need custom filters. Auto date/time has limited values and can't be customized."
+    }
+  },
+  {
+    "id": "13834f57-faf7-5eaa-90fc-6b3ac47e3fca",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What happens when you pass BLANK as the start date to DATESBETWEEN?",
+      "options": {
+        "A": "The function returns an error",
+        "B": "It returns no dates",
+        "C": "It uses today's date",
+        "D": "It uses the first date in the date column"
+      },
+      "correct": "D",
+      "explanation": "Likewise, a BLANK end date uses the last date in the column. That is how a life-to-date range is built."
+    }
+  },
+  {
+    "id": "46877e7d-05f1-55ab-b332-85c5ba4b3889",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does DATESINPERIOD return?",
+      "options": {
+        "A": "The dates from the beginning of the year to the last date in filter context",
+        "B": "Dates that begin with a given start date and continue for a specified number of intervals",
+        "C": "The single last date in filter context",
+        "D": "The dates of the same period one year earlier"
+      },
+      "correct": "B",
+      "explanation": "DATESBETWEEN takes an explicit start and end date instead, and DATESYTD returns year-to-date dates."
+    }
+  },
+  {
+    "id": "a5afa498-3c89-5f34-a125-16a52756951f",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What do helper functions such as NEXTMONTH and PREVIOUSYEAR return?",
+      "options": {
+        "A": "A table of dates",
+        "B": "A single scalar value",
+        "C": "A Boolean value",
+        "D": "A text label for the period"
+      },
+      "correct": "A",
+      "explanation": "NEXTDAY, NEXTMONTH, PREVIOUSQUARTER, PREVIOUSYEAR, and similar helpers all return tables of dates that you can pass as filters to CALCULATE."
+    }
+  },
+  {
+    "id": "a4a5aa79-9224-5885-96ab-a93063512dc7",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What do FIRSTDATE and LASTDATE return?",
+      "options": {
+        "A": "The first and last date in the entire date table",
+        "B": "The first and last year in the model",
+        "C": "The first and last date in the current filter context for the specified date column",
+        "D": "The first and last date that has a non-BLANK result"
+      },
+      "correct": "C",
+      "explanation": "If August is in filter context, LASTDATE returns August 31. Finding the last date with a non-BLANK result is LASTNONBLANK's job."
+    }
+  },
+  {
+    "id": "30d78cc1-8f37-5e56-ba10-db92485f6d15",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How does LASTNONBLANK find the date it returns?",
+      "options": {
+        "A": "It reads the last row of the fact table",
+        "B": "It returns the maximum date in the date table",
+        "C": "It iterates the dates in ascending order and stops at the first BLANK",
+        "D": "It iterates the dates in descending chronological order and returns the first date whose expression isn't BLANK"
+      },
+      "correct": "D",
+      "explanation": "That is the last date with data. FIRSTNONBLANK iterates in ascending order instead."
+    }
+  },
+  {
+    "id": "b23614eb-675e-50ac-bd25-afc9659984b3",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why is the expression passed to LASTNONBLANK wrapped in CALCULATE, as in CALCULATE(SUM(Inventory[UnitsBalance]))?",
+      "options": {
+        "A": "CALCULATE makes the expression run faster than SUM alone",
+        "B": "LASTNONBLANK evaluates its expression in row context, and CALCULATE transitions it to filter context",
+        "C": "LASTNONBLANK only accepts measures created with Quick measures",
+        "D": "CALCULATE removes the date filter so all rows are summed"
+      },
+      "correct": "B",
+      "explanation": "Without context transition, the sum wouldn't be filtered to each date and the test would be wrong."
+    }
+  },
+  {
+    "id": "9240b7de-2968-5df1-bb38-5f3288dc1b2b",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Inventory stock levels can be meaningfully added across product categories, but adding them across dates gives a meaningless result.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Snapshot values such as stock levels or account balances are semi-additive: summing across products works, but adding yesterday's stock to today's doesn't. Measures enforce a single date, for example the last date in the period."
+    }
+  },
+  {
+    "id": "0132afe1-2b85-53e9-8595-86fcefbb6511",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? TOTALYTD returns a table of dates, so it must always be passed into the CALCULATE function.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "TOTALYTD evaluates an expression and returns a value, so it doesn't need CALCULATE. DATESYTD is the one that returns a table of dates for use as a CALCULATE filter."
+    }
+  },
+  {
+    "id": "f849dbd2-30ca-57d3-8fd8-f030de15f8bb",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Because Power BI stores dates as numbers, MIN('Date'[Date]) - 1 returns the day before the first date in filter context.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Dates are stored as numbers, so subtracting 1 shifts a date back a day. The New Customers measure uses this to count customers before the period starts."
+    }
+  },
+  {
+    "id": "0b0c4754-3c29-560b-aace-238dd160faee",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-1",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? DAX time intelligence functions work on any date column, even when the model has no date table and auto date/time is turned off. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Time intelligence functions need a marked date table, or the auto date/time feature. Without one they don't return correct results."
+    }
+  },
+  {
+    "id": "8eca839c-df81-5db7-b2ef-029cc25c4ecd",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You need a year-to-date revenue measure for a financial year that ends June 30, and it must apply two extra filters: Internet channel and Bikes category. What should you write?",
+      "options": {
+        "A": "TOTALYTD([Revenue], 'Date'[Date], 'Sales Order'[Channel] = \"Internet\", 'Product'[Category] = \"Bikes\", \"6-30\")",
+        "B": "SUM(Sales[Sales Amount]) filtered with a slicer",
+        "C": "TOTALQTD([Revenue], 'Date'[Date])",
+        "D": "CALCULATE([Revenue], DATESYTD('Date'[Date], \"6-30\"), 'Sales Order'[Channel] = \"Internet\", 'Product'[Category] = \"Bikes\")"
+      },
+      "correct": "D",
+      "explanation": "TOTALYTD accepts only one filter expression, so two extra filters call for CALCULATE with DATESYTD. A slicer would leave the filter up to the user."
+    }
+  },
+  {
+    "id": "d2c430f9-1936-55ac-a75e-665c2cbfa0e0",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You need to count new customers per month, where a customer is new in the month of their first purchase. You already have a Customers LTD variable that counts distinct customers from the start of time to the last date in filter context. What does the measure return?",
+      "options": {
+        "A": "Customers LTD minus the distinct customers counted from the start of time up to the day before the period",
+        "B": "Customers LTD divided by the number of days in the month",
+        "C": "Customers LTD for the same period last year",
+        "D": "The distinct count of customers in the current month only"
+      },
+      "correct": "A",
+      "explanation": "The second variable uses DATESBETWEEN with a BLANK start date and MIN('Date'[Date]) - 1 as the end date. The difference is the customers whose first purchase fell in the period."
+    }
+  },
+  {
+    "id": "be9c737a-bcbc-5a00-8a77-a7a4af642ea2",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A Stock on Hand measure uses LASTDATE('Date'[Date]) and returns BLANK for June 2020, because the last snapshot was loaded on June 15. How should you fix it?",
+      "options": {
+        "A": "Change the measure to sum UnitsBalance over every date in the month",
+        "B": "Remove June 2020 from the date table",
+        "C": "Replace LASTDATE with LASTNONBLANK so it uses the last date that has a balance",
+        "D": "Replace LASTDATE with FIRSTDATE"
+      },
+      "correct": "C",
+      "explanation": "LASTDATE returns June 30, which has no snapshot yet; LASTNONBLANK finds June 15. Summing every date in the month would add up balances, which is meaningless for snapshots."
+    }
+  },
+  {
+    "id": "209d434d-9238-554f-bb1b-7be3fb1f0eb2",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Use DAX time intelligence functions in semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "use-dax-time-intelligence-functions-in-semantic-models",
+      "level-2",
+      "order:11",
+      "module:dax-power-bi-time-intelligence",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A matrix shows monthly revenue, and you need a column with revenue for the same month of the previous year. Which measure fits?",
+      "options": {
+        "A": "TOTALYTD([Revenue], 'Date'[Date])",
+        "B": "CALCULATE([Revenue], SAMEPERIODLASTYEAR('Date'[Date]))",
+        "C": "CALCULATE([Revenue], NEXTYEAR('Date'[Date]))",
+        "D": "DIVIDE([Revenue], 12)"
+      },
+      "correct": "B",
+      "explanation": "SAMEPERIODLASTYEAR shifts the dates in filter context back one year, and CALCULATE evaluates revenue for them. NEXTYEAR looks forward, not back."
+    }
+  },
+  {
+    "id": "1f1dfb46-1a64-55ca-9f77-ded6883a5b9b",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Where is the DAX formula of a visual calculation stored?",
+      "options": {
+        "A": "In the semantic model, alongside its measures",
+        "B": "In a calculated table that Power BI creates",
+        "C": "In the Power Query query",
+        "D": "On the visual itself"
+      },
+      "correct": "D",
+      "explanation": "Visual calculations aren't stored in the model, so they can only refer to what's on the visual. That avoids the complexity of the model and filter context."
+    }
+  },
+  {
+    "id": "106020d6-2fe3-5418-a621-21246369cc4a",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do you start creating a visual calculation?",
+      "options": {
+        "A": "Select a visual, then select New calculation",
+        "B": "In Model view, select New measure",
+        "C": "In Power Query Editor, select Add Column",
+        "D": "In the Format pane, open the Values card"
+      },
+      "correct": "A",
+      "explanation": "The visual calculation window then opens. New measure creates a model measure, which is a different kind of calculation."
+    }
+  },
+  {
+    "id": "5c9169dc-b28c-54f0-9aae-20610d6170dd",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which three sections does the visual calculation window contain, from top to bottom?",
+      "options": {
+        "A": "The Data pane, the Filters pane, and the canvas",
+        "B": "The formula bar, the visual preview, and the Properties pane",
+        "C": "The visual preview, the formula bar, and the visual matrix",
+        "D": "The model diagram, the formula bar, and the visual matrix"
+      },
+      "correct": "C",
+      "explanation": "You type expressions in the formula bar, and the visual matrix shows the visual's data plus the results of your calculations as you add them."
+    }
+  },
+  {
+    "id": "f8012ef1-2ec0-5260-8ebf-d9425a34ef38",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "By default, how are most visual calculations evaluated?",
+      "options": {
+        "A": "Once for the whole semantic model at refresh time",
+        "B": "Row by row in the visual matrix, like a calculated column",
+        "C": "Only on the visual's total row",
+        "D": "Against every row of the underlying fact table"
+      },
+      "correct": "B",
+      "explanation": "For example, Profit subtracts cost from sales on each row of the visual matrix. Unlike a calculated column, it works on the visual's aggregated data, not on every row of the fact table."
+    }
+  },
+  {
+    "id": "ab0c068a-3426-574b-9662-48662c871890",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which function can't be used in a visual calculation?",
+      "options": {
+        "A": "IF",
+        "B": "DIVIDE",
+        "C": "RELATED",
+        "D": "RUNNINGSUM"
+      },
+      "correct": "C",
+      "explanation": "Visual calculations work within the visual matrix, so functions that rely on model relationships, such as RELATED, RELATEDTABLE, and USERELATIONSHIP, aren't available. RUNNINGSUM is one of the functions made for visual calculations."
+    }
+  },
+  {
+    "id": "ddd538b2-452c-5a13-8a1a-10b0b49cfaf3",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What can a visual calculation refer to?",
+      "options": {
+        "A": "Columns, measures, and other visual calculations on the visual",
+        "B": "Any table in the semantic model",
+        "C": "Hierarchies defined in Model view only",
+        "D": "Power Query parameters"
+      },
+      "correct": "A",
+      "explanation": "To use something from the model, you add it to the visual first."
+    }
+  },
+  {
+    "id": "1c7b7959-df7b-50ec-be40-41706097af5d",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which visual calculation template compares a value to a preceding value?",
+      "options": {
+        "A": "Running sum",
+        "B": "Average of children",
+        "C": "Moving average",
+        "D": "Versus previous"
+      },
+      "correct": "D",
+      "explanation": "Versus previous compares a value with a preceding value, and Versus next with a subsequent one. Running sum adds the current value to the preceding values."
+    }
+  },
+  {
+    "id": "02d6c7f7-5e61-55ac-91d3-2bb130cc6978",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which template calculates the percentage of a value relative to its parent?",
+      "options": {
+        "A": "Versus next",
+        "B": "Percent of parent",
+        "C": "Running sum",
+        "D": "Moving average"
+      },
+      "correct": "B",
+      "explanation": "It shows each value as a share of its parent in the hierarchy. Average of children averages the set of child values."
+    }
+  },
+  {
+    "id": "5fa251ff-ee81-5b04-8c53-19fe550f8730",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is the default value of the Axis parameter?",
+      "options": {
+        "A": "The first axis of the visual, which for many visuals is ROWS",
+        "B": "COLUMNS ROWS",
+        "C": "NONE",
+        "D": "HIGHESTPARENT"
+      },
+      "correct": "A",
+      "explanation": "With ROWS, the calculation runs row by row from top to bottom. NONE is the default for Reset, not Axis."
+    }
+  },
+  {
+    "id": "06c3b31c-19f3-5e4a-8757-6f75b75c8d3a",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How does a visual calculation traverse the visual matrix when Axis is set to COLUMNS ROWS?",
+      "options": {
+        "A": "Vertically from top to bottom only",
+        "B": "Vertically from top to bottom, continuing column by column from left to right",
+        "C": "Horizontally from left to right only",
+        "D": "Horizontally from left to right, continuing row by row from top to bottom"
+      },
+      "correct": "D",
+      "explanation": "ROWS COLUMNS is the reverse: down the rows, then on to the next column."
+    }
+  },
+  {
+    "id": "852b0546-52d5-5d4d-9060-eff563e227a5",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is the default value of the Reset parameter?",
+      "options": {
+        "A": "HIGHESTPARENT",
+        "B": "NONE",
+        "C": "LOWESTPARENT",
+        "D": "1"
+      },
+      "correct": "B",
+      "explanation": "With NONE the calculation never restarts while it traverses the visual matrix. HIGHESTPARENT, LOWESTPARENT, or a number set where it restarts."
+    }
+  },
+  {
+    "id": "198ed779-699c-5e0b-8783-f549b877bc18",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A visual's axis has three levels: Year, Quarter, and Month. Which level is LOWESTPARENT?",
+      "options": {
+        "A": "Month",
+        "B": "Year",
+        "C": "Quarter",
+        "D": "There is no parent on this axis"
+      },
+      "correct": "C",
+      "explanation": "On a Year > Quarter > Month axis, HIGHESTPARENT is Year and LOWESTPARENT is Quarter, the parent immediately above Month."
+    }
+  },
+  {
+    "id": "8f6c088b-aba5-5355-b24f-dfefeab9c64c",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Styling and theming that you apply to a visual also appear in the visual matrix in the visual calculation window.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "The visual matrix shows the data without any of the visual's styling or theming. The visual preview at the top shows the formatted visual."
+    }
+  },
+  {
+    "id": "66ae0b1d-410f-5086-ba39-cfebe91f37b7",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? A field hidden from a visual in visual calculation edit mode stays in the visual matrix, so visual calculations can still refer to it.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Hiding a field removes it from the rendered visual but not from the visual matrix, so calculations based on it keep working. Only include hidden fields that your calculations need."
+    }
+  },
+  {
+    "id": "1700a710-233b-5760-8bba-47569d0cbeff",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? When you could use either a new measure or a visual calculation, the visual calculation usually performs better because it works on aggregated data.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Visual calculations work on the aggregated data the visual already has, which often improves performance. They combine the simple context of calculated columns with the on-demand flexibility of measures."
+    }
+  },
+  {
+    "id": "1c8b33fb-49c2-51ba-bf5f-44857805b366",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-1",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? A visual calculation can refer to any column in the semantic model, even one that isn't on the visual. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "A visual calculation can only refer to data on the visual. If you need a model field, add it to the visual first, and hide it if it shouldn't be displayed."
+    }
+  },
+  {
+    "id": "8bdd61dd-7452-528f-8ee0-7516316664b8",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-2",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A matrix has Year, Quarter, and Month on its rows. You need a running sum of Sales Amount that starts again at zero for every year. Which visual calculation fits?",
+      "options": {
+        "A": "RUNNINGSUM([Sales Amount])",
+        "B": "RUNNINGSUM([Sales Amount], HIGHESTPARENT)",
+        "C": "RUNNINGSUM([Sales Amount], LOWESTPARENT)",
+        "D": "RUNNINGSUM([Sales Amount], COLUMNS)"
+      },
+      "correct": "B",
+      "explanation": "HIGHESTPARENT resets when the Year value changes. LOWESTPARENT would restart every quarter, and no Reset argument would never restart."
+    }
+  },
+  {
+    "id": "68305634-8086-5a55-9c16-1b8758e5f5e8",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-2",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A bar chart should show only Profit, a visual calculation based on Sales Amount and Total Product Cost. What should you do with those two fields?",
+      "options": {
+        "A": "Remove them from the visual; the calculation keeps their last values",
+        "B": "Delete them from the semantic model",
+        "C": "Move them into a tooltip page",
+        "D": "Hide them on the visual in visual calculation edit mode"
+      },
+      "correct": "D",
+      "explanation": "Hidden fields stay in the visual matrix, so Profit still works while only Profit is drawn. Removing the fields would break the calculation."
+    }
+  },
+  {
+    "id": "329028e1-e41d-5b6c-8a67-b9bef9864301",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-2",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A visual's axis has only one level, and you want a visual calculation to restart for each group defined by another field on the visual. Reset doesn't apply, because it expects several levels on the axis. What should you use?",
+      "options": {
+        "A": "Reset set to HIGHESTPARENT",
+        "B": "Axis set to ROWS COLUMNS",
+        "C": "PARTITIONBY",
+        "D": "USERELATIONSHIP"
+      },
+      "correct": "C",
+      "explanation": "Reset expects several levels on the axis. With only one level, PARTITIONBY defines the groups the calculation restarts for."
+    }
+  },
+  {
+    "id": "4f314e8c-6de1-5087-adbd-3ec9d21d1ad0",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Create visual calculations in Power BI Desktop",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "create-visual-calculations-in-power-bi-desktop",
+      "level-2",
+      "order:12",
+      "module:power-bi-visual-calculations",
+      "path:lp3",
+      "path:lp4",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A matrix shows Sales Amount and Total Product Cost by fiscal year. Which visual calculation follows the recommended style for Profit?",
+      "options": {
+        "A": "Profit = [Sales Amount] - [Total Product Cost]",
+        "B": "Profit = SUM([Sales Amount]) - SUM([Total Product Cost])",
+        "C": "Profit = SUMX(Sales, Sales[Sales Amount] - Sales[Total Product Cost])",
+        "D": "Profit = RELATED([Sales Amount]) - RELATED([Total Product Cost])"
+      },
+      "correct": "A",
+      "explanation": "The calculation is evaluated row by row, so no aggregation function is needed. Leaving out unnecessary aggregations makes visual calculations easy to tell apart from measures."
+    }
+  },
+  {
+    "id": "c0a21880-1fbb-525c-af3e-600758cab650",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Where do you open Performance analyzer in Power BI Desktop?",
+      "options": {
+        "A": "File > Options and settings > Diagnostics",
+        "B": "The Format pane of the selected visual",
+        "C": "The Optimize ribbon > Performance analyzer",
+        "D": "Model view > Properties pane"
+      },
+      "correct": "C",
+      "explanation": "The pane opens to the right of the report canvas, and you select Start recording to capture timings. In the service, it's under the View menu in edit mode."
+    }
+  },
+  {
+    "id": "0dd1dafd-aadb-5802-b911-db27cf6ef87a",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which Performance analyzer category is the most common bottleneck?",
+      "options": {
+        "A": "DAX query",
+        "B": "Visual display",
+        "C": "Direct query",
+        "D": "Other"
+      },
+      "correct": "A",
+      "explanation": "DAX query is the time for the visual to send its query to the model and get results back. If it dominates, look at the model or the measure."
+    }
+  },
+  {
+    "id": "89e3dfdd-b326-56fc-8c9e-5de564d95be0",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does the \"Other\" category in Performance analyzer measure?",
+      "options": {
+        "A": "Time to render the visual, including geocoding",
+        "B": "Time for queries sent to an external DirectQuery source",
+        "C": "Time spent refreshing the semantic model",
+        "D": "Background processing, such as waiting for other visuals, preparing queries, and network overhead"
+      },
+      "correct": "D",
+      "explanation": "Because most operations run one after another on a single UI thread, a visual can spend time waiting in a queue. Rendering time is Visual display."
+    }
+  },
+  {
+    "id": "62750617-0c3b-5762-92ae-f01224e31d59",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What should you do before every Performance analyzer test to get accurate results?",
+      "options": {
+        "A": "Publish the report to the Power BI service",
+        "B": "Clear the visual cache",
+        "C": "Turn off all relationships",
+        "D": "Delete the slowest visual"
+      },
+      "correct": "B",
+      "explanation": "Cached data can hide the real query execution time. Change one thing at a time and record baselines before and after."
+    }
+  },
+  {
+    "id": "cf311855-bcf5-533c-9111-cbbfc2ff1038",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "In Power BI Desktop, how do you get the exact DAX query a visual sends to the model?",
+      "options": {
+        "A": "Expand the visual in Performance analyzer and select Run in DAX query view or Copy query",
+        "B": "Open Power Query Editor and select View Native Query",
+        "C": "Right-click the visual and select Show as a table",
+        "D": "Export the visual's data to CSV"
+      },
+      "correct": "A",
+      "explanation": "You can then run the query, inspect its structure, and test changes. View Native Query is for Power Query folding, not visual queries."
+    }
+  },
+  {
+    "id": "30a5a502-f53c-5af7-83ee-fa5a1ccb8633",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What do Server Timings in DAX Studio show?",
+      "options": {
+        "A": "How long the visual takes to render on screen",
+        "B": "The size of each table and column",
+        "C": "Query time split into formula engine (FE) and storage engine (SE) time",
+        "D": "The refresh history of the semantic model"
+      },
+      "correct": "C",
+      "explanation": "DAX Studio is a free, open-source tool that also shows query plans and model metrics, which Performance analyzer and DAX query view don't expose."
+    }
+  },
+  {
+    "id": "e0c84ca2-780d-5e19-a2c4-4c03bcf43b27",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How does the VertiPaq engine encode a numeric column compared to a text column?",
+      "options": {
+        "A": "Numeric columns use hash encoding, which is less efficient than text",
+        "B": "Numeric columns use value encoding, which is more efficient than the hash encoding used for text",
+        "C": "Both use the same encoding, so data type doesn't matter",
+        "D": "Numeric columns aren't compressed at all"
+      },
+      "correct": "B",
+      "explanation": "That is why storing an order number such as \"SO123456\" as a number without its prefix can help."
+    }
+  },
+  {
+    "id": "de926c7c-79c8-58bf-931f-ebd2c8bbcea3",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What is it called when you stop importing columns that aren't used in relationships, measures, visuals, or security roles?",
+      "options": {
+        "A": "Horizontal filtering",
+        "B": "Query folding",
+        "C": "Bucketing",
+        "D": "Vertical filtering"
+      },
+      "correct": "D",
+      "explanation": "Removing columns is vertical filtering. Removing rows you don't need, such as old history, is horizontal filtering."
+    }
+  },
+  {
+    "id": "b00136c0-70a6-58ef-974b-36025e8f1777",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which measure is the more efficient way to count large orders?",
+      "options": {
+        "A": "COUNTROWS(FILTER(Sales, Sales[Amount] > 1000))",
+        "B": "SUMX(Sales, IF(Sales[Amount] > 1000, 1))",
+        "C": "CALCULATE(COUNTROWS(Sales), Sales[Amount] > 1000)",
+        "D": "COUNTX(FILTER(ALL(Sales), Sales[Amount] > 1000), Sales[Amount])"
+      },
+      "correct": "C",
+      "explanation": "A column predicate avoids iterating the whole table. COUNTROWS over FILTER on a large table is a known expensive pattern."
+    }
+  },
+  {
+    "id": "f029dfc8-2503-56c2-b2b3-30c2cf604a98",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does wrapping a filter in KEEPFILTERS inside CALCULATE do?",
+      "options": {
+        "A": "Adds the filter while preserving existing filter context instead of replacing it",
+        "B": "Removes every filter from the table",
+        "C": "Makes the filter iterate the table row by row",
+        "D": "Turns the filter into a calculated column"
+      },
+      "correct": "A",
+      "explanation": "For example, KEEPFILTERS(Sales[Channel] = \"Online\") respects existing slicer selections. Removing filters is what REMOVEFILTERS and ALL do."
+    }
+  },
+  {
+    "id": "5bfac99e-7e53-5861-b7dd-e8091f3dd34e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "In a user-defined aggregation design, which storage modes do the tables usually use?",
+      "options": {
+        "A": "Both tables use DirectQuery",
+        "B": "Both tables use Import",
+        "C": "The aggregation table uses DirectQuery and the detail table uses Import",
+        "D": "The aggregation table uses Import and the detail table uses DirectQuery"
+      },
+      "correct": "D",
+      "explanation": "Summary queries return from memory, and finer-grained queries fall through to the detail table. This requires a composite model with both tables related to the same dimensions."
+    }
+  },
+  {
+    "id": "65b30014-0aca-5d1d-a6f0-b21eaef0f415",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How many days of query data does the query log hold for automatic aggregations training?",
+      "options": {
+        "A": "One day",
+        "B": "Seven days",
+        "C": "30 days",
+        "D": "90 days"
+      },
+      "correct": "B",
+      "explanation": "Training evaluates the query log and creates in-memory aggregations, then adapts as query patterns change. Automatic aggregations need Premium, Premium Per User, or Fabric capacity."
+    }
+  },
+  {
+    "id": "8d385511-93f1-50c7-bb85-91eb7dcfcfb8",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Performance analyzer is also available in the Power BI service, by opening a report in edit mode and selecting View > Performance analyzer.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "The timing breakdown and copy query features work the same way as in Power BI Desktop."
+    }
+  },
+  {
+    "id": "bd6ce7b3-bd40-5896-92a3-d758f0c6662a",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? In the Power BI service, Performance analyzer has a Run in DAX query view button that opens the visual's query directly.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "The service has no Run in DAX query view button. You copy the query, select Open data model, and paste it into DAX query view in the web modeling experience."
+    }
+  },
+  {
+    "id": "2b06b8df-5f9a-5e34-b010-249c26ba5b1d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Aggregation tables should be visible to report authors so they can pick the right table for each visual.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Aggregation tables should be hidden. The query engine uses them automatically when a query matches their grain and function."
+    }
+  },
+  {
+    "id": "c1af1a32-537d-5dbd-b68f-9db1ce337e64",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-1",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Best Practice Analyzer checks a semantic model against more than 60 rules, and in Microsoft Fabric it runs from a notebook opened from the semantic model. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Best Practice Analyzer flags issues such as unused columns, high-cardinality keys, and inefficient DAX. Without Fabric, Tabular Editor runs the same rule set."
+    }
+  },
+  {
+    "id": "2ab560d0-f86d-5694-8df4-1b67c90f81d9",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "After clearing the cache, Performance analyzer shows four visuals loading in under 300 ms, while a Product detail table takes 4,800 ms, with 4,500 ms in DAX query. What is the next step?",
+      "options": {
+        "A": "Change the report theme",
+        "B": "Copy the Product detail table's query and analyze it in DAX query view or DAX Studio",
+        "C": "Add more visuals to spread the load",
+        "D": "Switch every table to DirectQuery"
+      },
+      "correct": "B",
+      "explanation": "That visual is the clear outlier, and its time is almost all DAX query time, which points to an expensive measure or too much data. Theme and visual count aren't the cause."
+    }
+  },
+  {
+    "id": "f4179c1f-a05b-5480-a6e4-65dea7257f19",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A Sales table has an OrderDateTime column stored to the millisecond, but reports only analyze sales by day. How do you reduce the model's size?",
+      "options": {
+        "A": "Hide the column in Model view",
+        "B": "Sort the column by another column",
+        "C": "Create a DAX calculated column that rounds the value",
+        "D": "Truncate the column to a date in Power Query before loading"
+      },
+      "correct": "D",
+      "explanation": "Going from millisecond datetime values to dates cuts the column's cardinality from millions of values to a few thousand. Hiding a column doesn't make it smaller, and Power Query columns compress better than DAX calculated columns."
+    }
+  },
+  {
+    "id": "8287eb28-1eb6-511d-be09-bffd69179cca",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A visual's DAX query runs quickly in DAX query view, but the visual is still slow on the report page. It shows a table with 50,000 rows. What is the likely fix?",
+      "options": {
+        "A": "Reduce the data the visual renders, for example with a Top N filter",
+        "B": "Rewrite the measure with variables",
+        "C": "Add more measures to the table visual",
+        "D": "Enable bidirectional filtering on all relationships"
+      },
+      "correct": "A",
+      "explanation": "A fast query with a slow visual points to rendering. More measures would make the visual's query heavier."
+    }
+  },
+  {
+    "id": "ecf524d9-19b5-5c27-acf7-6ea283f8bd14",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Optimize semantic model performance",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "optimize-semantic-model-performance",
+      "level-2",
+      "order:13",
+      "module:optimize-semantic-model-performance",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A DirectQuery fact table holds billions of rows, and most report queries summarize sales by month, region, and product category. Which approach speeds up those queries while still allowing detail queries?",
+      "options": {
+        "A": "Import the whole fact table into memory",
+        "B": "Remove the date table from the model",
+        "C": "Create a hidden Import aggregation table at that grain and map it in Manage aggregations",
+        "D": "Add a calculated column for each month"
+      },
+      "correct": "C",
+      "explanation": "Common summary queries return from the in-memory aggregation, and detail queries fall through to the DirectQuery table. Importing billions of rows is what the design avoids."
+    }
+  },
+  {
     "id": "670b8208-dd8d-5c45-bd67-fae37d9af25e",
     "type": "mcq",
     "domain": "manage-secure",
@@ -3525,6 +5753,1110 @@
       },
       "correct": "D",
       "explanation": "DirectQuery keeps the data in place for data sovereignty, and supported relational sources can enforce their own row-level security with single sign-on. Any option that imports the data copies it out of the premises."
+    }
+  },
+  {
+    "id": "739b7606-1ccc-537f-b381-72e9172264ad",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What do relationships between model tables do?",
+      "options": {
+        "A": "Copy columns from one table into another during refresh",
+        "B": "Propagate filters applied on one table to another table",
+        "C": "Merge two tables into one when the model is published",
+        "D": "Enforce referential integrity in the data source"
+      },
+      "correct": "B",
+      "explanation": "For example, filtering the Year column of the Date table filters the related Sales table, and propagation continues along any relationship path. Relationships don't copy or merge data."
+    }
+  },
+  {
+    "id": "4c15951c-656f-53c1-a3f8-94c6a1f04f04",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why is a one-to-one relationship considered less than ideal?",
+      "options": {
+        "A": "One-to-one relationships can't propagate filters",
+        "B": "One-to-one relationships are only supported in DirectQuery models",
+        "C": "Power BI deletes one-to-one relationships on every refresh",
+        "D": "Merging the queries in Power Query into a single table gives report authors a simpler model"
+      },
+      "correct": "D",
+      "explanation": "Merging reduces the number of model tables, so related fields such as Cost Price sit in one Product table. One-to-one relationships do work; they are just a less intuitive design."
+    }
+  },
+  {
+    "id": "6afbab1a-f664-5c62-b4ad-11f248c89e64",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A Target table stores values by product category, while the Product table stores one row per SKU. You relate the two tables on their Category columns. Which cardinality must the relationship use?",
+      "options": {
+        "A": "Many-to-many",
+        "B": "One-to-one",
+        "C": "One-to-many",
+        "D": "Many-to-one, with Product on the \"one\" side"
+      },
+      "correct": "A",
+      "explanation": "The Category column has many duplicates in the Product table and isn't unique in Target either, so neither side can be the \"one\" side. Many-to-many lets you relate a dimension to a fact table stored at a higher grain."
+    }
+  },
+  {
+    "id": "280dfc12-5606-552d-a1e2-70ed7d4ee9ae",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which cross filter direction options are available for a one-to-one relationship?",
+      "options": {
+        "A": "Single only",
+        "B": "Single to either table, or both",
+        "C": "Both",
+        "D": "None; one-to-one relationships don't filter"
+      },
+      "correct": "C",
+      "explanation": "A one-to-one relationship always filters in both directions. One-to-many relationships offer single or both, and many-to-many offer single to either table, or both."
+    }
+  },
+  {
+    "id": "136fde2c-eb1d-54fe-abd1-c2274af7ceb9",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How does the model diagram show an inactive relationship?",
+      "options": {
+        "A": "As a dotted line",
+        "B": "As a solid line",
+        "C": "As a line with arrows at both ends",
+        "D": "It isn't shown until you activate it"
+      },
+      "correct": "A",
+      "explanation": "Active relationships are solid lines and inactive ones are dotted. The arrows in the middle of the line show the cross filter direction, not whether it is active."
+    }
+  },
+  {
+    "id": "d769a0cf-3942-586e-aef1-b30135ce002b",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which DAX function makes an inactive relationship active during the evaluation of a calculation?",
+      "options": {
+        "A": "RELATED",
+        "B": "CROSSFILTER",
+        "C": "TREATAS",
+        "D": "USERELATIONSHIP"
+      },
+      "correct": "D",
+      "explanation": "Only one active filter path can exist between two tables, and other paths must be inactive until a calculation turns one on with USERELATIONSHIP. RELATED reads a value from the one side of an existing relationship."
+    }
+  },
+  {
+    "id": "d8e15fa5-7e25-561c-abba-3629f50f8948",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which table or column property helps Q&A and Copilot resolve requests that use alternative names?",
+      "options": {
+        "A": "Description",
+        "B": "Synonyms",
+        "C": "Display folder",
+        "D": "Data category"
+      },
+      "correct": "B",
+      "explanation": "Synonyms give alternative names so Q&A and Copilot can better resolve requests that generate visuals or DAX. A description appears when authors hover over a field in the Data pane."
+    }
+  },
+  {
+    "id": "10df3798-5b85-5b2b-87c7-bd1763d02b39",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "When you mark a table as a date table, what does Power BI Desktop check about the selected date column?",
+      "options": {
+        "A": "That it has a relationship to every fact table",
+        "B": "That it uses the Date/Time data type with a time portion",
+        "C": "That its values are unique, contain no BLANKs, and are contiguous",
+        "D": "That it was created with the CALENDARAUTO function"
+      },
+      "correct": "C",
+      "explanation": "Those validations make sure DAX time intelligence functions return correct results. The date table can come from the source, from Power Query, or from a DAX calculated table."
+    }
+  },
+  {
+    "id": "c30c2d33-7997-5ac8-9eab-110cb4e9605e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A Month column with values like \"2017 Aug\" lists months alphabetically in a slicer. How do you make it sort chronologically?",
+      "options": {
+        "A": "Set the column's Sort by Column property to a numeric MonthKey column, then hide MonthKey",
+        "B": "Change the column's data type to Date",
+        "C": "Set the column's Summarize by property to None",
+        "D": "Sort the slicer in descending order"
+      },
+      "correct": "A",
+      "explanation": "MonthKey (year × 100 + month) sorts chronologically, and hiding it keeps report authors from using it directly. Changing the Month text to a Date type would lose the label format."
+    }
+  },
+  {
+    "id": "5a0a19f5-3507-53c1-9b27-983b9c3d3a3e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A column stores links to product photos. Which data category lets a table, matrix, slicer, or multi-row card visual display the images?",
+      "options": {
+        "A": "Web URL",
+        "B": "Barcode",
+        "C": "Place",
+        "D": "Image URL"
+      },
+      "correct": "D",
+      "explanation": "Image URL tells Power BI the link points to an image, so supported visuals can render it. Web URL is for general web links, which a table or matrix can condense into a link icon."
+    }
+  },
+  {
+    "id": "51d8cd47-7e79-5fe3-9e2f-482858f23853",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do parameters appear in the Data pane?",
+      "options": {
+        "A": "With a sigma symbol (Σ)",
+        "B": "With a calculator icon",
+        "C": "With a question mark symbol (?)",
+        "D": "With a globe icon"
+      },
+      "correct": "C",
+      "explanation": "Parameters show a question mark, measures show a calculator icon, and summarizable numeric columns show a sigma symbol."
+    }
+  },
+  {
+    "id": "dba6abd6-4f29-582d-82ab-613639d59245",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does Power BI Desktop create when you add a numeric range parameter?",
+      "options": {
+        "A": "A Power Query parameter and a new query",
+        "B": "A disconnected calculated table and a measure that returns the selected value",
+        "C": "A new column in the fact table",
+        "D": "A hierarchy on the parameter values"
+      },
+      "correct": "B",
+      "explanation": "The calculated table holds the range of values and has no relationship to other tables. A slicer filters it, and measures use the selected value, for example a hypothetical exchange rate."
+    }
+  },
+  {
+    "id": "94bd382e-9c78-5589-b5ae-b29ac3d3caac",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? If you change a column's data type in Power BI Desktop, a step is appended to the Power Query query to change it there.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "The Data type property is inherited from Power Query, so changing it in Power BI Desktop appends a step to the query. Renaming a column does the same."
+    }
+  },
+  {
+    "id": "514dfb15-417e-54c8-91f2-2aa9066aa55d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? A column's Format property controls how its values are stored in the model.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "The Data type property is about how values are stored. The Format property is about how values are presented in visuals, for example a fixed decimal number shown as currency."
+    }
+  },
+  {
+    "id": "230deddb-1cb3-5d8c-843a-d3a300f08e6f",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? A hierarchy can include levels based on columns from several different tables.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Hierarchy levels must be based on columns from the table that holds the hierarchy. For example, a Fiscal hierarchy on the Date table uses its Year, Quarter, and Month columns."
+    }
+  },
+  {
+    "id": "d9cc9c81-d9e5-51db-9fea-fcce8e78c213",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-1",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? If a model is queried with MDX, as it is with Analyze in Excel, you must create measures because report users can't summarize columns directly. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "MDX clients such as Analyze in Excel can't summarize columns the way Power BI visuals can, so the model needs measures for them to work with."
+    }
+  },
+  {
+    "id": "3649a365-ae78-57cb-946e-48bde3ea9d1d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-2",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Salespeople can cover several regions, and each region can have several salespeople. You add a SalespersonRegion bridging table between Salesperson and Region, but filters on Salesperson don't reach Sales through Region. What should you do?",
+      "options": {
+        "A": "Change every relationship in the model to many-to-many",
+        "B": "Merge the Salesperson and Region tables in Power Query",
+        "C": "Set the relationship between SalespersonRegion and Region to cross filter in both directions, and hide the bridging table",
+        "D": "Delete the bridging table and relate Salesperson directly to Region"
+      },
+      "correct": "C",
+      "explanation": "Filters then flow from Salesperson through the bridge to Region and on to Sales. The bridge should be hidden because report authors shouldn't use it directly."
+    }
+  },
+  {
+    "id": "bc12254f-8254-50d2-97fd-7b3dd3ee1a44",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-2",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "The Sales table has OrderDate and ShipDate columns. Report users need to filter by order date and by ship date at the same time in one visual. What is the best design?",
+      "options": {
+        "A": "Create Order Date and Ship Date tables, each with an active relationship to Sales",
+        "B": "Keep one Date table with an active and an inactive relationship to Sales",
+        "C": "Make both relationships to the Date table bidirectional",
+        "D": "Mark the Sales table as a date table"
+      },
+      "correct": "A",
+      "explanation": "Only one relationship between two tables can be active, so a single role-playing Date table can't filter by both dates at once. Two date tables each keep an active relationship."
+    }
+  },
+  {
+    "id": "af88e4ca-197e-5ed2-a5ee-44a56c79bd85",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-2",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Report consumers want to use a slicer to choose whether a bar chart groups by Category, Subcategory, Product, or Color. What should you create?",
+      "options": {
+        "A": "A numeric range parameter",
+        "B": "A hierarchy with all four columns",
+        "C": "Four bookmarks, one for each column",
+        "D": "A fields parameter that contains the four columns"
+      },
+      "correct": "D",
+      "explanation": "A fields parameter groups fields so a slicer selection decides which one the visual uses. A numeric range parameter is for what-if values, not field switching."
+    }
+  },
+  {
+    "id": "9159a138-0d5e-53f5-a366-bdde2692b518",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Configure a semantic model",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "configure-a-semantic-model",
+      "level-2",
+      "order:8",
+      "module:configure-semantic-model-power-bi",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Report authors keep setting the Unit Price column to Sum, which produces misleading results. How should you control how unit price is summarized?",
+      "options": {
+        "A": "Rename the column so it's harder to find",
+        "B": "Create a measure with the correct summarization and hide the column",
+        "C": "Set the column's Data category to Web URL",
+        "D": "Move the column into a display folder"
+      },
+      "correct": "B",
+      "explanation": "Setting Summarize by only sets a default that authors can change, so a measure plus a hidden column is how you control summarization. Renaming or moving the column doesn't stop misuse."
+    }
+  },
+  {
+    "id": "833c7e58-0c81-5917-aca5-eee4db5ec763",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which three types of model calculation can you add with DAX?",
+      "options": {
+        "A": "Queries, parameters, and dataflows",
+        "B": "Measures, hierarchies, and relationships",
+        "C": "Calculated tables, calculated columns, and measures",
+        "D": "Calculated columns, custom columns, and quick insights"
+      },
+      "correct": "C",
+      "explanation": "These are the three model calculation types. DAX can also define row-level security rules, but those aren't model calculations."
+    }
+  },
+  {
+    "id": "821c1c62-4049-537e-a4c7-453408dc6f7b",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which task can a DAX calculated table NOT do?",
+      "options": {
+        "A": "Connect to an external data source",
+        "B": "Duplicate an existing model table",
+        "C": "Create a date table with CALENDAR or CALENDARAUTO",
+        "D": "Hold the values of a numeric range parameter"
+      },
+      "correct": "A",
+      "explanation": "A calculated table can only duplicate or transform data already in the model, or generate a series such as dates. Connecting to external data is a Power Query task."
+    }
+  },
+  {
+    "id": "ea191fb2-5411-5ecd-9a68-ad8af1d47ddd",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "When is a calculated column in an Import table evaluated?",
+      "options": {
+        "A": "Every time a visual queries the model",
+        "B": "Only when a report page opens",
+        "C": "When the report is published",
+        "D": "When the semantic model is refreshed"
+      },
+      "correct": "D",
+      "explanation": "In an Import table, a calculated column is evaluated at refresh and stored, which adds to model size. In a DirectQuery table, the source database evaluates it when the table is queried."
+    }
+  },
+  {
+    "id": "cfff5ae1-98ea-5efb-8729-1c94a484d436",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "How do measures differ from calculated columns?",
+      "options": {
+        "A": "Measures are evaluated at refresh time and stored in the model",
+        "B": "Measures are evaluated at query time and their results are never stored",
+        "C": "Measures return a table, while calculated columns return a single value",
+        "D": "Measures can only be created in Power Query"
+      },
+      "correct": "B",
+      "explanation": "Measures summarize model data on demand, while calculated columns are evaluated row by row at refresh. Both must return a single value; only calculated tables return a table."
+    }
+  },
+  {
+    "id": "2054cf49-eba4-59a3-8cbc-920a3fc30386",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which model objects can a DAX formula reference?",
+      "options": {
+        "A": "Tables, columns, measures, and hierarchies",
+        "B": "Tables, columns, and measures",
+        "C": "Columns and hierarchy levels only",
+        "D": "Measures and Power Query steps"
+      },
+      "correct": "B",
+      "explanation": "A formula can't reference a hierarchy or hierarchy level, though it can reference the column a level is based on."
+    }
+  },
+  {
+    "id": "86c437da-02e0-563a-919a-5997903d5b9a",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Why must a reference to a table named Date be enclosed in single quotation marks?",
+      "options": {
+        "A": "Every table reference must always be quoted",
+        "B": "The table contains a date column",
+        "C": "Date is a DAX function name, so it is a reserved word",
+        "D": "Single quotation marks mark the table as a date table"
+      },
+      "correct": "C",
+      "explanation": "Quotation marks can be dropped only when a table name has no spaces and isn't a reserved word, as with a table named Airport."
+    }
+  },
+  {
+    "id": "d89d134f-c8fa-5396-8141-c58478061daa",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Revenue and Cost are measures, and Sales Amount is a column in the Sales table. Which formulas follow the recommended reference style?",
+      "options": {
+        "A": "Revenue = SUM([Sales Amount]) and Profit = Sales[Revenue] - Sales[Cost]",
+        "B": "Revenue = SUM('Sales Amount') and Profit = [Revenue] - [Cost]",
+        "C": "Revenue = SUM(Sales[Sales Amount]) and Profit = Sales[Revenue] - Sales[Cost]",
+        "D": "Revenue = SUM(Sales[Sales Amount]) and Profit = [Revenue] - [Cost]"
+      },
+      "correct": "D",
+      "explanation": "Always precede column references with the table name, and never precede measure references with one. Measures are model-level objects; their home table is only cosmetic."
+    }
+  },
+  {
+    "id": "8c92b7f5-055e-5cbf-a6ae-b08547ec97c1",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "In the Power BI Desktop formula bar, how do you enter a carriage return without committing the formula?",
+      "options": {
+        "A": "Shift+Enter",
+        "B": "Enter",
+        "C": "Ctrl+Z",
+        "D": "Tab"
+      },
+      "correct": "A",
+      "explanation": "Pressing Enter alone commits the formula. Line breaks between function arguments make long formulas easier to read and troubleshoot."
+    }
+  },
+  {
+    "id": "848c8008-5c43-5a0f-9f9c-8c60e51d2b0e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "What does IF(<logical_test>, <value_if_true>) return when the test is FALSE?",
+      "options": {
+        "A": "FALSE",
+        "B": "Zero",
+        "C": "An error",
+        "D": "BLANK"
+      },
+      "correct": "D",
+      "explanation": "When value_if_false isn't provided and the test is FALSE, IF returns BLANK. Optional arguments are shown in square brackets in the documentation."
+    }
+  },
+  {
+    "id": "ff9dff4c-9183-59bb-ba6c-3c7d369d7973",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "DIVIDE([Profit], [Revenue]) runs where Revenue is zero. No alternate result is passed in. What does it return?",
+      "options": {
+        "A": "Zero",
+        "B": "An error",
+        "C": "BLANK",
+        "D": "Infinity"
+      },
+      "correct": "C",
+      "explanation": "DIVIDE handles division by zero or BLANK and returns BLANK, or the alternate result if you pass one in. It is also better optimized than testing the denominator with IF."
+    }
+  },
+  {
+    "id": "706cef14-a887-5979-9467-1ae7990c2262",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which comparison operator does NOT treat BLANK as equal to zero?",
+      "options": {
+        "A": "== (strict equal to)",
+        "B": "= (equal to)",
+        "C": ">= (greater than or equal to)",
+        "D": "<> (not equal to)"
+      },
+      "correct": "A",
+      "explanation": "All other comparison operators treat BLANK as zero, an empty string, December 30, 1899, or FALSE. So [Revenue] = 0 is TRUE for zero or BLANK, while [Revenue] == 0 is TRUE only for zero."
+    }
+  },
+  {
+    "id": "520a8888-cedc-5ba6-bdf3-da2e314ead9a",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "Which operator concatenates two text values?",
+      "options": {
+        "A": "+",
+        "B": "&",
+        "C": "&&",
+        "D": "||"
+      },
+      "correct": "B",
+      "explanation": "The ampersand joins text, as in 'Product'[Model] & \"-\" & 'Product'[Color]. && is the logical AND operator and || is logical OR."
+    }
+  },
+  {
+    "id": "a568cbe1-ae49-5f6d-ba22-0b860591b92a",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Over 80 DAX functions also exist in Excel, because DAX was designed so that Excel users could become productive quickly.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "DAX came from the Power Pivot add-in for Excel 2010, and over 80 Excel functions such as IF, SUM, ROUND, and LEFT are available. Modeling functions such as iterators and time intelligence exist only in DAX."
+    }
+  },
+  {
+    "id": "95447905-aab2-572b-8935-f2fb04cbce25",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? In DAX, BLANK means the same as the number zero.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "BLANK represents the absence of a value, used for both database NULLs and blank Excel cells. Arithmetic treats it as zero, but that is a conversion, not the same value."
+    }
+  },
+  {
+    "id": "b0abf3f8-b516-532b-b0fa-2e43c177539e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? When the denominator is a constant value, the divide operator (/) is recommended over the DIVIDE function.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "A constant denominator can't be zero, so the / operator avoids DIVIDE's unnecessary test and performs better. Use DIVIDE when the denominator is an expression that could return zero or BLANK."
+    }
+  },
+  {
+    "id": "b3fdc15a-fb03-585c-a32c-ff964003f6e9",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-1",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "True or false? Whitespace in a DAX formula slows the calculation down, so keep formulas on one line. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Whitespace such as spaces, tabs, and carriage returns doesn't change the logic or hurt performance. Microsoft recommends formatting formulas generously to make them easier to read."
+    }
+  },
+  {
+    "id": "7f981371-79f7-5bd9-9c02-eb5772608989",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-2",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "This calculated column returns wrong amounts: Extended Amount = Sales[Order Quantity] Sales[Unit Price] 1 - [Unit Price Discount Pct] How do you fix it?",
+      "options": {
+        "A": "Replace the multiplication operators with the SUMX function",
+        "B": "Add parentheses: Sales[Order Quantity] Sales[Unit Price] (1 - [Unit Price Discount Pct])",
+        "C": "Use the strict equal to operator (==)",
+        "D": "Convert the column to a measure"
+      },
+      "correct": "B",
+      "explanation": "Multiplication has higher precedence than subtraction, so without parentheses the discount is subtracted after the multiplication. Parentheses force the subtraction first."
+    }
+  },
+  {
+    "id": "aa7dad17-d4d2-51bf-b4d6-b1a57f665d1b",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-2",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "A Revenue YoY % measure calls CALCULATE([Revenue], SAMEPERIODLASTYEAR('Date'[Date])) twice: once in the numerator and once in the denominator. How should you improve it?",
+      "options": {
+        "A": "Replace DIVIDE with the / operator",
+        "B": "Split it into two calculated columns",
+        "C": "Remove SAMEPERIODLASTYEAR and filter the visual instead",
+        "D": "Store the prior-year revenue in a variable with VAR, then refer to it twice in RETURN"
+      },
+      "correct": "D",
+      "explanation": "Variables are evaluated once, so the measure runs in about half the time and is easier to read and test. Replacing DIVIDE would lose its division-by-zero handling."
+    }
+  },
+  {
+    "id": "7550842b-8dc0-579c-ab8d-caf379f46aed",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-2",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "The sales manager wants to know how many different customers bought something, not how many purchases were made. Which function should the measure use?",
+      "options": {
+        "A": "DISTINCTCOUNT",
+        "B": "COUNT",
+        "C": "COUNTROWS",
+        "D": "SUM"
+      },
+      "correct": "A",
+      "explanation": "DISTINCTCOUNT counts unique values, so repeat customers are counted once. COUNT and COUNTROWS would count every purchase row."
+    }
+  },
+  {
+    "id": "95fac9bb-37cf-54db-9100-bd11f37f2fe0",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Write DAX formulas for semantic models",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "write-dax-formulas-for-semantic-models",
+      "level-2",
+      "order:9",
+      "module:dax-power-bi-write-formulas",
+      "path:lp3",
+      "primary-path:lp3"
+    ],
+    "content": {
+      "question": "You need a measure that returns revenue only for Australia and New Zealand, whatever other filters apply to the Country-Region column. Which formula fits?",
+      "options": {
+        "A": "ANZ Revenue = IF(Customer[Country-Region] = \"Australia\", [Revenue])",
+        "B": "ANZ Revenue = [Revenue] & \"Australia\" & \"New Zealand\"",
+        "C": "ANZ Revenue = CALCULATE([Revenue], Customer[Country-Region] IN {\"Australia\", \"New Zealand\"})",
+        "D": "ANZ Revenue = DIVIDE([Revenue], 2)"
+      },
+      "correct": "C",
+      "explanation": "CALCULATE applies the filter, and IN with a table constructor in braces creates an OR across both values. IF in a measure can't test a column value directly without an aggregation."
     }
   }
 ]

@@ -179,11 +179,11 @@ const MODULES: Record<string, ModuleInfo> = {
     primaryPath: 'lp3',
     idStem: 'PL-300_power-bi-visual-calculations', // study order 12
   },
-  'optimize-model-power-bi': {
-    title: 'Optimize a model for performance in Power BI',
+  'optimize-semantic-model-performance': {
+    title: 'Optimize semantic model performance',
     paths: ['lp3'],
     primaryPath: 'lp3',
-    idStem: 'PL-300_optimize-model-power-bi', // study order 13
+    idStem: 'PL-300_optimize-semantic-model-performance', // study order 13
   },
   // lp4 — Build Power BI visuals and reports
   'power-bi-effective-requirements': {
