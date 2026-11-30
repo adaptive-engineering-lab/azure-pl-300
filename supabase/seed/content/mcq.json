@@ -1870,5 +1870,1661 @@
       "correct": "A",
       "explanation": "The standalone experience, opened from the left navigation, can query any report, semantic model, or data agent the user has access to, and an administrator must enable it separately. The Copilot pane is limited to the open report."
     }
+  },
+  {
+    "id": "ac0b2b6e-a084-5c2a-8e3d-8722bc8f5885",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Where should you store an Excel file so that changes to it are picked up by the Power BI semantic model, reports, and dashboards automatically?",
+      "options": {
+        "A": "On your local computer",
+        "B": "In OneDrive for Business",
+        "C": "Embedded inside the .pbix file",
+        "D": "In Power BI Mobile"
+      },
+      "correct": "B",
+      "explanation": "Power BI connects regularly to a file on OneDrive for Business and updates the semantic model, reports, and dashboards when it changes. A local file is copied into a new semantic model, so later changes to it are not reflected."
+    }
+  },
+  {
+    "id": "0d21e620-624f-555b-a2f0-1c9c8ad54bcf",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In the Navigator window, which button opens Power Query Editor so you can review and clean the data before it loads?",
+      "options": {
+        "A": "Load",
+        "B": "Refresh",
+        "C": "Transform Data",
+        "D": "Close & Apply"
+      },
+      "correct": "C",
+      "explanation": "Transform Data opens Power Query Editor, where you can remove rows and columns, fix errors, and shape the data first. Load sends the data into the model in its current state."
+    }
+  },
+  {
+    "id": "7c8e60f2-62db-5fb3-b1a1-9183af0c58d8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "When you connect to a SQL Server database, which data connectivity mode is selected by default?",
+      "options": {
+        "A": "DirectQuery",
+        "B": "Connect live",
+        "C": "Dual",
+        "D": "Import"
+      },
+      "correct": "D",
+      "explanation": "Import is the default and recommended connectivity mode in the SQL Server database dialog. DirectQuery is the alternative when you must not copy the data."
+    }
+  },
+  {
+    "id": "f231b0d1-85fa-58a2-b54b-9538374dac77",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Why should you avoid SELECT * when you import data with a SQL statement?",
+      "options": {
+        "A": "It imports columns you don't need, adding redundant data and hurting performance",
+        "B": "It prevents you from adding a WHERE clause",
+        "C": "Power BI can't import more than 50 columns from one statement",
+        "D": "It disables scheduled refresh for the semantic model"
+      },
+      "correct": "A",
+      "explanation": "Listing only the required columns keeps the semantic model lean. SELECT * can still be combined with a WHERE clause, so B is not the reason."
+    }
+  },
+  {
+    "id": "6befe681-1c7d-5ec2-856c-08cfcb1b6548",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Instead of writing a filtering SQL query directly in Power BI, what is the recommended practice?",
+      "options": {
+        "A": "Write the filter logic in a DAX measure",
+        "B": "Create a view in the database, which can take part in query folding",
+        "C": "Import the whole table and filter it with a slicer",
+        "D": "Export the table to CSV before importing it"
+      },
+      "correct": "B",
+      "explanation": "A view lives in the source database, and when Power BI uses it, Power Query can optimize retrieval through query folding. Filtering with a slicer after importing the whole table still loads all the rows."
+    }
+  },
+  {
+    "id": "e91e34b4-3ebf-5157-8145-6cda21797861",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Where in Power Query Editor do you create a parameter?",
+      "options": {
+        "A": "Model view > Properties pane",
+        "B": "The Format pane in report view",
+        "C": "Home > Manage parameters > New parameter",
+        "D": "File > Options and settings > Security"
+      },
+      "correct": "C",
+      "explanation": "Parameters are created in Power Query Editor, where you name them, choose a type, and set suggested values. The Properties pane in Model view is for table and column properties."
+    }
+  },
+  {
+    "id": "bd25e662-8b6b-5fea-9e0e-dfc968616ad5",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You import JSON documents from Azure Cosmos DB and the preview shows only Record values. How do you turn them into columns?",
+      "options": {
+        "A": "Change the column's data type to Text",
+        "B": "Use Group By on the column",
+        "C": "Pivot the column",
+        "D": "Select the expand button in the column header and choose the fields"
+      },
+      "correct": "D",
+      "explanation": "Cosmos DB documents arrive as Record values, and expanding the column turns the chosen fields into columns, optionally without the original column name as a prefix. Changing the type to Text would not split a record into fields."
+    }
+  },
+  {
+    "id": "c9a2e6db-b036-5f24-b2dc-52072dd995c7",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which languages can you use to query an Azure Analysis Services model directly?",
+      "options": {
+        "A": "T-SQL and KQL",
+        "B": "DAX and MDX",
+        "C": "M and Python",
+        "D": "SQL and SPARQL"
+      },
+      "correct": "B",
+      "explanation": "Analysis Services models can be queried with DAX or MDX rather than the T-SQL you would use against SQL Server. KQL is used for Azure Data Explorer and Eventhouse, not Analysis Services."
+    }
+  },
+  {
+    "id": "ccbe435b-2504-55b1-92df-c21f9a3a98fe",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What does choosing Connect live for Azure Analysis Services do?",
+      "options": {
+        "A": "Keeps the data and DAX calculations in Analysis Services instead of importing them into Power BI",
+        "B": "Copies the whole model into Power BI once a day",
+        "C": "Converts the model to DirectQuery against SQL Server",
+        "D": "Imports the measures but leaves the data behind"
+      },
+      "correct": "A",
+      "explanation": "Because the tabular model and DAX are compatible with Power BI, a live connection reuses them where they are, and reports update when the service refreshes. Import is the option that copies data into Power BI."
+    }
+  },
+  {
+    "id": "208be5c1-efe8-5fa6-9467-d5116528ef3a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What does query folding do?",
+      "options": {
+        "A": "Compresses the .pbix file before it is published",
+        "B": "Combines every query into a single table",
+        "C": "Translates Power Query steps into a native query so the data source does the work",
+        "D": "Caches query results inside Power BI Desktop"
+      },
+      "correct": "C",
+      "explanation": "Folding pushes transformations such as filters, renames, and groupings to the source server, which makes refreshes more efficient. It does not cache results in Power BI Desktop."
+    }
+  },
+  {
+    "id": "f72c943f-10cb-5e84-a03c-b9078c498c17",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In Applied Steps, View Native Query is greyed out for a step. What does that tell you?",
+      "options": {
+        "A": "The data source is offline",
+        "B": "The step contains an error",
+        "C": "You don't have permission to read the source",
+        "D": "Query folding isn't possible for that step"
+      },
+      "correct": "D",
+      "explanation": "When View Native Query isn't available, that step can't be folded, so you work backward through Applied Steps to find the last step that still folds. An error or offline source would show an error rather than a greyed-out option."
+    }
+  },
+  {
+    "id": "14be9c35-8fa6-5c80-990c-e451b189914b",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Power Query tool shows how long each step takes to run, so you can find bottlenecks while loading and transforming data?",
+      "options": {
+        "A": "Performance Analyzer",
+        "B": "Query diagnostics",
+        "C": "Column profile",
+        "D": "DAX query view"
+      },
+      "correct": "B",
+      "explanation": "Query diagnostics, under Tools in Power Query Editor, records how long steps take while you load, refresh, and transform data. Performance Analyzer measures report visuals, not Power Query steps."
+    }
+  },
+  {
+    "id": "581e90cb-b677-55b4-9fc0-3922bec38878",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? Importing a local Excel file creates a link, so later changes to the file appear in Power BI automatically.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "A local file is not linked: its data is copied into a new semantic model, so later changes to the file are not reflected. Use OneDrive for Business or SharePoint to keep the file and the model in sync."
+    }
+  },
+  {
+    "id": "8533d23d-356a-5bbe-972b-8d4906bd6ecd",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? DirectQuery doesn't keep a cached copy of the data, so reports always show the latest data from the source.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "DirectQuery queries the source each time instead of caching a copy, so you always see current data and meet requirements that forbid local copies. It also avoids loading very large tables into Power BI."
+    }
+  },
+  {
+    "id": "a46e4fd0-610e-57c6-98d1-6e6969a47a7e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? Adding an index column is a transformation that prevents query folding.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Adding an index column can't be expressed as a SELECT statement against the source, so query folding stops at that step. Filters, groupings, joins, and unions are the kinds of steps that can fold."
+    }
+  },
+  {
+    "id": "0735242a-c387-5546-86ca-f12382dd3df9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-1",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? When you use DirectQuery against a SQL database, pulling data from stored procedures or common table expressions (CTEs) is recommended for performance. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "For DirectQuery against SQL databases, avoid pulling data from stored procedures or CTEs. Native queries and processing as much as possible in the source give better performance."
+    }
+  },
+  {
+    "id": "2a445484-3c67-5fd2-9bda-ec6c8450adc9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-2",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Security policy forbids keeping local copies of the Sales department's data, and several of its tables are very large. Which storage mode should you use?",
+      "options": {
+        "A": "DirectQuery",
+        "B": "Import",
+        "C": "Import with an hourly scheduled refresh",
+        "D": "Copy the tables to Excel and import the workbook"
+      },
+      "correct": "A",
+      "explanation": "DirectQuery leaves the data in the source, which satisfies the no-local-copies rule and avoids loading very large tables. Any Import option, however often it refreshes, stores a copy in Power BI."
+    }
+  },
+  {
+    "id": "10812445-3571-5aea-b409-0b5f3c66a97d",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-2",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Importing a large SQL Server table fails with \"Timeout expired\". You need all of the table's columns. What is the best approach?",
+      "options": {
+        "A": "Switch the query to SELECT *",
+        "B": "Add more joins and aggregations to the SQL statement",
+        "C": "Pull the columns in two smaller queries and merge them back together in Power Query",
+        "D": "Change the table's storage mode to Dual"
+      },
+      "correct": "C",
+      "explanation": "A timeout means the query exceeded the source's limit, so smaller chunks combined in Power Query get all the columns without one heavy query. More joins and aggregations would make the query slower, not faster."
+    }
+  },
+  {
+    "id": "00ce5fec-87a4-574f-be13-b8a07bfb245a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-2",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Importing from an Excel workbook fails with \"We couldn't find any data formatted as a table\". How do you fix it?",
+      "options": {
+        "A": "Save the workbook as CSV and connect with the SQL Server connector",
+        "B": "Change the column data types in Power Query",
+        "C": "Turn on query folding for the query",
+        "D": "Select the data in Excel, format it as a table with Ctrl+T, and import again"
+      },
+      "correct": "D",
+      "explanation": "Power BI expects Excel data formatted as a table, and the first row usually becomes the column headers. Data types and query folding don't affect whether Power BI finds a table."
+    }
+  },
+  {
+    "id": "093bd23d-32b2-5404-9cc6-aed6f74b7c48",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Get data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "get-data-in-power-bi",
+      "level-2",
+      "order:5",
+      "module:get-data",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A report starts failing with \"Couldn't find file\" after the source CSV moves to a new folder. What should you do?",
+      "options": {
+        "A": "Update the file path in the Source step's settings or in Data source settings",
+        "B": "Rebuild the report from scratch",
+        "C": "Clear the data source permissions",
+        "D": "Delete the query and remove its visuals"
+      },
+      "correct": "A",
+      "explanation": "When a file moves, point the query at the new location; keep the same file structure so the model doesn't break. Rebuilding the report or deleting the query loses work unnecessarily."
+    }
+  },
+  {
+    "id": "615c560d-424d-5398-b69f-ecc0d822ab40",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "How do you open Power Query Editor from Power BI Desktop?",
+      "options": {
+        "A": "View > Advanced Editor",
+        "B": "Model view > Manage relationships",
+        "C": "The Format pane in report view",
+        "D": "Home > Transform data"
+      },
+      "correct": "D",
+      "explanation": "Transform data on the Home tab opens Power Query Editor. The Advanced Editor is inside Power Query Editor, so you need to be there first."
+    }
+  },
+  {
+    "id": "d65dd0b5-22df-55b5-917c-002348d8d9b8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A CSV file imports with its column names sitting in the first data row and headers named Column1, Column2, and so on. Which feature fixes this?",
+      "options": {
+        "A": "Use First Row as Headers",
+        "B": "Remove Top Rows",
+        "C": "Transpose",
+        "D": "Replace Values"
+      },
+      "correct": "A",
+      "explanation": "Power Query assumes every row is data, so when the source's first row holds column names you promote it to headers. Remove Top Rows would discard those names instead of using them."
+    }
+  },
+  {
+    "id": "5aaf5e2a-e535-5bd2-8d97-a67c6f47b9a9",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What happens to the original data source when you apply shaping steps in Power Query Editor?",
+      "options": {
+        "A": "The changes are written back to the source on the next refresh",
+        "B": "Nothing; Power Query only shapes its own view of the data",
+        "C": "The source table is locked while the steps run",
+        "D": "The rows you removed are deleted from the source"
+      },
+      "correct": "B",
+      "explanation": "Your steps are recorded and reapplied each time the query connects, but the original source stays unchanged. Power Query never writes your changes back to the source."
+    }
+  },
+  {
+    "id": "a27fa1e0-e5b7-5cec-b709-074b0c5a419a",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Why should you remove unnecessary columns as early as possible?",
+      "options": {
+        "A": "Power Query can't load more than 100 columns",
+        "B": "Removing columns later deletes relationships automatically",
+        "C": "It keeps the model focused and improves performance, especially before relationships are built",
+        "D": "A removed column can never be added back"
+      },
+      "correct": "C",
+      "explanation": "Columns you won't report on add no value, and removing them early is simplest. You can always add a column back later if requirements change."
+    }
+  },
+  {
+    "id": "a080b53c-11da-5e9b-aaac-676823baa4d7",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You have selected the columns you want to keep. Which command removes all the others?",
+      "options": {
+        "A": "Remove Duplicates",
+        "B": "Remove Top Rows",
+        "C": "Remove Columns",
+        "D": "Remove Other Columns"
+      },
+      "correct": "D",
+      "explanation": "Remove Other Columns keeps the selected columns and removes the rest. Remove Columns does the opposite, removing the columns you selected."
+    }
+  },
+  {
+    "id": "6a5cacb4-9563-5382-bf9b-92cada0d32bb",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A worksheet has a Month column and a separate sales column for each year (2018, 2019). You want three columns: Month, Year, and SalesAmount. Which transformation do you use on the year columns?",
+      "options": {
+        "A": "Unpivot",
+        "B": "Pivot Column",
+        "C": "Transpose",
+        "D": "Merge Queries"
+      },
+      "correct": "A",
+      "explanation": "Unpivoting the year columns turns them into Attribute and Value columns, which you rename Year and SalesAmount. That shape makes totals across years and later DAX measures straightforward."
+    }
+  },
+  {
+    "id": "21dca32a-d393-5b0e-bb12-cff80ab28e46",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which feature turns flat data into a table with an aggregate value, such as a count or sum, for each unique value in a column?",
+      "options": {
+        "A": "Unpivot Columns",
+        "B": "Pivot Column",
+        "C": "Remove Duplicates",
+        "D": "Append Queries"
+      },
+      "correct": "B",
+      "explanation": "Pivot Column creates a column for each unique value and aggregates another column with a function such as Count, Sum, or Average. Unpivot goes the other way, turning columns into rows."
+    }
+  },
+  {
+    "id": "d25af0c9-b0a0-5391-bb3d-f915f11045ab",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A Freight column contains nulls that mean \"no freight\". Why would you replace them with zero?",
+      "options": {
+        "A": "Null values break relationships between tables",
+        "B": "Power BI can't load null values",
+        "C": "So averages of the column calculate correctly",
+        "D": "To reduce the size of the .pbix file"
+      },
+      "correct": "C",
+      "explanation": "If null means zero but stays null, it is left out of the average, which inflates the result. Power BI can load nulls; the issue is how they affect calculations."
+    }
+  },
+  {
+    "id": "03e57792-d973-5d0e-8082-cc985b8f8c4e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "By default, how many rows does Power BI examine to detect column data types and build column profiles?",
+      "options": {
+        "A": "The first 100 rows",
+        "B": "The first 500 rows",
+        "C": "The first 1,000 rows",
+        "D": "Every row in the dataset"
+      },
+      "correct": "C",
+      "explanation": "Power BI scans the first 1,000 rows by default to detect data types, and column profiling uses the same sample. You can switch profiling to the entire data set from the status bar."
+    }
+  },
+  {
+    "id": "17566855-bd01-5e20-97c2-58ffd1f3a0e0",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What does appending queries do?",
+      "options": {
+        "A": "Adds the rows of one table to another",
+        "B": "Adds columns from another table, matched on a key column",
+        "C": "Removes duplicate rows from a table",
+        "D": "Replaces null values in every column"
+      },
+      "correct": "A",
+      "explanation": "Appending a 300-row table and a 100-row table gives 400 rows, so the columns should have matching names. Adding columns matched on a key is merging."
+    }
+  },
+  {
+    "id": "215a4ca3-8cb7-5f3c-8f0a-d7b01ac8104f",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which join kind returns all rows from the first table and only the matching rows from the second?",
+      "options": {
+        "A": "Inner",
+        "B": "Full outer",
+        "C": "Right anti",
+        "D": "Left outer"
+      },
+      "correct": "D",
+      "explanation": "A left outer join keeps every row from the first table and brings in only the matching rows from the second. An inner join keeps only the rows that match in both tables."
+    }
+  },
+  {
+    "id": "52f76ffa-6d49-535c-b9fd-e80f9de46dd6",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Data Preview option shows the percentage of values in each column that are valid, in error, and empty?",
+      "options": {
+        "A": "Column distribution",
+        "B": "Column quality",
+        "C": "Column profile",
+        "D": "Value distribution"
+      },
+      "correct": "B",
+      "explanation": "Column quality shows the share of valid, error, and empty values, and ideally 100 percent are valid. Column distribution shows how values are spread and how many are distinct and unique."
+    }
+  },
+  {
+    "id": "c7eada46-edf1-5f09-9827-7dd256746e30",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? In Power Query Editor you can select a single cell and type over its value, as you can in Excel.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Power Query doesn't let you edit one cell the way Excel does. To correct values you use features such as Replace Values, which apply to a whole column as a recorded step."
+    }
+  },
+  {
+    "id": "53459e09-b56b-539d-aa17-09606aa454a8",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? If an OrderDate column has the Text data type, time intelligence measures such as TOTALYTD fail until you change it to Date.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Time-based calculations require a column with the Date data type, so TOTALYTD returns an error on a Text column. An incorrect type also prevents date hierarchies and proper relationships."
+    }
+  },
+  {
+    "id": "0c430f42-bc5d-5298-bc32-66aacfc4f97f",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? Changing a column's data type in Power Query Editor is recorded as a Changed Type step that runs every time the data refreshes.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Every change in Power Query Editor is saved as a step, and the Changed Type step reruns on each refresh. It is best to set data types in Power Query Editor before loading."
+    }
+  },
+  {
+    "id": "01ca5624-06fd-5fbc-9c45-0eae234a619e",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-1",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? Reordering steps in the Advanced Editor is always safe, because each step is independent of the steps before it. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "M code runs top-down and later steps refer to earlier steps by name, so reordering can break those dependencies. The in statement usually returns the last step as the result."
+    }
+  },
+  {
+    "id": "49b29203-bfac-53fb-815a-5b30598d4134",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-2",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "You need one master contact list built from the Employees, Suppliers, and Customers tables, and you want to keep the original three queries unchanged. What should you do?",
+      "options": {
+        "A": "Merge the three queries with an inner join",
+        "B": "Append Suppliers and Customers into the Employees query",
+        "C": "Give each table the same column names, then use Append Queries as New",
+        "D": "Pivot the three tables on the name column"
+      },
+      "correct": "C",
+      "explanation": "Appending stacks the rows, and matching column names line them up in one consolidated table; As New leaves the originals untouched. Merging would add columns side by side, which is not a contact list."
+    }
+  },
+  {
+    "id": "8c9e0641-62c4-5047-ba5e-1fc90fc175fa",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-2",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "The Sales team wants each order and its detail lines in one table. The Orders and OrderDetails tables share an OrderID column. Which approach fits?",
+      "options": {
+        "A": "Merge the queries on OrderID",
+        "B": "Append the two queries",
+        "C": "Unpivot the OrderDetails columns",
+        "D": "Remove duplicates from OrderID"
+      },
+      "correct": "A",
+      "explanation": "Merging combines tables on a shared key column, like a SQL join, so each order gains its detail columns. Appending would stack orders and detail lines as separate rows."
+    }
+  },
+  {
+    "id": "c03d42e3-cfc9-5ec6-9ed9-aff6e2a59789",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-2",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A column profile shows a suspicious maximum in the Quantity column, but you know the profile only covered part of the table. How do you make sure the profile considers every row?",
+      "options": {
+        "A": "Remove the top rows of the table",
+        "B": "Change the column's data type to Text",
+        "C": "Use Replace Values on the column",
+        "D": "In the status bar, switch to column profiling based on the entire data set"
+      },
+      "correct": "D",
+      "explanation": "By default the profile only covers the first 1,000 rows, so outliers further down can be missed. Changing the data type or replacing values doesn't widen the sample."
+    }
+  },
+  {
+    "id": "14bbf454-11d0-5b9c-8e10-c1f46b847503",
+    "type": "mcq",
+    "domain": "prepare-data",
+    "topic": "Clean, transform, and load data in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "prepare-data",
+      "clean-transform-and-load-data-in-power-bi",
+      "level-2",
+      "order:6",
+      "module:clean-data-power-bi",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A query refers to a database name that has changed, and you're comfortable reading code. What is the quickest fix?",
+      "options": {
+        "A": "Delete the query and rebuild every step",
+        "B": "Edit the database name in the source step in the Advanced Editor, then select Done",
+        "C": "Use Replace Values on every column",
+        "D": "Change the table's storage mode"
+      },
+      "correct": "B",
+      "explanation": "Every step is M code, and a database name can be changed directly in the source step. Rebuilding the query repeats work the code change avoids."
+    }
+  },
+  {
+    "id": "c697cc02-ffef-5b3b-bde5-7fce3e1d4771",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In which order do the three phases of an analytic query run?",
+      "options": {
+        "A": "Group, filter, summarize",
+        "B": "Summarize, filter, group",
+        "C": "Filter, group, summarize",
+        "D": "Filter, summarize, group"
+      },
+      "correct": "C",
+      "explanation": "A query first narrows the data with filters, then divides it into groups, then summarizes each group to a single value. For example, a slicer filters to 2021, the chart groups by quarter, and the column heights summarize sales."
+    }
+  },
+  {
+    "id": "06a0b408-2106-54df-8183-8af7e963523e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In a star schema, which kind of table stores observations or events, such as sales orders or temperature readings?",
+      "options": {
+        "A": "Fact table",
+        "B": "Dimension table",
+        "C": "Bridge table",
+        "D": "Calculated table"
+      },
+      "correct": "A",
+      "explanation": "Fact tables store events or observations and contain dimension key columns plus numeric measure columns. Dimension tables describe the business entities, such as products and customers."
+    }
+  },
+  {
+    "id": "582170d4-a83b-5542-a6d0-c3a8d9c17492",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "In an analytic query, what do dimension table columns do?",
+      "options": {
+        "A": "They are summarized",
+        "B": "They filter or group",
+        "C": "They store the event values",
+        "D": "They set the storage mode"
+      },
+      "correct": "B",
+      "explanation": "Dimension columns slice and dice the data, while fact table columns are summarized. That split is why the star schema suits analytic queries."
+    }
+  },
+  {
+    "id": "fa7d7c3b-99c9-516b-bb05-67fe4b43e956",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which table storage mode lets Power BI either use cached data or pass the query through to the source, preferring the cache whenever possible?",
+      "options": {
+        "A": "Import",
+        "B": "DirectQuery",
+        "C": "Connect live",
+        "D": "Dual"
+      },
+      "correct": "D",
+      "explanation": "A Dual table can be queried from cache or passed through to the source, and Power BI picks the most efficient plan, favoring cached data. Import always uses the cache and DirectQuery always passes through."
+    }
+  },
+  {
+    "id": "fca5f523-da05-5b5c-9664-c2ed359626b7",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What determines whether a model's framework is import, DirectQuery, or composite?",
+      "options": {
+        "A": "The storage mode settings of its tables",
+        "B": "The license of the workspace it's published to",
+        "C": "The number of pages in its reports",
+        "D": "Whether its reports use slicers"
+      },
+      "correct": "A",
+      "explanation": "All-import tables make an import model, DirectQuery tables in one source group make a DirectQuery model, and more than one source group makes a composite model. The workspace license affects size and refresh limits, not the framework."
+    }
+  },
+  {
+    "id": "7494c147-0368-5edd-b93d-25dd2904cec3",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which storage mode does Power BI Desktop use by default when you get data?",
+      "options": {
+        "A": "DirectQuery",
+        "B": "Import",
+        "C": "Composite",
+        "D": "Dual"
+      },
+      "correct": "B",
+      "explanation": "Import offers the most options, the best query performance, and support for every data source type, so it is the default when you get data. DirectQuery is chosen deliberately for large or fast-changing sources."
+    }
+  },
+  {
+    "id": "8b371327-c038-5df7-b314-001a3e3fde20",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What is the size limit per dataset (semantic model) when you publish to a shared capacity?",
+      "options": {
+        "A": "100 MB",
+        "B": "500 MB",
+        "C": "1 GB",
+        "D": "10 GB"
+      },
+      "correct": "C",
+      "explanation": "A shared capacity allows 1 GB per dataset, and a refresh fails when the model exceeds it. Dedicated capacities can grow beyond 10 GB with the large dataset storage format."
+    }
+  },
+  {
+    "id": "2024f5db-4527-5ff5-a8f0-c17655311bc3",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which of these is a data reduction technique for import models?",
+      "options": {
+        "A": "Use calculated columns in the model instead of custom columns in Power Query",
+        "B": "Enable auto date/time",
+        "C": "Store numeric values as text",
+        "D": "Disable load for Power Query queries the model doesn't need"
+      },
+      "correct": "D",
+      "explanation": "Queries that only feed other queries don't need to be stored in the model, so disabling their load reduces its size. Calculated columns, auto date/time, and text-typed numbers all make the model larger, not smaller."
+    }
+  },
+  {
+    "id": "c5fc51ea-5902-5cb4-b025-c5ac0ea0b02e",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "How many times per day can a scheduled refresh run in a shared capacity?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "24",
+        "D": "48"
+      },
+      "correct": "A",
+      "explanation": "Scheduled refresh can run up to eight times a day in a shared capacity and up to 48 times in a dedicated capacity. If that latency is too high, consider DirectQuery, a hybrid table, or a real-time dataset."
+    }
+  },
+  {
+    "id": "2db7a8cc-ecd9-55a4-b03a-721b8ca5b5fa",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Which Power Query transformation can't be used in a DirectQuery model?",
+      "options": {
+        "A": "Filtering rows",
+        "B": "Unpivoting columns",
+        "C": "Renaming columns",
+        "D": "Removing columns"
+      },
+      "correct": "B",
+      "explanation": "In DirectQuery, Power Query steps must translate to native queries the source understands, so transformations such as pivot and unpivot aren't possible. Filtering, renaming, and removing columns translate easily."
+    }
+  },
+  {
+    "id": "3a9df778-b7ae-52af-835f-420dae76387c",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What makes a model a composite model?",
+      "options": {
+        "A": "It uses DAX measures",
+        "B": "It has more than five tables",
+        "C": "It has more than one source group",
+        "D": "It uses row-level security"
+      },
+      "correct": "C",
+      "explanation": "A source group is a set of tables that relate to one data source, and a model with more than one, typically import plus DirectQuery, is composite. Measures and RLS can exist in any framework."
+    }
+  },
+  {
+    "id": "276060ea-e581-598b-b1ae-bde020972140",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "What is a relationship between tables from different source groups called?",
+      "options": {
+        "A": "Active",
+        "B": "Inactive",
+        "C": "Bidirectional",
+        "D": "Limited"
+      },
+      "correct": "D",
+      "explanation": "A relationship that spans source groups, or one with many-to-many cardinality, has no guaranteed \"one\" side and is limited. Limited relationships can change how queries and calculations evaluate."
+    }
+  },
+  {
+    "id": "c5150c62-b68f-5a83-9d13-ca8e68dfcd6d",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? In Power BI Desktop you can convert an Import table to a DirectQuery table at any time.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "You can convert a DirectQuery table to an import table, but not an import table to DirectQuery. That is why the storage mode choice needs careful planning."
+    }
+  },
+  {
+    "id": "36d2f582-8345-58ba-a1e8-272dd6f57a17",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? Import models support all DAX and Power Query (M) functionality, including calculated tables.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Import models support every data source type, all DAX and M functionality, and calculated tables, and they deliver the best query performance. Their limits are model size and refresh frequency."
+    }
+  },
+  {
+    "id": "9d708c80-1fea-57d1-8710-704b82b3f445",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? The 1-GB dataset limit refers to the volume of data in the source system rather than the compressed size of the model.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "The 1-GB limit applies to the compressed size of the Power BI model, not the volume of data read from the source. Data reduction techniques shrink the compressed model."
+    }
+  },
+  {
+    "id": "0fa6eda6-fde7-5a49-a8fd-569d304f9aab",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-1",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "True or false? A hybrid table stores older data in import partitions and uses a DirectQuery partition for current data. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "With incremental refresh and the \"Get the latest data in real-time with DirectQuery\" option, Power BI adds a DirectQuery partition for the current period. Queries use the cache for older data and the source for current data."
+    }
+  },
+  {
+    "id": "54f7b279-2371-5456-9343-3fba86030052",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-2",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A data warehouse is far too large to import, and report users need to see near real-time data. Which model framework fits?",
+      "options": {
+        "A": "DirectQuery",
+        "B": "Import",
+        "C": "Import with a weekly scheduled refresh",
+        "D": "Export the warehouse to Excel and import the workbooks"
+      },
+      "correct": "A",
+      "explanation": "DirectQuery tables need no refresh and pass queries to the source, so they suit very large stores and near real-time requirements. Importing a whole warehouse is impractical, and a weekly refresh would leave data stale."
+    }
+  },
+  {
+    "id": "8a59c54a-4d9a-5c78-b665-6fa942403d8f",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-2",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A DirectQuery model has an import aggregation table for a large fact table, but slicers on dimension columns are still slow. Which storage mode should the related dimension tables use so higher-grain queries can be answered entirely from cache?",
+      "options": {
+        "A": "DirectQuery",
+        "B": "Dual",
+        "C": "Import in a separate model",
+        "D": "Hidden"
+      },
+      "correct": "B",
+      "explanation": "Setting related dimension tables to Dual lets Power BI answer higher-grain queries entirely from cached data when it uses an import aggregation table. Slicers and filter lists on those dimensions then render from cache as well."
+    }
+  },
+  {
+    "id": "9da8c884-e323-5b01-ad43-1fcdba8a785a",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-2",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "A business analyst wants to add measures and a small Excel table to a certified semantic model that IT owns, without copying the model. What should the analyst do?",
+      "options": {
+        "A": "Download the .pbix file and import all of its data again",
+        "B": "Ask IT for a CSV export of every table",
+        "C": "Connect to the semantic model with DirectQuery and extend it as a composite model",
+        "D": "Use Analyze in Excel"
+      },
+      "correct": "C",
+      "explanation": "Chaining to a remote model lets you add measures, calculated columns, and new import tables without copying it, which creates a composite model. Assess the impact of upstream changes, because they can break the chained model."
+    }
+  },
+  {
+    "id": "c7577389-2a61-5084-853d-b7fbb047bdc0",
+    "type": "mcq",
+    "domain": "model-data",
+    "topic": "Choose a Power BI model framework",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "model-data",
+      "choose-a-power-bi-model-framework",
+      "level-2",
+      "order:7",
+      "module:choose-power-bi-model-framework",
+      "path:lp2",
+      "primary-path:lp2"
+    ],
+    "content": {
+      "question": "Company policy says data can't leave the premises, and the on-premises SQL Server database already enforces row-level security. Which approach fits?",
+      "options": {
+        "A": "An import model with scheduled refresh",
+        "B": "Import the data into a dataflow first",
+        "C": "A composite model that imports every table",
+        "D": "A DirectQuery model connected to the on-premises source, letting the source enforce its RLS"
+      },
+      "correct": "D",
+      "explanation": "DirectQuery keeps the data in place for data sovereignty, and supported relational sources can enforce their own row-level security with single sign-on. Any option that imports the data copies it out of the premises."
+    }
   }
 ]
