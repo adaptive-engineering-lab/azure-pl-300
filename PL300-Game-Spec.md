@@ -101,7 +101,7 @@ reviewed by a human and committed to the seed bank before reaching users.
 
 | Concern | Choice |
 |---|---|
-| Hosting | Vercel project `azure-pl-300` (`vercel.json`: builds in `frontend/`, publishes `frontend/dist`); live at `azure-pl-300.vercel.app`, deploys on push to `main` |
+| Hosting | Vercel project `azure-pl-300` (`vercel.json`: builds in `frontend/`, publishes `frontend/dist`); live at `azure-pl-300-azure-over-lunch.vercel.app` (also `azure-pl-300.vercel.app`), deploys on push to `main` |
 | Database | Supabase project `PL-300` (`eu-west-1`) |
 | CI/CD | GitHub Actions — `data-layer.yml` (schema + seed) and `lighthouse.yml` (perf/a11y gate) |
 | Environment | `frontend/.env.local` and `tools/.env.local` locally; Vercel env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) in production and preview |
