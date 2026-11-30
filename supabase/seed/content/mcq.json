@@ -1585,7 +1585,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1614,7 +1613,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1643,7 +1641,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1672,7 +1669,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1701,7 +1697,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1730,7 +1725,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1759,7 +1753,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1788,7 +1781,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1817,7 +1809,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1846,7 +1837,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1875,7 +1865,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1904,7 +1893,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1933,7 +1921,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1960,7 +1947,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -1987,7 +1973,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -2014,7 +1999,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -2041,7 +2025,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -2070,7 +2053,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -2099,7 +2081,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -2128,7 +2109,6 @@
       "order:12",
       "module:power-bi-visual-calculations",
       "path:lp3",
-      "path:lp4",
       "primary-path:lp3"
     ],
     "content": {
@@ -2693,6 +2673,2214 @@
       },
       "correct": "C",
       "explanation": "Common summary queries return from the in-memory aggregation, and detail queries fall through to the DirectQuery table. Importing billions of rows is what the design avoids."
+    }
+  },
+  {
+    "id": "29bc0d9d-12dc-5e49-8459-69e27fd0a506",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What are the three broad report consumer audiences?",
+      "options": {
+        "A": "Developer, tester, and administrator",
+        "B": "Executive, analyst, and information worker",
+        "C": "Owner, member, and viewer",
+        "D": "Customer, supplier, and partner"
+      },
+      "correct": "B",
+      "explanation": "Identifying which of these audiences a report serves is one of the most important steps in report design. Owner, member, and viewer are permission roles, not audiences."
+    }
+  },
+  {
+    "id": "452d8588-970d-5581-a4b5-fa6ae17e125d",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which audience makes plans and decisions that usually have a medium-term or long-term focus?",
+      "options": {
+        "A": "Executive",
+        "B": "Analyst",
+        "C": "Information worker",
+        "D": "General audience"
+      },
+      "correct": "A",
+      "explanation": "Executives such as C-level leaders keep the business running and plan for the medium and long term. Analysts provide guidance on strategies and processes."
+    }
+  },
+  {
+    "id": "733b4b71-6e79-5401-8977-df65b2c0539b",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "An inventory manager uses up-to-date stock levels to make daily, process-driven decisions. Which audience are they?",
+      "options": {
+        "A": "Executive",
+        "B": "Analyst",
+        "C": "General audience",
+        "D": "Information worker"
+      },
+      "correct": "D",
+      "explanation": "Information workers use data to make operational decisions and take actions every day. An inventory manager who needs current stock levels is the module's example."
+    }
+  },
+  {
+    "id": "5595a38a-1a9b-5807-b3ca-3111dcbb38f5",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which report type do executives most commonly work with?",
+      "options": {
+        "A": "Operational",
+        "B": "Educational",
+        "C": "Dashboard",
+        "D": "Analytical"
+      },
+      "correct": "C",
+      "explanation": "Executives usually work with dashboards, analysts with analytical reports, and information workers with operational reports. General audiences might use educational reports."
+    }
+  },
+  {
+    "id": "500fea1e-83f1-5e3c-b7ee-0dda1b70d454",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which is the most common report type?",
+      "options": {
+        "A": "Analytical",
+        "B": "Dashboard",
+        "C": "Operational",
+        "D": "Educational"
+      },
+      "correct": "A",
+      "explanation": "Analytical reports serve many use cases and give a structured space for analysis, usually with many slicers and complex, interactive visuals."
+    }
+  },
+  {
+    "id": "69591357-80de-56f6-b159-b295593c9cd7",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which report type assumes the consumer is unfamiliar with the data, and is often used by journalists and governments to inform large audiences?",
+      "options": {
+        "A": "Operational",
+        "B": "Analytical",
+        "C": "Dashboard",
+        "D": "Educational"
+      },
+      "correct": "D",
+      "explanation": "Educational reports provide clear narrative and guidance, for example a vaccination rollout report that readers can filter by their home region."
+    }
+  },
+  {
+    "id": "80cc3c47-37c7-56f5-ac66-15c951b0548d",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What should an operational report do?",
+      "options": {
+        "A": "Add as many slicers and drill paths as possible",
+        "B": "Keep analytical features to a minimum and give a streamlined experience for daily work",
+        "C": "Show only high-level KPIs on a single page",
+        "D": "Provide long narrative text for unfamiliar readers"
+      },
+      "correct": "B",
+      "explanation": "Excessive clicking or an illogical flow hurts productivity in an operational report. Buttons can navigate within the report or start actions in external systems."
+    }
+  },
+  {
+    "id": "4cdb2096-5b8e-56d9-a8ae-a7d69f2e40f3",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "In report design, what does form factor describe?",
+      "options": {
+        "A": "The report theme and its colors",
+        "B": "The number of report pages",
+        "C": "The size of the hardware used to open reports, and the page orientation",
+        "D": "The input method that the device supports"
+      },
+      "correct": "C",
+      "explanation": "Large monitors suit landscape reports with many or complex visuals. Input method is a separate UI consideration."
+    }
+  },
+  {
+    "id": "c51f0b8e-ed13-5f15-8439-2eb58bfc1d1f",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "In which orientation do phones and tablets display content by default?",
+      "options": {
+        "A": "Portrait",
+        "B": "Landscape",
+        "C": "Whichever orientation the report author sets",
+        "D": "Square"
+      },
+      "correct": "A",
+      "explanation": "Mobile devices default to portrait, which is why a mobile view usually holds a subset of the full report's visuals."
+    }
+  },
+  {
+    "id": "028a3800-68ec-58d4-a884-1a880623b4a7",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What should a report theme include, at a minimum?",
+      "options": {
+        "A": "A bookmark for each page",
+        "B": "A brand mark or logo, a color palette, and text settings",
+        "C": "A custom visual from AppSource",
+        "D": "A dedicated page of slicers"
+      },
+      "correct": "B",
+      "explanation": "The palette should align with or complement the organization's branding and give enough contrast side by side. Text settings cover font, size, and color."
+    }
+  },
+  {
+    "id": "cc756518-f26a-53a0-8d29-de524fee608e",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Why should reports use images and themes stored in a central repository?",
+      "options": {
+        "A": "Power BI can't load images from a local computer",
+        "B": "It makes reports load faster on mobile devices",
+        "C": "It is required for row-level security",
+        "D": "Changes made in the repository automatically flow through to the reports"
+      },
+      "correct": "D",
+      "explanation": "Centrally stored images and themes make change management efficient, because you update one place."
+    }
+  },
+  {
+    "id": "1b8d5b2f-a794-5698-98d5-61e7d29df0db",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which kind of question does an analytical report help answer, beyond \"How are we doing?\"",
+      "options": {
+        "A": "\"What is the current stock level?\"",
+        "B": "\"Is the report printed correctly?\"",
+        "C": "\"Why did that happen?\" or \"What might happen next?\"",
+        "D": "\"Who has access to this workspace?\""
+      },
+      "correct": "C",
+      "explanation": "Analytical reports offer multiple pathways with drill-down, drillthrough, and tooltips to explore causes and outlooks. Current stock levels are an operational question."
+    }
+  },
+  {
+    "id": "b8770e72-6dc8-5c6d-ab34-178644afb0b8",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? Dashboards help answer performance-related questions such as \"How are we doing?\" or \"Are we there yet?\"",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "A dashboard's main goal is to monitor and interpret key facts as quickly as possible, often on a single page of focused, clearly labeled visuals."
+    }
+  },
+  {
+    "id": "5e509d54-8b7b-57c0-8acf-45c5a37ac65c",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? When you design for a smaller form factor, use more visuals, and make them smaller, so everything fits.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Smaller form factors call for fewer, less complex visuals, and the visuals should be large to make viewing and interaction easier."
+    }
+  },
+  {
+    "id": "08e99974-7392-503a-8d3d-9908a3f8c315",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? Data alerts on key values are set up in Power BI service dashboards.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Data alerts are one of the flexible data access options, alongside exporting data, the Q&A visual, and links to web pages, and they're configured on dashboards in the Power BI service."
+    }
+  },
+  {
+    "id": "977d6a97-70ea-5fee-bc71-ac95123a28c9",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-1",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? Design for accessibility only once you know that a report consumer has an accessibility need. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Design for accessibility from the outset, even if you don't know of any users with accessibility needs today. It affects form factor, input method, and style choices."
+    }
+  },
+  {
+    "id": "4e98d504-882f-55b0-a77f-19752b3f423a",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-2",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Warehouse staff need current stock levels, low-stock warnings, and a Submit Order button that creates a purchase order. Which report type fits?",
+      "options": {
+        "A": "Dashboard",
+        "B": "Educational",
+        "C": "Operational",
+        "D": "Analytical"
+      },
+      "correct": "C",
+      "explanation": "Operational reports monitor current data and help users act on it, with buttons such as Submit Order. A dashboard focuses on KPIs rather than actions."
+    }
+  },
+  {
+    "id": "f1f59871-ac7c-595c-93b3-e644d6fd7b25",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-2",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Some report consumers have low vision, and others navigate with a keyboard and screen reader. Which design choices support them?",
+      "options": {
+        "A": "Clear, large fonts and contrasting colors, plus alt text on visuals and a set tab order",
+        "B": "Small fonts so more visuals fit on the page",
+        "C": "Bright colors that are similar to each other",
+        "D": "Information conveyed only through hover tooltips"
+      },
+      "correct": "A",
+      "explanation": "Alt text supports screen readers and tab order supports keyboard navigation. Small fonts and low-contrast colors make reports harder to read."
+    }
+  },
+  {
+    "id": "767c573b-2f01-51cc-b829-1d2171f11437",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-2",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "The sales team wants an updated copy of a report delivered by email every Monday. Which feature fits?",
+      "options": {
+        "A": "Drillthrough",
+        "B": "A what-if parameter",
+        "C": "The Q&A visual",
+        "D": "A report subscription"
+      },
+      "correct": "D",
+      "explanation": "Subscriptions deliver the report as a document on a schedule, such as every Monday. Drillthrough and Q&A are for exploration, not delivery."
+    }
+  },
+  {
+    "id": "b83aaa7b-cc30-517f-a179-c932ac2a36ff",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Scope report design requirements",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "scope-report-design-requirements",
+      "level-2",
+      "order:14",
+      "module:power-bi-effective-requirements",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "A planner wants to move a slider to see how changes in demand would affect revenue. Which feature fits?",
+      "options": {
+        "A": "A report subscription",
+        "B": "A what-if parameter",
+        "C": "Export to CSV",
+        "D": "A drillthrough button"
+      },
+      "correct": "B",
+      "explanation": "A what-if parameter gives users an adjustable value, such as sales growth, that measures use to show the effect on revenue. Subscriptions and exports don't model scenarios."
+    }
+  },
+  {
+    "id": "68a57ce8-668e-5fd7-ac99-f93f2c5b6006",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "For an audience that reads left to right, where should you place the most important information on a report page?",
+      "options": {
+        "A": "In the center of the page",
+        "B": "In the lower-right corner",
+        "C": "In the upper-left corner",
+        "D": "In the lower-left corner"
+      },
+      "correct": "C",
+      "explanation": "Arrange objects from left to right and top to bottom. For right-to-left languages such as Arabic and Hebrew, use the upper-right corner instead."
+    }
+  },
+  {
+    "id": "228fb206-6ab0-5dce-b56a-c133e493c66b",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What does the rule of thirds propose for a report page layout?",
+      "options": {
+        "A": "Divide the page into an invisible grid of nine equal parts and place objects within its cells",
+        "B": "Use no more than three visuals per page",
+        "C": "Make one visual a third of the page and fill the rest with cards",
+        "D": "Use three colors at most"
+      },
+      "correct": "A",
+      "explanation": "Two horizontal and two vertical lines make the grid. It is a visual arts rule that gives layouts energy and order."
+    }
+  },
+  {
+    "id": "d4ff02e3-540e-5234-8d5b-90f4804caeb5",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "How does the golden ratio help with report layout?",
+      "options": {
+        "A": "It sets the page size to a fixed width and height",
+        "B": "It splits the page into two identical halves for symmetrical balance",
+        "C": "It decides how many slicers a page should have",
+        "D": "It produces asymmetrical balance: one large visual draws attention, supported by smaller visuals that add context"
+      },
+      "correct": "D",
+      "explanation": "The golden ratio is based on the Fibonacci sequence. Symmetrical balance spreads weight evenly across both halves instead."
+    }
+  },
+  {
+    "id": "06b62b56-c876-502f-9dd5-a46a6140ad68",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What are the four types of report elements?",
+      "options": {
+        "A": "Card, table, matrix, and slicer",
+        "B": "Text box, buttons, shapes, and image",
+        "C": "Bookmarks, tooltips, drillthrough, and filters",
+        "D": "Title, legend, axis, and data labels"
+      },
+      "correct": "B",
+      "explanation": "Elements add visual interest but don't use semantic model data, with the text box's dynamic values as the exception. Card, table, matrix, and slicer are visuals."
+    }
+  },
+  {
+    "id": "7f302cfb-5b37-51a7-8e72-2b0cb6075df5",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which element can embed dynamic values from the semantic model in its text?",
+      "options": {
+        "A": "Image",
+        "B": "Shape",
+        "C": "Text box",
+        "D": "Button"
+      },
+      "correct": "C",
+      "explanation": "A text box can embed dynamic values that are filtered with the page, which the Smart narrative visual also offers. You add a value by asking a question with Q&A."
+    }
+  },
+  {
+    "id": "36605d72-154e-5e22-a544-2cb78f8e71f9",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Where do custom visuals come from?",
+      "options": {
+        "A": "Microsoft AppSource, or an uploaded PBIVIZ file",
+        "B": "Only from Power Query",
+        "C": "They are created automatically from DAX measures",
+        "D": "Only from the Power BI admin portal"
+      },
+      "correct": "A",
+      "explanation": "Custom visuals extend the more than 30 core visuals built into Power BI."
+    }
+  },
+  {
+    "id": "e85af2ff-209c-514c-b681-f6923d6e49b6",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Sales aren't recorded in some months, and a line chart draws a straight line across the gaps. Which visual avoids suggesting a trend that doesn't exist?",
+      "options": {
+        "A": "Pie chart",
+        "B": "Ribbon chart",
+        "C": "Area chart",
+        "D": "Column chart"
+      },
+      "correct": "D",
+      "explanation": "A line chart connects the previous and next values across a gap, which can suggest a trend. Missing columns make the gaps obvious."
+    }
+  },
+  {
+    "id": "4d628ef6-18d4-5171-99e5-660a5271f34e",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What can't proportional visuals, such as a 100% Stacked Bar chart or a pie chart, show correctly?",
+      "options": {
+        "A": "More than three categories",
+        "B": "A mix of positive and negative values",
+        "C": "Values in tooltips",
+        "D": "Data from a single semantic model"
+      },
+      "correct": "B",
+      "explanation": "Proportional visuals show parts of a whole, so use them only when all values are positive or all are negative."
+    }
+  },
+  {
+    "id": "1bdceee8-ed20-5667-9dd3-bc9b6df5794a",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which three pieces of information do you need to configure a KPI visual?",
+      "options": {
+        "A": "A measurement to track, a goal, and a time series",
+        "B": "A category, a legend, and a tooltip",
+        "C": "A latitude, a longitude, and a size",
+        "D": "A minimum, a maximum, and a median"
+      },
+      "correct": "A",
+      "explanation": "For example, total sales against a target, by month. The KPI visual shows the value, the target, and the variance."
+    }
+  },
+  {
+    "id": "f26a6f9b-b368-5682-9ea2-c29478d89949",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You show sales by city for the whole United States, and the cities are widely spread out. Which visual gives the more useful result?",
+      "options": {
+        "A": "Filled map",
+        "B": "Pie chart",
+        "C": "Funnel chart",
+        "D": "Map, which shows a bubble for each city"
+      },
+      "correct": "D",
+      "explanation": "At city level across a whole country, a filled map can't show city sales well. At state level, a filled map's color shading works better."
+    }
+  },
+  {
+    "id": "2690ab57-bdf6-5256-9b50-caf1a40a6287",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What can a visual-level filter do that report-level and page-level filters can't?",
+      "options": {
+        "A": "Use the Advanced filter type",
+        "B": "Be locked so consumers can't change it",
+        "C": "Filter by using a measure",
+        "D": "Be hidden from report consumers"
+      },
+      "correct": "C",
+      "explanation": "A measure filter removes groups, such as stores with total sales under an amount. Advanced filters, locking, and hiding are available at every level."
+    }
+  },
+  {
+    "id": "cc57be58-63cf-54eb-a49b-90453c80cbb2",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "By default, which layout does a slicer use for a numeric field?",
+      "options": {
+        "A": "A list of values",
+        "B": "A numeric range \"between\" filter",
+        "C": "A dropdown list",
+        "D": "A relative date filter"
+      },
+      "correct": "B",
+      "explanation": "Text fields default to a list, and date fields to a date range with calendar controls. Numeric and date slicers have extra layouts because they hold continuous values."
+    }
+  },
+  {
+    "id": "ed56b993-2f16-524e-b180-4493b0a42445",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? A slicer applies a page-level filter that appears in the Filters pane.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "A slicer is a visual that propagates filters to other visuals on the page, or on other pages when synced. Filtering the whole page is only its default behavior; you can change it by editing visual interactions."
+    }
+  },
+  {
+    "id": "df933eb9-fb21-5a24-97c9-eea5ffb67287",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? A report can override the row-level security that its semantic model enforces.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "A report can't detect or override RLS. Take care with filters on RLS-filtered tables so that some users don't end up seeing no data."
+    }
+  },
+  {
+    "id": "998ada3d-5ec4-53f7-a324-472584981b7d",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? If you explicitly set a format option, such as entering a HEX color, it overrides the theme and isn't updated when you switch themes.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Explicit format settings override the theme, so limit them to exceptions. Export the theme as a JSON file to reuse it across reports."
+    }
+  },
+  {
+    "id": "ee30c3a2-4253-54e2-acdd-9ebb7a401f39",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-1",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? Dropdown slicers only query the semantic model when they're expanded, which can help a page render faster. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Dropdown slicers save page space and don't query the model until opened, so they can help the page render faster."
+    }
+  },
+  {
+    "id": "515f8cb7-8c13-54b9-b4ae-4468556b8efd",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-2",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "A bar chart should show only the 10 best-selling products. How do you configure that?",
+      "options": {
+        "A": "Add a product slicer and ask users to pick 10 products",
+        "B": "Add a Top N filter on the visual in the Filters pane",
+        "C": "Set the slicer to Single select",
+        "D": "Sort the bar chart in descending order"
+      },
+      "correct": "B",
+      "explanation": "Top N is a Filters pane filter type; you can't configure a Top N slicer. Sorting alone still shows every product."
+    }
+  },
+  {
+    "id": "e79e03ac-f733-5598-8bb7-9946eab5ae79",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-2",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Requirements call for many slicers, and they would crowd every page. Which design addresses this?",
+      "options": {
+        "A": "Delete the slicers and let users cross filter instead",
+        "B": "Put every slicer on every page at full size",
+        "C": "Replace the slicers with hidden page-level filters",
+        "D": "Create a Slicers page, sync its slicers to other pages and hide them there, and add a navigation button back to the Slicers page"
+      },
+      "correct": "D",
+      "explanation": "Users always change slicer settings in one place, and a button in a consistent location takes them back to it."
+    }
+  },
+  {
+    "id": "0546e423-772b-57d7-8ede-353d32dedb41",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-2",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Users filter a page by several product categories with a dropdown slicer, then complain that it reads \"Multiple selections\" and they can't see which categories are selected. There are only three categories. What is the best fix?",
+      "options": {
+        "A": "Change the slicer to a horizontal orientation at the top of the page so all categories and selections stay visible",
+        "B": "Move the filter into Filters on all pages",
+        "C": "Lock the slicer",
+        "D": "Set the slicer to Single select"
+      },
+      "correct": "A",
+      "explanation": "With only three values, a horizontal slicer shows every item and selection. Avoid horizontal slicers with many values, because users may miss the scroll bar."
+    }
+  },
+  {
+    "id": "b1d9905a-1fa3-5048-a7cb-85275be6e770",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Design Power BI reports",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "design-power-bi-reports",
+      "level-2",
+      "order:15",
+      "module:power-bi-effective-reports",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "A visual showing each store's share of sales across product categories must fit a wide but short space on the page. Which visual is easier to read there?",
+      "options": {
+        "A": "Pie chart",
+        "B": "100% Stacked Column chart",
+        "C": "100% Stacked Bar chart",
+        "D": "Filled map"
+      },
+      "correct": "C",
+      "explanation": "In a wide, short space, long bars are easier to compare than short columns. In a narrow, tall space, a 100% Stacked Column chart is more effective."
+    }
+  },
+  {
+    "id": "98b3422c-0ce1-50fd-91a1-6f8145f16170",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which four techniques can you use to show details in a report?",
+      "options": {
+        "A": "Themes, margins, alignment, and color",
+        "B": "Cards, gauges, KPIs, and maps",
+        "C": "Subscriptions, alerts, comments, and exports",
+        "D": "Drillable visuals, tooltips, drillthrough, and embedded paginated reports"
+      },
+      "correct": "D",
+      "explanation": "These support a guided experience that moves from high-level metrics to supporting visuals to details only when needed."
+    }
+  },
+  {
+    "id": "af5d863b-1d25-5333-b6ed-d8221191be0b",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Report consumers need to interact with the visuals that show the details. Why should you use a drillthrough page instead of a page tooltip?",
+      "options": {
+        "A": "Page tooltips can't receive filter context from the source visual",
+        "B": "Page tooltips don't support interactivity",
+        "C": "Page tooltips only work in Power BI Desktop",
+        "D": "Page tooltips can't display card visuals"
+      },
+      "correct": "B",
+      "explanation": "A page tooltip receives the source element's filter context and overlays a small page, but users can't interact with it. A drillthrough page lets them."
+    }
+  },
+  {
+    "id": "cad39c2f-77de-5b7f-81b4-736313d52f10",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "How many rows can a paginated report export to Excel while keeping its formatting?",
+      "options": {
+        "A": "30,000",
+        "B": "150,000",
+        "C": "Up to 1,000,000",
+        "D": "There is no limit"
+      },
+      "correct": "C",
+      "explanation": "Power BI reports are limited to 150,000 rows, while paginated reports can export up to 1,000,000 rows to Excel with their formatting. Enable the visual's toolbar so users can export."
+    }
+  },
+  {
+    "id": "1343117d-a563-5821-bc33-86b4a31e6cf4",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "When do the AI-based forecast and anomaly detection options become available on a visual?",
+      "options": {
+        "A": "When a time series (date field) is on the X-axis",
+        "B": "When the visual is a table or matrix",
+        "C": "When conditional formatting is applied",
+        "D": "When the report is published to a Premium workspace"
+      },
+      "correct": "A",
+      "explanation": "Power BI marks an anomaly with a shape, and selecting it opens the Anomalies pane with possible explanations."
+    }
+  },
+  {
+    "id": "ab520c08-7033-588e-a3f1-648ac86a9e59",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "A button is assigned the Drillthrough action. When is it enabled?",
+      "options": {
+        "A": "Always, as soon as the report opens",
+        "B": "Only in Power BI Desktop",
+        "C": "Only after the user creates a personal bookmark",
+        "D": "Only when the user is interacting with a visual that can drill through to the target page"
+      },
+      "correct": "D",
+      "explanation": "The button stays disabled until drillthrough is a valid action, then navigates and passes the relevant filters."
+    }
+  },
+  {
+    "id": "9b2af28d-9400-51cd-8131-97a2ef87b90a",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "A Page navigation action uses a measure to decide where to go. What must the measure return?",
+      "options": {
+        "A": "A page number",
+        "B": "A Boolean value",
+        "C": "A text value with the page name",
+        "D": "A table of page names"
+      },
+      "correct": "C",
+      "explanation": "A measure lets Power BI pick the page dynamically based on filter context. Web URL actions can use a measure the same way."
+    }
+  },
+  {
+    "id": "bce9bfff-7714-542e-aa65-19863364072f",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What does the Bookmark navigation action do?",
+      "options": {
+        "A": "Generates a set of buttons, one for each bookmark, and keeps them in sync as bookmarks are added or removed",
+        "B": "Applies a single bookmark",
+        "C": "Opens the Bookmarks pane for the user",
+        "D": "Deletes the user's personal bookmarks"
+      },
+      "correct": "A",
+      "explanation": "The Bookmark action is the one that applies a single bookmark."
+    }
+  },
+  {
+    "id": "35250b4c-2019-55c9-bda4-26adc6ad088b",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Why does the Apply all slicers action help performance?",
+      "options": {
+        "A": "It caches slicer values in the browser",
+        "B": "Users can make several slicer selections before any queries are sent to the model",
+        "C": "It converts slicers into page-level filters",
+        "D": "It hides slicers that aren't in use"
+      },
+      "correct": "B",
+      "explanation": "Clear all slicers resets every slicer on the page in a single selection."
+    }
+  },
+  {
+    "id": "e4efe8ae-4781-586f-ab72-484f8e23a9d0",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What does the Data state of a bookmark capture?",
+      "options": {
+        "A": "Which objects are visible or hidden",
+        "B": "Which page the bookmark navigates to",
+        "C": "Anything that affects the queries sent to the model, such as slicer selections, sort order, and drill depth",
+        "D": "The report theme"
+      },
+      "correct": "C",
+      "explanation": "Visibility is the Display state, and the destination page is the Current page state."
+    }
+  },
+  {
+    "id": "ca7715e1-fc9e-5328-9685-a23a3d2e5c9f",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What is the default scope of a new bookmark?",
+      "options": {
+        "A": "All visuals, including hidden ones",
+        "B": "Selected visuals only",
+        "C": "The visual that was last selected",
+        "D": "Slicers only"
+      },
+      "correct": "A",
+      "explanation": "Selected visuals scope targets only the visuals selected when the bookmark was last updated."
+    }
+  },
+  {
+    "id": "bad4ace1-ea47-50dd-abd4-6d62488399dd",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "There's no space between the top of a visual and the edge of the page. Where does Power BI show the visual header?",
+      "options": {
+        "A": "Above the page, in the ribbon",
+        "B": "In the upper-left corner, outside the visual",
+        "C": "It doesn't show the header at all",
+        "D": "In the lower-right corner of the visual"
+      },
+      "correct": "D",
+      "explanation": "Power BI prefers the upper right outside the object, then the lower right, then inside the upper right. Leave space above objects so headers appear consistently."
+    }
+  },
+  {
+    "id": "c9b24bda-92c3-590e-9362-19098253efef",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What does enabling the visual header tooltip icon add?",
+      "options": {
+        "A": "A drill-down arrow",
+        "B": "A Help (?) icon that shows a page tooltip or text you specify",
+        "C": "An export button",
+        "D": "A focus mode button"
+      },
+      "correct": "B",
+      "explanation": "It's useful for visual-specific guidance such as definitions, calculation logic, or data sources."
+    }
+  },
+  {
+    "id": "16342b3c-4d72-5741-9c71-011cddf7ac14",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? Hidden visuals on a report page still run their queries, so swapping visuals with bookmarks slows the page down.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Hidden visuals don't run queries, so swapping visuals with bookmarks gives flexibility without hurting performance."
+    }
+  },
+  {
+    "id": "fc810aa5-29ec-5150-8bc9-ac8be538c642",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? It's best to create bookmarks at the end of report development, after all report elements are added.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Creating bookmarks last avoids the complex, time-consuming work of updating them every time you add an element."
+    }
+  },
+  {
+    "id": "c546c98b-b5b2-5638-969c-90a60ee08140",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? When you disable visual headers with the report setting, they're also hidden while you edit the report.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Disabled visual headers are still visible while editing, but hidden from report consumers in reading view."
+    }
+  },
+  {
+    "id": "7bf115ff-d13d-53da-9102-45b6bbb1d392",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-1",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? When you publish a report that has a mobile layout, the web and mobile versions are published together. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "You publish as usual, and both layouts go together. Auto-create in the Page visuals pane can generate a starting mobile layout."
+    }
+  },
+  {
+    "id": "31bf46ce-fb2b-5568-a4f3-c973e154628b",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-2",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You want a Reset slicers button that sets three slicers back to their defaults without changing the drill state of a matrix on the same page. How should the bookmark be configured?",
+      "options": {
+        "A": "Capture the Data state, with Selected visuals scope targeting only the three slicers",
+        "B": "Capture the Display state, with All visuals scope",
+        "C": "Capture the Current page state only",
+        "D": "Capture the Data state, with All visuals scope"
+      },
+      "correct": "A",
+      "explanation": "Selected visuals scope stops the bookmark from overwriting the matrix's drill state. All visuals scope would reset everything on the page."
+    }
+  },
+  {
+    "id": "b59ba7a6-4670-5e71-8570-cd221a892f92",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-2",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Buttons should let users swap between a bar chart and a map while keeping their sorting and filters. How do you set up the two bookmarks?",
+      "options": {
+        "A": "Each bookmark captures the Data state only, with All visuals scope",
+        "B": "Use one bookmark that captures every state",
+        "C": "Each bookmark captures the Display state but not the Data state, with Selected visuals scope targeting the two visuals",
+        "D": "Create a drillthrough page for each visual"
+      },
+      "correct": "C",
+      "explanation": "Display state switches which visual is shown, and leaving out Data state preserves sorting and filters. One bookmark shows the chart; the other shows the map."
+    }
+  },
+  {
+    "id": "c5f68470-665f-5ba6-ba9c-263bbf97ec2c",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-2",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "A matrix highlights low stock using only red and green background colors. Some report consumers have low vision or color blindness. What should you change?",
+      "options": {
+        "A": "Use brighter shades of red and green",
+        "B": "Remove conditional formatting entirely",
+        "C": "Add an anomaly detection line",
+        "D": "Use icons that show status by shape as well as color"
+      },
+      "correct": "D",
+      "explanation": "Don't rely on color alone to highlight values, because some users can't tell colors apart. Brighter colors don't solve that."
+    }
+  },
+  {
+    "id": "7cf3616c-e136-5fef-a986-0f5164bcef7e",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Enhance Power BI report designs for the user experience",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "enhance-power-bi-report-designs-for-the-user-experience",
+      "level-2",
+      "order:16",
+      "module:power-bi-effective-user-experience",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Performance Analyzer shows a busy page is slow because of the number of visuals on it. What should you do?",
+      "options": {
+        "A": "Increase the page size so the visuals spread out",
+        "B": "Remove visuals that add no value, and move details into drillthrough pages and tooltips",
+        "C": "Add more slicers",
+        "D": "Turn off all visual headers"
+      },
+      "correct": "B",
+      "explanation": "Fewer visuals load faster, and reducing the fields in each visual helps too. A larger page with the same visuals can render even more slowly."
+    }
+  },
+  {
+    "id": "d7fde5e5-6146-5944-a7f9-2d06aa800a37",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You can right-click a field in a visual's well to apply quick statistical functions. Why is it better to write statistical measures in DAX yourself?",
+      "options": {
+        "A": "Quick functions aren't available for numeric fields",
+        "B": "To avoid performance issues",
+        "C": "Quick functions can't be used in reports that are published",
+        "D": "DAX measures are required for histograms"
+      },
+      "correct": "B",
+      "explanation": "Writing your own measure, such as AVERAGE(Sales[Order Qty]), gives a reusable calculation and avoids the performance cost of quick functions."
+    }
+  },
+  {
+    "id": "b49129a7-8ec2-5afc-a6cc-c7cf98306ec1",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "How do you represent a histogram and a bell curve in Power BI?",
+      "options": {
+        "A": "A histogram with a pie chart, and a bell curve with a line chart",
+        "B": "A histogram with a table, and a bell curve with a gauge",
+        "C": "A histogram with a scatter chart, and a bell curve with a treemap",
+        "D": "A histogram with a bar or column chart of binned values, and a bell curve with an area chart"
+      },
+      "correct": "D",
+      "explanation": "A histogram visualizes a single data point grouped into buckets, for example order quantities by order-size bins."
+    }
+  },
+  {
+    "id": "a521e81a-f5f6-51d4-90fa-31c932c93790",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "What does the TOPN DAX function return?",
+      "options": {
+        "A": "The top N rows of a specified table",
+        "B": "A single value for the highest-ranking item",
+        "C": "The rank of each row",
+        "D": "A Boolean that shows whether a row is in the top N"
+      },
+      "correct": "A",
+      "explanation": "Combined with SUMX, it can show how much the top 10 products contribute to total sales. A Top N filter or the Q&A visual can also find top items."
+    }
+  },
+  {
+    "id": "297244a0-31d6-521a-ab6d-e81cccfd916c",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which visual is best for identifying outliers?",
+      "options": {
+        "A": "Pie chart",
+        "B": "Card",
+        "C": "Scatter chart",
+        "D": "Funnel chart"
+      },
+      "correct": "C",
+      "explanation": "A scatter chart shows the relationship between two numeric values across large data sets, so points that sit apart from the rest stand out."
+    }
+  },
+  {
+    "id": "e0ce5917-c5e8-5121-a2c1-0ab432d71c03",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Why are visuals or measures better than calculated columns for identifying outliers?",
+      "options": {
+        "A": "Calculated columns can't use DAX",
+        "B": "Calculated columns are static until the data is refreshed, while visuals and measures are dynamic",
+        "C": "Calculated columns can't be shown on a scatter chart",
+        "D": "Measures use less memory than any visual"
+      },
+      "correct": "B",
+      "explanation": "Dynamic results respond to the user's filters, which suits investigating outliers."
+    }
+  },
+  {
+    "id": "636c3c05-3188-576d-8872-d191eddbcaf9",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "How does binning differ from grouping?",
+      "options": {
+        "A": "Binning only works on text columns",
+        "B": "Binning creates a new semantic model",
+        "C": "Binning requires a DAX formula",
+        "D": "Binning puts continuous fields, such as numbers and dates, into equal-sized groups"
+      },
+      "correct": "D",
+      "explanation": "Grouping categorizes data points you choose. A bin field appears in the Data pane with \"(bins)\" appended to its name."
+    }
+  },
+  {
+    "id": "9583b357-b469-573d-9261-e0f30a1ca889",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "How do you create a group directly from data points in a visual?",
+      "options": {
+        "A": "Ctrl+Click the data points, right-click one of them, and select Group data",
+        "B": "Add a slicer and select the data points",
+        "C": "Open Power Query Editor and select Group By",
+        "D": "Add the field to the Tooltips well"
+      },
+      "correct": "A",
+      "explanation": "The new group field goes into the Legend well and is added to the model, so you can use it in other visuals."
+    }
+  },
+  {
+    "id": "219516ec-8c75-5919-b9d0-7e7fe29b121f",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You created a group, and new values appear after the next data refresh. Where do they go?",
+      "options": {
+        "A": "They are discarded",
+        "B": "Into the first group you created",
+        "C": "Into the Other group",
+        "D": "Into a new group that Power BI names automatically"
+      },
+      "correct": "C",
+      "explanation": "New items appear in the ungrouped values list and fall into Other, which holds everything not in a defined group. Edit Groups lets you move them."
+    }
+  },
+  {
+    "id": "91e44686-2b5d-596d-be33-3736aa9a0983",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You run Automatically find clusters on a scatter chart and leave Number of clusters blank. What happens?",
+      "options": {
+        "A": "Power BI creates two clusters",
+        "B": "The clustering fails with an error",
+        "C": "Power BI creates one cluster for each data point",
+        "D": "Power BI decides how many clusters make the most sense for your data"
+      },
+      "correct": "D",
+      "explanation": "Enter a number to fix the count. The result is a new categorical cluster field in the Legend well and the Data pane."
+    }
+  },
+  {
+    "id": "ad47b3e4-b742-5bf7-b479-dd4cc073dfdd",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You want to find clusters by using more than two measures. Which visual should you run clustering on?",
+      "options": {
+        "A": "A scatter chart",
+        "B": "A table",
+        "C": "A card",
+        "D": "A slicer"
+      },
+      "correct": "B",
+      "explanation": "Clustering on a scatter chart uses only two measures. A table visual can include all the fields you want, then you run the same clustering process."
+    }
+  },
+  {
+    "id": "bdad5c39-8c75-58fc-a682-4d77da9c9cd6",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Which two options does the Analyze feature offer when you right-click a data point?",
+      "options": {
+        "A": "Explain the increase, and Find where the distribution is different",
+        "B": "Drill down, and Drill through",
+        "C": "Show as a table, and Spotlight",
+        "D": "Export data, and Copy visual"
+      },
+      "correct": "A",
+      "explanation": "Which options appear depends on the data point. You can add any visual the analysis produces to the report with the plus (+) icon."
+    }
+  },
+  {
+    "id": "80345295-939d-5c77-8c0c-5b5e742d4773",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "When does the Analyze feature not work?",
+      "options": {
+        "A": "When the visual uses a date field",
+        "B": "When the report has more than one page",
+        "C": "When non-numeric filters or measure filters are applied to the visual",
+        "D": "When the semantic model uses Import mode"
+      },
+      "correct": "C",
+      "explanation": "The feature otherwise gives fast, automated analysis of why a distribution looks the way it does."
+    }
+  },
+  {
+    "id": "5a3e230c-1db3-525f-be4d-39147064bb27",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? If your organization doesn't allow custom visuals such as Play Axis, you can use the scatter chart's play axis to animate data over time instead.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Some organizations block custom visuals for security reasons, so check first. The scatter chart's built-in play axis animates data over time without a custom visual."
+    }
+  },
+  {
+    "id": "c935ca4a-333e-59bb-9727-43a087d881a4",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? Deleting the slicer that a what-if parameter created also removes the parameter from the semantic model.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "The what-if parameter's table and measure are part of the model, so deleting the slicer doesn't remove them. Drag the parameter back onto the canvas and make it a slicer to restore it."
+    }
+  },
+  {
+    "id": "9be6a974-8b8a-5542-b378-e7094a1ad51a",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? The Decomposition Tree visual lets report consumers drill into dimensions in any order and can suggest the next split with AI.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Consumers can drill in any order, and an AI split, shown with a light bulb, finds the best next dimension. Authors can lock splits so they can't be removed."
+    }
+  },
+  {
+    "id": "05f0b569-28a9-5b82-bb53-37e5bda83e54",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-1",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "True or false? The Q&A visual accepts natural language questions in any language. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Q&A parses natural language questions written in English, much like a web search engine."
+    }
+  },
+  {
+    "id": "4735c4f4-029e-597e-a14b-20b2dcd0bc20",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-2",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "The sales manager wants to understand which factors make a sales opportunity more likely to be won, ranked by importance. Which visual fits?",
+      "options": {
+        "A": "Decomposition Tree",
+        "B": "Q&A",
+        "C": "Play Axis",
+        "D": "Key influencers"
+      },
+      "correct": "D",
+      "explanation": "It uses AI to rank the factors that drive a metric, such as a higher discount rate making a win more likely, and includes a Top segments view."
+    }
+  },
+  {
+    "id": "1b9d8558-7ea2-5f2e-b14a-3f66afaf6ec4",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-2",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Analysts need to break down opportunity revenue across product category, region, and other dimensions in whatever order helps them find the root cause. Which visual fits?",
+      "options": {
+        "A": "Decomposition Tree",
+        "B": "Key influencers",
+        "C": "Gauge",
+        "D": "Ribbon chart"
+      },
+      "correct": "A",
+      "explanation": "It aggregates data automatically and lets users drill down through dimensions in any order, which suits root cause analysis."
+    }
+  },
+  {
+    "id": "1ac4e96b-c616-5293-b1c3-e904f849abb8",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-2",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "You want users to move a slider from 1.00 to 1.50 in steps of 0.05 and see forecast gross sales change. What should you do?",
+      "options": {
+        "A": "Add a numeric range slicer on the Gross Sales column",
+        "B": "Create a Power Query parameter and refresh the model",
+        "C": "Create a what-if parameter with Modeling > New parameter, then a measure that multiplies Gross Sales by the parameter's value measure",
+        "D": "Add a constant line to the column chart"
+      },
+      "correct": "C",
+      "explanation": "The parameter creates a table, a value measure, and optionally a slicer, and [Gross Sales] * [Sales Forecast Percentage Value] responds to the slider."
+    }
+  },
+  {
+    "id": "089e1d7d-db50-5bbc-b87e-3bd1d250a604",
+    "type": "mcq",
+    "domain": "visualize-analyze",
+    "topic": "Perform analytics in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "visualize-analyze",
+      "perform-analytics-in-power-bi",
+      "level-2",
+      "order:17",
+      "module:perform-analytics-power-bi",
+      "path:lp4",
+      "primary-path:lp4"
+    ],
+    "content": {
+      "question": "Report consumers get poor answers from the Q&A visual because field names are cryptic and ID columns appear in results. What should you do?",
+      "options": {
+        "A": "Replace the Q&A visual with a card",
+        "B": "Use user-friendly field names, add synonyms, hide relationship fields, and add suggested questions",
+        "C": "Turn on the Analyze feature",
+        "D": "Disable cross filtering on the page"
+      },
+      "correct": "B",
+      "explanation": "These steps help Q&A understand questions and keep key columns out of answers. Replacing Q&A with a card removes the feature users wanted."
     }
   },
   {

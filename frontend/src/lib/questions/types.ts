@@ -76,7 +76,7 @@ export const LEARNING_PATHS: Record<string, string> = {
   lp1: 'Get started with Microsoft data analytics',
   lp2: 'Prepare data for analysis with Power BI',
   lp3: 'Model data with Power BI',
-  lp4: 'Build Power BI visuals and reports',
+  lp4: 'Design effective reports in Power BI',
   lp5: 'Manage and secure Power BI',
 };
 

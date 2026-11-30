@@ -175,7 +175,7 @@ const MODULES: Record<string, ModuleInfo> = {
   },
   'power-bi-visual-calculations': {
     title: 'Create visual calculations in Power BI Desktop',
-    paths: ['lp3', 'lp4'],
+    paths: ['lp3'],
     primaryPath: 'lp3',
     idStem: 'PL-300_power-bi-visual-calculations', // study order 12
   },
@@ -185,7 +185,8 @@ const MODULES: Record<string, ModuleInfo> = {
     primaryPath: 'lp3',
     idStem: 'PL-300_optimize-semantic-model-performance', // study order 13
   },
-  // lp4 — Build Power BI visuals and reports
+  // lp4 — Design effective reports in Power BI (Learn merged report filters
+  // into Design Power BI reports, so this path has four modules)
   'power-bi-effective-requirements': {
     title: 'Scope report design requirements',
     paths: ['lp4'],
@@ -198,54 +199,48 @@ const MODULES: Record<string, ModuleInfo> = {
     primaryPath: 'lp4',
     idStem: 'PL-300_power-bi-effective-reports', // study order 15
   },
-  'power-bi-effective-filters': {
-    title: 'Configure Power BI report filters',
-    paths: ['lp4'],
-    primaryPath: 'lp4',
-    idStem: 'PL-300_power-bi-effective-filters', // study order 16
-  },
   'power-bi-effective-user-experience': {
     title: 'Enhance Power BI report designs for the user experience',
     paths: ['lp4'],
     primaryPath: 'lp4',
-    idStem: 'PL-300_power-bi-effective-user-experience', // study order 17
+    idStem: 'PL-300_power-bi-effective-user-experience', // study order 16
   },
   'perform-analytics-power-bi': {
     title: 'Perform analytics in Power BI',
     paths: ['lp4'],
     primaryPath: 'lp4',
-    idStem: 'PL-300_perform-analytics-power-bi', // study order 18
+    idStem: 'PL-300_perform-analytics-power-bi', // study order 17
   },
   // lp5 — Manage and secure Power BI
   'manage-workspaces-power-bi-service': {
     title: 'Manage workspaces in Power BI service',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'PL-300_manage-workspaces-power-bi-service', // study order 19
+    idStem: 'PL-300_manage-workspaces-power-bi-service', // study order 18
   },
   'manage-datasets-power-bi': {
     title: 'Manage semantic models in Power BI',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'PL-300_manage-datasets-power-bi', // study order 20
+    idStem: 'PL-300_manage-datasets-power-bi', // study order 19
   },
   'choose-content-distribution-method': {
     title: 'Choose a content distribution method',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'PL-300_choose-content-distribution-method', // study order 21
+    idStem: 'PL-300_choose-content-distribution-method', // study order 20
   },
   'create-dashboards-power-bi': {
     title: 'Create dashboards in Power BI',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'PL-300_create-dashboards-power-bi', // study order 22
+    idStem: 'PL-300_create-dashboards-power-bi', // study order 21
   },
   'row-level-security-power-bi': {
     title: 'Secure data access in Power BI',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: 'PL-300_row-level-security-power-bi', // study order 23
+    idStem: 'PL-300_row-level-security-power-bi', // study order 22
   },
 };
 

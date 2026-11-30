@@ -97,9 +97,9 @@
         },
         {
           "id": "lp4",
-          "title": "Build Power BI visuals and reports",
+          "title": "Design effective reports in Power BI",
           "url": "https://learn.microsoft.com/en-us/training/paths/build-power-bi-visuals-reports/",
-          "moduleCount": 6,
+          "moduleCount": 4,
           "domains": ["visualize-analyze"]
         },
         {
