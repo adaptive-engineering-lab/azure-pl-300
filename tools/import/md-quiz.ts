@@ -106,7 +106,7 @@ interface ModuleInfo {
 const MODULES: Record<string, ModuleInfo> = {
   // lp1 — Get started with Microsoft data analytics
   'data-analytics-microsoft': {
-    title: 'Discover data analysis',
+    title: 'Explore the analytics process that turns data into insights',
     paths: ['lp1'],
     primaryPath: 'lp1',
     idStem: 'PL-300_data-analytics-microsoft', // study order 1
@@ -520,6 +520,42 @@ function buildItems(file: string, body: string): BankItem[] {
   return items;
 }
 
+/**
+ * Correct-answer distribution, e.g. "A 4 · B 3 · C 4 · D 3  |  True 2 · False 2".
+ *
+ * Source quizzes drift toward one letter (the DP-700 bank had B correct in
+ * about half its items), which lets a learner guess their way up the score.
+ * Fixing that after the fact means reshuffling options *and* rewriting the
+ * letters quoted in explanations, so it is checked here, while authoring.
+ * Warns when one letter is correct in more than 40% of the four-option items
+ * (once there are at least 5), when a letter is never correct (from 8), and
+ * when every true/false item has the same answer (from 3).
+ */
+function answerSpread(items: BankItem[], label: string): string {
+  const four = items.filter((i) => Object.keys(i.content.options as object).length === 4);
+  const two = items.filter((i) => Object.keys(i.content.options as object).length === 2);
+  const letters = (['A', 'B', 'C', 'D'] as const).map(
+    (l) => [l, four.filter((i) => i.content.correct === l).length] as const,
+  );
+  const trues = two.filter((i) => i.content.correct === 'A').length;
+  const falses = two.length - trues;
+
+  if (four.length >= 5) {
+    for (const [l, n] of letters) {
+      if (n / four.length > 0.4) {
+        warn(`${label}: ${l} is correct in ${n} of ${four.length} four-option items (> 40%) — rebalance`);
+      }
+      if (four.length >= 8 && n === 0) warn(`${label}: ${l} is never the correct answer — rebalance`);
+    }
+  }
+  if (two.length >= 3 && (trues === 0 || falses === 0)) {
+    warn(`${label}: all ${two.length} true/false items are ${trues === 0 ? 'False' : 'True'} — mix them`);
+  }
+
+  const fourPart = letters.map(([l, n]) => `${l} ${n}`).join(' · ');
+  return two.length > 0 ? `${fourPart}  |  True ${trues} · False ${falses}` : fourPart;
+}
+
 function main(): void {
   const dryRun = process.argv.includes('--dry-run');
   const files = readdirSync(KNOWLEDGE_DIR).filter((f) => f.endsWith('.md') && f !== 'README.md').sort();
@@ -536,6 +572,7 @@ function main(): void {
       `${file.padEnd(46)} ${String(items.length).padStart(3)} items  ` +
         `(${items.length - trueFalse} four-option, ${trueFalse} true/false)  → ${items[0]?.domain ?? '—'}`,
     );
+    console.log(`${''.padEnd(46)} answers ${answerSpread(items, file)}`);
     all.push(...items);
   }
 
@@ -566,6 +603,7 @@ function main(): void {
   console.log(
     `\nTotal: ${all.length} mcq — ${all.length - trueFalse} four-option, ${trueFalse} true/false, 0 code-review`,
   );
+  console.log(`  answers ${answerSpread(all, 'whole bank')}`);
   const byDomain = new Map<string, number>();
   for (const i of all) byDomain.set(i.domain, (byDomain.get(i.domain) ?? 0) + 1);
   for (const [d, n] of [...byDomain].sort()) console.log(`  ${d.padEnd(18)} ${n}`);
