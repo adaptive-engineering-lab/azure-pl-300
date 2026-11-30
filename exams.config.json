@@ -1,63 +1,74 @@
 {
   "exams": [
     {
-      "code": "DP-700",
-      "title": "Implementing Data Engineering Solutions Using Microsoft Fabric",
-      "certificationTitle": "Microsoft Certified: Fabric Data Engineer Associate",
+      "code": "PL-300",
+      "title": "Microsoft Power BI Data Analyst",
+      "certificationTitle": "Microsoft Certified: Power BI Data Analyst Associate",
       "level": "Intermediate",
       "passMark": 700,
-      "productionUrl": "dp-700.yourdomain.com",
-      "skillsMeasuredAsOf": "2026-07-21",
+      "productionUrl": "pl-300.yourdomain.com",
+      "skillsMeasuredAsOf": "2026-04-20",
 
       "domains": [
         {
-          "slug": "implement-manage",
-          "label": "Implement and manage an analytics solution",
-          "weight": "30-35",
+          "slug": "prepare-data",
+          "label": "Prepare the data",
+          "weight": "25-30",
           "topics": [
-            "Spark Workspace Settings", "Domain Workspace Settings",
-            "OneLake Workspace Settings", "Apache Airflow Workspace Settings",
-            "Version Control", "Database Projects", "Deployment Pipelines",
-            "Workspace Access Controls", "Item Access Controls",
-            "Row-Level Security", "Column-Level Security", "Object-Level Security",
-            "Folder and File Access Controls", "Dynamic Data Masking",
-            "Sensitivity Labels", "Item Endorsement", "Fabric Audit Logs",
-            "OneLake Security", "Dataflow vs Pipeline vs Notebook",
-            "Schedules and Triggers", "Orchestration Patterns",
-            "Parameters and Dynamic Expressions"
+            "Connect to Data Sources", "Shared Semantic Models",
+            "Data Source Settings and Privacy Levels",
+            "DirectLake vs DirectQuery vs Import", "Parameters",
+            "Column Profiling and Data Statistics", "Data Quality Issues",
+            "Import Errors", "Column Data Types", "Create and Transform Columns",
+            "Group and Aggregate Rows", "Pivot, Unpivot, and Transpose",
+            "Semi-Structured Data", "Fact and Dimension Tables",
+            "Reference vs Duplicate Queries", "Merge and Append Queries",
+            "Relationship Keys", "Query Load Settings"
           ]
         },
         {
-          "slug": "ingest-transform",
-          "label": "Ingest and transform data",
-          "weight": "30-35",
+          "slug": "model-data",
+          "label": "Model the data",
+          "weight": "25-30",
           "topics": [
-            "Full and Incremental Loads", "Dimensional Model Preparation",
-            "Streaming Loading Patterns", "Choosing a Data Store",
-            "Dataflows Gen2 vs Notebooks vs KQL vs T-SQL",
-            "OneLake Shortcuts", "Mirroring", "Pipeline Ingestion",
-            "PySpark Transforms", "SQL Transforms", "KQL Transforms",
-            "Denormalization", "Grouping and Aggregation",
-            "Duplicate Handling", "Missing Data", "Late-Arriving Data",
-            "Choosing a Streaming Engine",
-            "Native Tables vs OneLake Shortcuts", "Query Acceleration",
-            "Eventstreams", "Spark Structured Streaming", "Windowing Functions"
+            "Table and Column Properties", "Role-Playing Dimensions",
+            "Cardinality and Cross-Filter Direction", "Date Tables",
+            "Calculated Columns vs Calculated Tables", "Aggregation Measures",
+            "CALCULATE", "Time Intelligence", "Statistical Functions",
+            "Semi-Additive Measures", "Quick Measures", "Calculation Groups",
+            "Remove Unnecessary Rows and Columns", "Performance Analyzer",
+            "DAX Query View", "Reduce Granularity"
           ]
         },
         {
-          "slug": "monitor-optimize",
-          "label": "Monitor and optimize an analytics solution",
-          "weight": "30-35",
+          "slug": "visualize-analyze",
+          "label": "Visualize and analyze the data",
+          "weight": "25-30",
           "topics": [
-            "Monitor Data Ingestion", "Monitor Data Transformation",
-            "Monitor Semantic Model Refresh", "Alerts", "Monitoring Hub",
-            "Activator", "Pipeline Errors", "Dataflow Gen2 Errors",
-            "Notebook Errors", "Eventhouse Errors", "Eventstream Errors",
-            "T-SQL Errors", "OneLake Shortcut Errors",
-            "Lakehouse Table Optimization", "Pipeline Optimization",
-            "Data Warehouse Optimization",
-            "Eventstream and Eventhouse Optimization",
-            "Spark Performance", "Query Performance"
+            "Choosing Visuals", "Format and Configure Visuals",
+            "Copilot in Reports", "Themes", "Conditional Formatting",
+            "Slicing and Filtering", "Report Page Configuration",
+            "Paginated Reports", "Visual Calculations", "Bookmarks",
+            "Custom Tooltips", "Visual Interactions", "Report Navigation",
+            "Sorting", "Sync Slicers", "Selection Pane", "Drillthrough",
+            "Export Settings", "Mobile Layout", "Personalization",
+            "Accessibility", "Automatic Page Refresh", "Analyze Feature",
+            "Grouping, Binning, and Clustering", "AI Visuals",
+            "Reference Lines, Error Bars, and Forecasting",
+            "Outliers and Anomalies"
+          ]
+        },
+        {
+          "slug": "manage-secure",
+          "label": "Manage and secure Power BI",
+          "weight": "15-20",
+          "topics": [
+            "Workspaces", "Apps", "Publish and Update Items", "Dashboards",
+            "Distribution Methods", "Subscriptions and Data Alerts",
+            "Promote and Certify Content", "Gateways", "Scheduled Refresh",
+            "Workspace Roles", "Item-Level Access", "Semantic Model Access",
+            "Row-Level Security Roles", "RLS Group Membership",
+            "Sensitivity Labels"
           ]
         }
       ],
@@ -65,68 +76,61 @@
       "learningPaths": [
         {
           "id": "lp1",
-          "title": "Get started with Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/training/paths/get-started-fabric/",
-          "moduleCount": 8,
-          "domains": ["implement-manage"]
+          "title": "Get started with Microsoft data analytics",
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+          "moduleCount": 4,
+          "domains": ["prepare-data", "visualize-analyze"]
         },
         {
           "id": "lp2",
-          "title": "Implement a Lakehouse with Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/training/paths/implement-lakehouse-microsoft-fabric/",
-          "moduleCount": 7,
-          "domains": ["ingest-transform", "implement-manage"]
+          "title": "Prepare data for analysis with Power BI",
+          "url": "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+          "moduleCount": 3,
+          "domains": ["prepare-data", "model-data"]
         },
         {
           "id": "lp3",
-          "title": "Ingest data with Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/training/paths/ingest-data-with-microsoft-fabric/",
-          "moduleCount": 4,
-          "domains": ["ingest-transform"]
+          "title": "Model data with Power BI",
+          "url": "https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/",
+          "moduleCount": 6,
+          "domains": ["model-data", "visualize-analyze"]
         },
         {
           "id": "lp4",
-          "title": "Implement Real-Time Intelligence with Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/training/paths/explore-real-time-analytics-microsoft-fabric/",
-          "moduleCount": 5,
-          "domains": ["ingest-transform", "monitor-optimize"]
+          "title": "Build Power BI visuals and reports",
+          "url": "https://learn.microsoft.com/en-us/training/paths/build-power-bi-visuals-reports/",
+          "moduleCount": 6,
+          "domains": ["visualize-analyze"]
         },
         {
           "id": "lp5",
-          "title": "Implement a data warehouse with Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/training/paths/work-with-data-warehouses-using-microsoft-fabric/",
-          "moduleCount": 6,
-          "domains": ["ingest-transform", "implement-manage", "monitor-optimize"]
-        },
-        {
-          "id": "lp6",
-          "title": "Manage a Microsoft Fabric environment",
-          "url": "https://learn.microsoft.com/en-us/training/paths/manage-microsoft-fabric-environment/",
-          "moduleCount": 3,
-          "domains": ["monitor-optimize", "implement-manage"]
+          "title": "Manage and secure Power BI",
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+          "moduleCount": 5,
+          "domains": ["manage-secure"]
         }
       ],
 
       "questionTargets": {
         "total": 200,
         "perDomain": {
-          "implement-manage": 67,
-          "ingest-transform": 67,
-          "monitor-optimize": 66
+          "prepare-data": 55,
+          "model-data": 55,
+          "visualize-analyze": 55,
+          "manage-secure": 35
         },
         "byType": {
-          "mcq": 160,
-          "code-review": 40
+          "mcq": 200,
+          "code-review": 0
         }
       },
 
       "gameModes": {
         "mcq": true,
-        "codeReview": true
+        "codeReview": false
       },
 
       "difficultyConfig": {
-        "lp3MaxDifficulty": 2,
         "defaultMax": 3
       }
     }

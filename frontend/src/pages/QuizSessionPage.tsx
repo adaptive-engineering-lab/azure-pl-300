@@ -6,6 +6,7 @@ import type { McqQuestion, Domain, OptionLetter } from '../lib/questions/types';
 import { useAppStore } from '../lib/store';
 import { computeNextReview } from '../lib/spacing';
 import { ROUTES } from '../lib/routes';
+import { CODE_REVIEW_ENABLED } from '../lib/features';
 import { SourceLine } from '../components/SourceLine';
 import { useAuth } from '../lib/auth/AuthProvider';
 
@@ -232,7 +233,7 @@ function ResultsScreen({ answers, totalElapsed }: { answers: Answer[]; totalElap
 
       {(() => {
         const weakDomains = byDomain.filter((r) => r.weak).map((r) => r.domain);
-        if (weakDomains.length === 0) return null;
+        if (!CODE_REVIEW_ENABLED || weakDomains.length === 0) return null;
         const href = `${ROUTES.codeReview}?domains=${weakDomains.join(',')}`;
         return (
           <Link

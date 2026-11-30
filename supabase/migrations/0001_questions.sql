@@ -20,9 +20,10 @@ create table public.questions (
 
   constraint questions_domain_chk
     check (domain in (
-      'implement-manage',
-      'ingest-transform',
-      'monitor-optimize'
+      'prepare-data',
+      'model-data',
+      'visualize-analyze',
+      'manage-secure'
     )),
 
   constraint questions_source_chk

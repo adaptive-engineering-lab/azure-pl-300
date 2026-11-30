@@ -13,9 +13,10 @@ export interface DomainCounts {
 }
 
 const EMPTY: Record<Domain, number> = {
-  'implement-manage': 0,
-  'ingest-transform': 0,
-  'monitor-optimize': 0,
+  'prepare-data': 0,
+  'model-data': 0,
+  'visualize-analyze': 0,
+  'manage-secure': 0,
 };
 
 const EMPTY_TYPES: Record<ItemType, number> = {

@@ -15,8 +15,8 @@ vi.mock('../../src/lib/questions/useModules', () => ({
   useModules: () => ({
     loading: false,
     modules: [
-      { topic: 'Taken Module', domain: 'implement-manage', count: 10 },
-      { topic: 'Fresh Module', domain: 'implement-manage', count: 8 },
+      { topic: 'Taken Module', domain: 'prepare-data', count: 10 },
+      { topic: 'Fresh Module', domain: 'prepare-data', count: 8 },
     ],
   }),
 }));

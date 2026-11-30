@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://dp700game.local/contracts/mcq.schema.json",
+  "$id": "https://pl300game.local/contracts/mcq.schema.json",
   "title": "Multiple Choice Question",
   "type": "object",
   "required": [
@@ -131,9 +131,10 @@
   "$defs": {
     "domain": {
       "enum": [
-        "implement-manage",
-        "ingest-transform",
-        "monitor-optimize"
+        "prepare-data",
+        "model-data",
+        "visualize-analyze",
+        "manage-secure"
       ]
     },
     "source": {

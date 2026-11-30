@@ -1,24 +1,26 @@
 export type Domain =
-  | 'implement-manage'
-  | 'ingest-transform'
-  | 'monitor-optimize';
+  | 'prepare-data'
+  | 'model-data'
+  | 'visualize-analyze'
+  | 'manage-secure';
 
 export const DOMAINS: Domain[] = [
-  'implement-manage',
-  'ingest-transform',
-  'monitor-optimize',
+  'prepare-data',
+  'model-data',
+  'visualize-analyze',
+  'manage-secure',
 ];
 
 /**
- * The official domain names, verbatim from the DP-700 study guide
- * (skills measured as of 2026-07-21). Kept in Microsoft's sentence case so
+ * The official domain names, verbatim from the PL-300 study guide
+ * (skills measured as of 2026-04-20). Kept in Microsoft's sentence case so
  * this file can be diffed against the source when the exam is updated.
- * They are long by design — components wrap rather than abbreviate.
  */
 export const DOMAIN_LABELS: Record<Domain, string> = {
-  'implement-manage': 'Implement and manage an analytics solution',
-  'ingest-transform': 'Ingest and transform data',
-  'monitor-optimize': 'Monitor and optimize an analytics solution',
+  'prepare-data': 'Prepare the data',
+  'model-data': 'Model the data',
+  'visualize-analyze': 'Visualize and analyze the data',
+  'manage-secure': 'Manage and secure Power BI',
 };
 
 export type OptionLetter = 'A' | 'B' | 'C' | 'D';
@@ -71,12 +73,11 @@ export interface BaseQuestion {
  * path there, add it here too.
  */
 export const LEARNING_PATHS: Record<string, string> = {
-  lp1: 'Get started with Microsoft Fabric',
-  lp2: 'Implement a Lakehouse with Microsoft Fabric',
-  lp3: 'Ingest data with Microsoft Fabric',
-  lp4: 'Implement Real-Time Intelligence with Microsoft Fabric',
-  lp5: 'Implement a data warehouse with Microsoft Fabric',
-  lp6: 'Manage a Microsoft Fabric environment',
+  lp1: 'Get started with Microsoft data analytics',
+  lp2: 'Prepare data for analysis with Power BI',
+  lp3: 'Model data with Power BI',
+  lp4: 'Build Power BI visuals and reports',
+  lp5: 'Manage and secure Power BI',
 };
 
 /**

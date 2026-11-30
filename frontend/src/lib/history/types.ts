@@ -1,6 +1,6 @@
 /** Feature 014: quiz history. Shapes shared by the list, summaries and sync. */
 
-/** A score at or above this passes — the DP-700 bar is 700/1000. */
+/** A score at or above this passes — the PL-300 bar is 700/1000. */
 export const PASS_MARK_PCT = 70;
 export const HISTORY_PAGE_SIZE = 50;
 /** URL / UI key for the mixed quiz, whose `topic` is null. */

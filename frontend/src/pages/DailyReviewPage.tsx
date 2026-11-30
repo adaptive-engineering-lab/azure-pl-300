@@ -6,6 +6,7 @@ import { useAppStore, type Rating } from '../lib/store';
 import { computeNextReview } from '../lib/spacing';
 import { findDueQuestionIds, DAILY_REVIEW_CAP } from '../lib/dashboard/due';
 import { ROUTES } from '../lib/routes';
+import { CODE_REVIEW_ENABLED } from '../lib/features';
 import { SourceLine } from '../components/SourceLine';
 import SnippetView from '../components/SnippetView';
 
@@ -110,12 +111,14 @@ export default function DailyReviewPage() {
           >
             Take a quiz →
           </Link>
+          {CODE_REVIEW_ENABLED && (
           <Link
             to={ROUTES.codeReview}
             className="flex-1 rounded-md bg-bg px-4 py-3 text-center text-sm font-medium ring-1 ring-divider"
           >
             Try code review
           </Link>
+          )}
         </div>
       </section>
     );

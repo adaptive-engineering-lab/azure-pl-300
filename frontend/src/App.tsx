@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom';
 import { Analytics } from '@vercel/analytics/react';
 import { ROUTES } from './lib/routes';
 import { ThemeProvider } from './lib/theme/ThemeProvider';
@@ -8,6 +8,7 @@ import { AppShell } from './components/AppShell';
 import HomePage from './pages/HomePage';
 import { useAppStore } from './lib/store';
 import { STATE_KEY } from './lib/storage/namespace';
+import { CODE_REVIEW_ENABLED } from './lib/features';
 
 const LearnIndexPage = lazy(() => import('./pages/LearnIndexPage'));
 const QuizSelectPage = lazy(() => import('./pages/QuizSelectPage'));
@@ -38,8 +39,12 @@ const router = createBrowserRouter([
       { path: ROUTES.learn, element: lazyPage(<LearnIndexPage />) },
       { path: ROUTES.quiz, element: lazyPage(<QuizSelectPage />) },
       { path: `${ROUTES.quiz}/session`, element: lazyPage(<QuizSessionPage />) },
-      { path: ROUTES.codeReview, element: lazyPage(<CodeReviewPage />) },
-      { path: `${ROUTES.codeReview}/session`, element: lazyPage(<CodeReviewSessionPage />) },
+      ...(CODE_REVIEW_ENABLED
+        ? [
+            { path: ROUTES.codeReview, element: lazyPage(<CodeReviewPage />) },
+            { path: `${ROUTES.codeReview}/session`, element: lazyPage(<CodeReviewSessionPage />) },
+          ]
+        : [{ path: `${ROUTES.codeReview}/*`, element: <Navigate to={ROUTES.learn} replace /> }]),
       { path: ROUTES.progress, element: lazyPage(<ProgressPage />) },
       { path: ROUTES.history, element: lazyPage(<HistoryPage />) },
       { path: ROUTES.settings, element: lazyPage(<SettingsPage />) },

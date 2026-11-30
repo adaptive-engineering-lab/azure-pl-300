@@ -17,7 +17,7 @@ export interface DraftArgs {
   difficulty: 1 | 2 | 3;
   count: number;
   /**
-   * One or more markdown source files (e.g., from bank/knowledge/dp700/) whose
+   * One or more markdown source files (e.g., from bank/knowledge/) whose
    * contents are inlined into the prompt. When present, Claude is
    * instructed to use ONLY these files as the source of facts.
    */
@@ -33,11 +33,11 @@ export interface DraftReport {
   groundedIn: string[];
 }
 
-const SYSTEM_PROMPT_BASE = `You author DP-700 exam-prep study items as JSON. You receive a JSON Schema, a topic context, and a list of UUIDs that already exist in the bank. Return ONLY a JSON array of items that conform to the schema, never include UUIDs from the existing list, and never wrap your response in markdown.`;
+const SYSTEM_PROMPT_BASE = `You author PL-300 exam-prep study items as JSON. You receive a JSON Schema, a topic context, and a list of UUIDs that already exist in the bank. Return ONLY a JSON array of items that conform to the schema, never include UUIDs from the existing list, and never wrap your response in markdown.`;
 
 const SYSTEM_PROMPT_GROUNDED = `${SYSTEM_PROMPT_BASE}
 
-When source files are provided in the user message, you MUST treat them as the ONLY authoritative source for facts. Every claim in every item — every Azure feature, every default value, every behavior — must trace back to those files. If a fact is not in the provided files, do not invent it. If you cannot generate the requested item from the files, return fewer items rather than fabricated ones.`;
+When source files are provided in the user message, you MUST treat them as the ONLY authoritative source for facts. Every claim in every item — every Power BI feature, every default value, every behavior — must trace back to those files. If a fact is not in the provided files, do not invent it. If you cannot generate the requested item from the files, return fewer items rather than fabricated ones.`;
 
 export async function draftItems(args: DraftArgs): Promise<DraftReport> {
   const { schema, validate } = await getValidator(args.type);
@@ -148,7 +148,7 @@ export function buildPrompt(
       ? ''
       : '\n\nSOURCE FILES (authoritative; every fact must trace to these):\n\n' +
         sources.map((s) => `=== ${s.filename} ===\n${s.contents}`).join('\n\n');
-  return `Create ${args.count} DP-700 ${args.type} items.
+  return `Create ${args.count} PL-300 ${args.type} items.
 
 Domain: ${args.domain}
 Topic: ${args.topic}

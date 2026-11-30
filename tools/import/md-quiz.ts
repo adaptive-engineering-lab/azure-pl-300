@@ -44,13 +44,14 @@ const REPO_ROOT = resolve(TOOLS_DIR, '..');
 const KNOWLEDGE_DIR = resolve(REPO_ROOT, 'bank', 'knowledge');
 const CONTENT_DIR = resolve(REPO_ROOT, 'supabase', 'seed', 'content');
 
-type Domain = 'implement-manage' | 'ingest-transform' | 'monitor-optimize';
+type Domain = 'prepare-data' | 'model-data' | 'visualize-analyze' | 'manage-secure';
 
-/** Prose domain names as written in the quiz headers, longest-first. */
+/** Prose domain names as written in the quiz headers (PL-300 skills measured). */
 const DOMAIN_PROSE: ReadonlyArray<[RegExp, Domain]> = [
-  [/implement and manage/i, 'implement-manage'],
-  [/ingest and transform/i, 'ingest-transform'],
-  [/monitor and optimi[sz]e/i, 'monitor-optimize'],
+  [/prepare the data/i, 'prepare-data'],
+  [/model the data/i, 'model-data'],
+  [/visuali[sz]e and analy[sz]e/i, 'visualize-analyze'],
+  [/manage and secure/i, 'manage-secure'],
 ];
 
 /**
@@ -311,14 +312,14 @@ function capped(value: string, limit: number, label: string): string {
 function parseDomain(body: string, file: string): Domain {
   const line = body.match(/^DP-700 domains?:.*$/m)?.[0];
   if (!line) {
-    warn(`${file}: no "DP-700 domain(s):" header line; defaulted to ingest-transform`);
-    return 'ingest-transform';
+    warn(`${file}: no "DP-700 domain(s):" header line; defaulted to model-data`);
+    return 'model-data';
   }
   // Headers may list several domains; the first is the module's primary one.
   const first = line.match(/\*\*(.+?)\*\*/)?.[1] ?? line;
   for (const [re, domain] of DOMAIN_PROSE) if (re.test(first)) return domain;
-  warn(`${file}: unrecognised domain "${plain(first)}"; defaulted to ingest-transform`);
-  return 'ingest-transform';
+  warn(`${file}: unrecognised domain "${plain(first)}"; defaulted to model-data`);
+  return 'model-data';
 }
 
 function parseQuestions(body: string, file: string): ParsedQuestion[] {

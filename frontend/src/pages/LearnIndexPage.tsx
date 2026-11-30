@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ROUTES } from '../lib/routes';
 import { useDomainCounts } from '../lib/dashboard/useDomainCounts';
+import { CODE_REVIEW_ENABLED } from '../lib/features';
 
 interface Mode {
   to: string;
@@ -12,7 +13,7 @@ interface Mode {
   accent: string;
 }
 
-const MODES: Mode[] = [
+const ALL_MODES: Mode[] = [
   {
     to: ROUTES.quiz,
     title: 'Quiz',
@@ -26,12 +27,14 @@ const MODES: Mode[] = [
     to: ROUTES.codeReview,
     title: 'Code Review',
     emoji: '🔍',
-    description: 'Spot the bug or fill the blank in real Fabric snippets.',
-    details: 'Short PySpark / T-SQL / KQL snippets with four-option feedback. Mirrors the exam’s scenario questions.',
+    description: 'Spot the bug or fill the blank in real DAX and Power Query snippets.',
+    details: 'Short DAX and Power Query (M) snippets with four-option feedback. Mirrors the exam’s scenario questions.',
     countKey: 'code-review',
     accent: 'ring-emerald-500/40 from-emerald-500/15',
   },
 ];
+
+const MODES = ALL_MODES.filter((m) => CODE_REVIEW_ENABLED || m.countKey !== 'code-review');
 
 export default function LearnIndexPage() {
   const { byType, loading } = useDomainCounts();
@@ -41,7 +44,9 @@ export default function LearnIndexPage() {
       <header className="mb-6">
         <h1 className="text-2xl font-bold">Pick a mode</h1>
         <p className="mt-1 text-fg-muted">
-          Two ways to study. Start with whatever you have time for.
+          {MODES.length > 1
+            ? 'Two ways to study. Start with whatever you have time for.'
+            : 'Short multiple-choice sessions, one Microsoft Learn module at a time.'}
         </p>
       </header>
 

@@ -1,8 +1,8 @@
-# DP-700 Study
+# PL-300 Study
 
-A mobile-first study app for the **Microsoft Certified: Fabric Data Engineer Associate** exam (Exam DP-700). Multiple-choice quizzes and code-review drills across all three exam domains, with spaced repetition, a daily review queue, progress dashboards, and a cosmetic Pro tier — built as a Progressive Web App that works offline once installed.
+A mobile-first study app for the **Microsoft Certified: Power BI Data Analyst Associate** exam (Exam PL-300). Multiple-choice quizzes and code-review drills across all four exam domains, with spaced repetition, a daily review queue, progress dashboards, and a cosmetic Pro tier — built as a Progressive Web App that works offline once installed.
 
-Live: [azure-dp-700.vercel.app](https://azure-dp-700.vercel.app/)
+Live: not deployed yet (planned at `azure-pl-300.vercel.app`)
 
 ---
 
@@ -41,7 +41,7 @@ A learner opens the site, picks a study mode, and starts answering questions. Th
 Two study modes share one question bank:
 
 - **Quiz** — multiple choice with optional 45-second exam timer. Most items have four options; true/false items carry two.
-- **Code Review** — short PySpark / T-SQL / KQL snippets (8–20 lines) with three sub-modes: find-the-bug, what-does-this-do, fill-the-blank.
+- **Code Review** — switched off for PL-300 at launch (`CODE_REVIEW_ENABLED` in `frontend/src/lib/features.ts`). When DAX and Power Query (M) snippets are authored, it offers three sub-modes: find-the-bug, what-does-this-do, fill-the-blank.
 
 A third surface, **Daily Review**, pulls items that spaced repetition has scheduled for today and dispatches each one to the matching study UI. One session, both modes, one click from the home screen.
 
@@ -170,7 +170,7 @@ Hosting:
 ├── specs/                      # Spec-Kit feature specs (0XX-name/)
 │   └── 001-supabase-schema-and-seed/  # plan.md, spec.md, tasks.md, contracts/
 │
-├── exams.config.json           # DP-700 domain/topic taxonomy + question targets
+├── exams.config.json           # PL-300 domain/topic taxonomy + question targets
 ├── vercel.json                 # Production deploy config + SPA fallback
 ├── .lighthouserc.json          # PR-gated Lighthouse audit config
 ├── .github/workflows/          # data-layer.yml + lighthouse.yml
@@ -190,7 +190,7 @@ The shared bank. Public read-only via the anon key.
 ```sql
 id            uuid     primary key
 type          text     check in ('mcq', 'code-review')
-domain        text     check in (5 DP-700 domain slugs)
+domain        text     check in (4 PL-300 domain slugs)
 topic         text
 difficulty    smallint check in (1, 2, 3)
 source        text     check in ('bank', 'ai-generated')
@@ -322,7 +322,7 @@ A single Zustand store ([`lib/store/index.ts`](frontend/src/lib/store/index.ts))
 - **`progress`** — `Record<questionId, { timesSeen, timesCorrect, lastRating, nextReview, updatedAt }>`.
 - **`sessions`** — array of recent session summaries (capped at 500).
 
-The store uses `zustand/middleware`'s `persist` adapter to write to `localStorage` under the key `dp700game.v1.state`. A schema-version migration runs on hydration ([`lib/storage/migrate.ts`](frontend/src/lib/storage/migrate.ts)) so old shapes never crash a returning user.
+The store uses `zustand/middleware`'s `persist` adapter to write to `localStorage` under the key `pl300game.v1.state`. A schema-version migration runs on hydration ([`lib/storage/migrate.ts`](frontend/src/lib/storage/migrate.ts)) so old shapes never crash a returning user.
 
 Cross-tab sync: [`App.tsx`](frontend/src/App.tsx) attaches a `window.addEventListener('storage', ...)` listener that calls `useAppStore.persist.rehydrate()` when another tab writes the same state key. Effect: complete a session in tab A, see the streak / XP update in tab B within one event loop.
 
@@ -501,7 +501,7 @@ supabase/seed/content/
 └── code-review.json  (0 items)
 ```
 
-86 items total, generated from the practice-quiz markdown in `bank/knowledge/` by `pnpm -C tools import:md`. Target per DP-700 exam weight is 200 (see `exams.config.json`).
+The bank is being rebuilt for PL-300; items are generated from the practice-quiz markdown in `bank/knowledge/` by `pnpm -C tools import:md`. Target per PL-300 exam weight is 200 (see `exams.config.json`).
 
 Every item declares:
 
@@ -509,7 +509,7 @@ Every item declares:
 {
   "id": "<uuid>",
   "type": "mcq|code-review",
-  "domain": "<one of 3 DP-700 domain slugs>",
+  "domain": "<one of 4 PL-300 domain slugs>",
   "topic": "<topic from exams.config.json>",
   "difficulty": 1|2|3,
   "source": "bank" | "ai-generated",
@@ -523,11 +523,10 @@ Every item declares:
 ### Domains
 
 ```
-implement-manage        — Workspace, IAM, Compute, Datastores, IaC, GitHub Integration, ...
-ingest-transform       — MLflow, AutoML, Pipelines, Endpoints, Monitoring, ...
-monitor-optimize     — Foundry Setup, RBAC, Network Security, Prompt Flow, ...
-implement-manage      — Evaluators, Tracing, Safety, Continuous Monitoring, ...
-ingest-transform — RAG, Embeddings, Fine-tuning, A/B Testing, ...
+prepare-data       — Get or connect to data, profile and clean, transform and load (25–30%)
+model-data         — Data model design, DAX calculations, model performance (25–30%)
+visualize-analyze  — Reports, usability and storytelling, patterns and trends (25–30%)
+manage-secure      — Workspaces and assets, security and governance (15–20%)
 ```
 
 Full taxonomy in [`exams.config.json`](exams.config.json).
@@ -622,7 +621,7 @@ If a Pro user's entitlement lapses while Solar or Forest is active, the provider
 Supabase Auth, magic-link email only (no password).
 
 - Sign-in page at `/sign-in` calls `signInWithOtp({ email, options: { emailRedirectTo: '<origin>/auth/callback' } })`.
-- The redirect URL `https://azure-dp-700.vercel.app/auth/callback` is on Supabase's allow list (Project Settings → Authentication → URL Configuration).
+- The redirect URL `https://azure-pl-300.vercel.app/auth/callback` is on Supabase's allow list (Project Settings → Authentication → URL Configuration).
 - After clicking the link, the user lands on `/auth/callback`, which calls `supabase.auth.exchangeCodeForSession(...)`, persists the session in localStorage, and redirects home.
 - [`AuthProvider`](frontend/src/lib/auth/AuthProvider.tsx) wraps the app, exposes `{ user, status, signOut }`, and triggers the guest→authed migration on transitions.
 
@@ -654,7 +653,7 @@ The foundation is merged and verified locally; **going live requires operator st
      STRIPE_SECRET_KEY=sk_test_... \
      STRIPE_WEBHOOK_SECRET=whsec_... \
      STRIPE_PRICE_ID=price_... \
-     APP_URL=https://azure-dp-700.vercel.app
+     APP_URL=https://azure-pl-300.vercel.app
    ```
 3. Deploy the Edge Functions:
    ```
@@ -728,7 +727,7 @@ The `/speckit-*` slash commands (`/speckit-tasks`, `/speckit-implement`, `/speck
 
 ```bash
 git clone <this repo>
-cd dp-700
+cd azure-pl-300
 
 # Frontend deps
 pnpm -C frontend install
@@ -786,7 +785,7 @@ pnpm -C tools seed
 ### Working with the cloud (az-103)
 
 ```bash
-supabase link --project-ref ghgylswkhcgdvskkywtn
+supabase link --project-ref <pl300-project-ref>
 supabase db push --linked --include-all    # apply migrations to cloud
 # For seeding the cloud, temporarily swap tools/.env.local to point at
 # the cloud URL + secret, run pnpm -C tools seed, then swap back.
@@ -817,7 +816,7 @@ Set these env vars in Vercel (Project Settings → Environment Variables, for Pr
 
 | Key | Value |
 |---|---|
-| `VITE_SUPABASE_URL` | `https://ghgylswkhcgdvskkywtn.supabase.co` |
+| `VITE_SUPABASE_URL` | `https://<pl300-project-ref>.supabase.co` |
 | `VITE_SUPABASE_ANON_KEY` | `sb_publishable_...` |
 
 Vite bakes `VITE_*` vars into the bundle at **build time**. After changing them, trigger a rebuild (push a commit, or use Redeploy on the latest deployment). Without them the build still succeeds and the site loads, but `getEnv()` in [`frontend/src/lib/env.ts`](frontend/src/lib/env.ts) throws as soon as the Supabase client is constructed.
@@ -828,8 +827,8 @@ az-103 in West EU (Ireland) is the production project. Hosting on the free tier 
 
 Auth provider config (Project Settings → Authentication):
 
-- **Site URL**: `https://azure-dp-700.vercel.app/`
-- **Redirect URLs**: `https://azure-dp-700.vercel.app/auth/callback` (add `http://localhost:5173/auth/callback` to test the magic-link flow locally).
+- **Site URL**: `https://azure-pl-300.vercel.app/`
+- **Redirect URLs**: `https://azure-pl-300.vercel.app/auth/callback` (add `http://localhost:5173/auth/callback` to test the magic-link flow locally).
 - **Email provider**: Default (Supabase-hosted). Customize the magic-link email template under Authentication → Email Templates if you want branding.
 
 ### CI
@@ -879,7 +878,7 @@ Only needed if you're drafting new bank items with the CLI.
 STRIPE_SECRET_KEY=sk_test_...
 STRIPE_WEBHOOK_SECRET=whsec_...
 STRIPE_PRICE_ID=price_...
-APP_URL=https://azure-dp-700.vercel.app
+APP_URL=https://azure-pl-300.vercel.app
 # SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY are auto-populated.
 ```
 
@@ -925,7 +924,7 @@ If you want to use this codebase, open an issue on the repository.
 
 ## Acknowledgements
 
-- Forked from an earlier AZ-104 study app and adapted to DP-700.
+- Forked from the DP-700 study app (itself adapted from an earlier AZ-104 app) and ported to PL-300.
 - Spec-Kit methodology + the `/speckit-*` slash commands drove the implementation.
-- Question content references public Microsoft Learn documentation for Azure ML and Azure AI Foundry.
+- Question content references public Microsoft Learn documentation for Power BI.
 - Built with Claude assisting on every spec, draft, and review.
