@@ -20,7 +20,7 @@ See [research.md](./research.md) for the decisions and the three latent issues t
 
 **Language/Version**: TypeScript 5.5, React 18.3; SQL (Postgres 17, Supabase)
 **Primary Dependencies**: Zustand 4.5 (persisted store), React Router 6.26, `@supabase/supabase-js` 2.45, Tailwind 3.4. **No new dependencies.**
-**Storage**: Supabase `public.sessions` (extended) and the new view `public.quiz_attempt_summaries`; the localStorage store `dp700game.v1.state` (optional new `GuestSession` fields, no schema-version bump)
+**Storage**: Supabase `public.sessions` (extended) and the new view `public.quiz_attempt_summaries`; the localStorage store `pl300game.v1.state` (optional new `GuestSession` fields, no schema-version bump)
 **Testing**: Vitest + Testing Library in `frontend/tests/{unit,component}`; Vitest integration against local Supabase in `tests/integration` (run from `tools/`)
 **Target Platform**: Mobile-first PWA (375 px first), modern evergreen browsers, offline-capable shell
 **Project Type**: Web app (`frontend/` SPA + `supabase/` migrations); no server functions

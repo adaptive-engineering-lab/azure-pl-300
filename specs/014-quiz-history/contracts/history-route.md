@@ -17,7 +17,7 @@ Defaults are omitted. A parameter with an unknown value falls back to its defaul
 
 Examples:
 
-- `/history?quiz=Get%20started%20with%20lakehouses&range=30d&result=failed`
+- `/history?quiz=Configure%20a%20semantic%20model&range=30d&result=failed`
 - `/history?view=by-quiz`
 
 `parseHistoryParams(URLSearchParams) → HistoryFilters` and `toHistoryParams(HistoryFilters) → URLSearchParams` must round-trip (unit-tested). Changing a filter uses `setSearchParams(..., { replace: true })`, so filter tweaks don't flood the back history.

@@ -1,8 +1,8 @@
-# DP-700 Learning Game — Product Specification
+# PL-300 Learning Game — Product Specification
 
-**Version**: 2.0  
-**Date**: 2026-08-06  
-**Status**: Reflects shipped behaviour
+**Version**: 3.0  
+**Date**: 2026-11-30  
+**Status**: Reflects shipped behaviour; content phase in progress
 
 > Section numbers are load-bearing. `frontend/src/lib/spacing.ts` cites §9,
 > the constitution cites §8 and §13, and the feature specs under `specs/`
@@ -15,17 +15,23 @@
 ### 1.1 Product Summary
 
 A mobile-first, gamified web application for preparing for the **Microsoft
-Certified: Fabric Data Engineer Associate** certification (Exam DP-700). A
-curated question bank drives two study modes — multiple-choice quizzes and
-code-review drills over real PySpark, T-SQL, and KQL — plus a spaced-repetition
-Daily Review that pulls whatever is due today.
+Certified: Power BI Data Analyst Associate** certification (Exam PL-300). A
+curated question bank drives multiple-choice quizzes, one Microsoft Learn
+module at a time, plus a spaced-repetition Daily Review that pulls whatever is
+due today. A code-review mode for DAX and Power Query (M) snippets exists in
+the codebase but is switched off at launch (§6.2).
+
+The app is a port of the DP-700 study app. Everything exam-agnostic — modes,
+spaced repetition, progress, Pro tier, PWA — carried over unchanged; the exam
+taxonomy, branding, and question bank are PL-300's own.
 
 ### 1.2 Goals
 
-- Make DP-700 exam prep engaging, bite-sized, and habit-forming
-- Cover all three official DP-700 exam domains with structured progression
+- Make PL-300 exam prep engaging, bite-sized, and habit-forming
+- Cover all four official PL-300 exam domains with structured progression
 - Track learner progress and surface weak areas intelligently
-- Drill the three languages the exam names explicitly: SQL, PySpark, KQL
+- Follow the official Microsoft Learn path, so a learner can quiz each module
+  right after studying it
 
 ### 1.3 Non-Goals (v1)
 
@@ -34,10 +40,10 @@ Daily Review that pulls whatever is due today.
 - No native mobile app (PWA is the delivery vehicle)
 - No runtime AI. The production app makes no outbound calls to any AI
   provider; see §7.
+- No Power BI Desktop simulation (no hands-on report or model building)
 
-Offline support was a v1 non-goal in the 1.0 draft and is now **shipped** —
-the PWA precaches the app shell and question bank, so a session can be
-completed without a connection (§13, Phase 4).
+Offline support is **shipped** — the PWA precaches the app shell and question
+bank, so a session can be completed without a connection (§13, Phase 4).
 
 ---
 
@@ -45,8 +51,8 @@ completed without a connection (§13, Phase 4).
 
 | Persona | Description |
 |---|---|
-| **The Career Switcher** | Moving into data-engineering roles, studying part-time |
-| **The Data Professional** | Already works with Spark/SQL, learning the Fabric surface |
+| **The Career Switcher** | Moving into data-analyst roles, studying part-time |
+| **The Excel Power User** | Already builds reports in Excel, learning Power Query, DAX, and the Power BI service |
 | **The Student** | University or bootcamp learner, exam in 4–8 weeks |
 
 All personas share: **mobile-first usage**, **short study sessions (5–15 min)**, **need for immediate feedback**.
@@ -65,7 +71,7 @@ All personas share: **mobile-first usage**, **short study sessions (5–15 min)*
 | Routing | React Router 6 | SPA navigation between game modes |
 | State | Zustand 4 | Lightweight global state (session, progress), persisted to localStorage |
 | Animations | Framer Motion 11 | Transitions and score reveals; disabled under `prefers-reduced-motion` |
-| Syntax highlighting | Shiki 4 | Real grammars for `python`, `sql`, `kql`, `json` — code-review snippets are highlighted, not plain text |
+| Syntax highlighting | Shiki 4 | Used by Code Review; currently ships the `python`, `sql`, `kql`, `json` grammars inherited from DP-700 (§6.2) |
 | PWA | vite-plugin-pwa (Workbox) | Precached shell + offline sessions |
 
 ### 3.2 Backend / API
@@ -95,10 +101,11 @@ reviewed by a human and committed to the seed bank before reaching users.
 
 | Concern | Choice |
 |---|---|
-| Hosting | Vercel (`vercel.json`: builds in `frontend/`, publishes `frontend/dist`) |
+| Hosting | Vercel project `azure-pl-300` (`vercel.json`: builds in `frontend/`, publishes `frontend/dist`); live at `azure-pl-300.vercel.app`, deploys on push to `main` |
+| Database | Supabase project `PL-300` (`eu-west-1`) |
 | CI/CD | GitHub Actions — `data-layer.yml` (schema + seed) and `lighthouse.yml` (perf/a11y gate) |
-| Environment | `frontend/.env.local` and `tools/.env.local` locally; Vercel env vars in production |
-| Monitoring | Supabase logs |
+| Environment | `frontend/.env.local` and `tools/.env.local` locally; Vercel env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) in production and preview |
+| Monitoring | Supabase logs, Vercel Web Analytics |
 
 ---
 
@@ -108,9 +115,10 @@ reviewed by a human and committed to the seed bank before reaching users.
 /                        → Home / Dashboard
 /learn                   → Mode selector
 /learn/quiz              → MCQ quiz session
-/learn/code-review       → Code review drill
+/learn/code-review       → Code review drill (redirects to /learn while switched off, §6.2)
 /learn/daily-review      → Spaced-repetition queue (dispatches across modes)
 /progress                → Stats, streaks, weak areas
+/history                 → Past quiz attempts (spec 014)
 /settings                → Account, preferences
 /settings/billing        → Plan view, upgrade / manage
 /whats-in-pro            → Pro tier explainer
@@ -132,26 +140,29 @@ from the first session.
 |---|---|---|
 | 1 | **Foundation** | 0 |
 | 2 | **Practitioner** | 500 |
-| 3 | **Engineer** | 2,000 |
+| 3 | **Analyst** | 2,000 |
 | 4 | **Expert** | 5,000 |
 
 Thresholds are enforced by `levelFromXp`. The names are a spec-level concept
 only — the UI renders the numeric level, so renaming a tier costs nothing.
 
-### 5.2 DP-700 Exam Domains
+### 5.2 PL-300 Exam Domains
 
-Per the study guide refreshed **21 July 2026**. Slugs are the canonical
-identifiers used in the type system, the `questions_domain_chk` constraint,
-and every content file.
+Per the study guide's skills measured as of **20 April 2026**. Slugs are the
+canonical identifiers used in the type system, the `questions_domain_chk`
+constraint, and every content file.
 
 | Domain | Slug | Weight | Representative topics |
 |---|---|---|---|
-| Implement and manage an analytics solution | `implement-manage` | 30–35% | Workspace settings, lifecycle management, security and governance, orchestration |
-| Ingest and transform data | `ingest-transform` | 30–35% | Loading patterns, Dataflows Gen2, pipelines, shortcuts, mirroring, Eventstreams, windowing |
-| Monitor and optimize an analytics solution | `monitor-optimize` | 30–35% | Monitoring hub, alerts, error resolution, Lakehouse/warehouse/Spark optimization |
+| Prepare the data | `prepare-data` | 25–30% | Connecting to sources, storage modes (Import / DirectQuery / Direct Lake), profiling and cleaning, Power Query transforms, merge and append |
+| Model the data | `model-data` | 25–30% | Relationships and cardinality, date tables, role-playing dimensions, DAX measures, `CALCULATE`, time intelligence, calculation groups, Performance Analyzer |
+| Visualize and analyze the data | `visualize-analyze` | 25–30% | Choosing and formatting visuals, Copilot in reports, bookmarks, drillthrough, sync slicers, accessibility, AI visuals, forecasting, outliers |
+| Manage and secure Power BI | `manage-secure` | 15–20% | Workspaces and apps, distribution methods, gateways, scheduled refresh, endorsement, workspace roles, row-level security, sensitivity labels |
 
-The full topic lists live in `exams.config.json`, which is the single source
-of truth for taxonomy.
+The full topic lists and the five official learning paths live in
+`exams.config.json`, which is the single source of truth for taxonomy. The
+frontend mirrors the domains and learning-path titles in
+`frontend/src/lib/questions/types.ts`.
 
 ---
 
@@ -163,8 +174,11 @@ of truth for taxonomy.
 
 **Flow**:
 
-1. User selects domain, difficulty, and question count (5 / 10 / 20)
-2. Optional: enable timer (45 seconds per question, exam pace)
+1. User picks a Microsoft Learn module (or a mixed all-modules quiz) and a
+   question count
+2. Optional: enable timer (45 seconds per question). The real exam allows
+   100 minutes for roughly 40–60 questions, so the timer is deliberately
+   tighter than exam pace.
 3. Question displayed with its options
 4. On answer:
    - **Correct**: green highlight + explanation
@@ -182,16 +196,21 @@ nothing may assume four.
 {
   "id": "uuid",
   "type": "mcq",
-  "domain": "ingest-transform",
-  "topic": "Dataflows Gen2 vs Notebooks vs KQL vs T-SQL",
-  "difficulty": 1,
+  "domain": "model-data",
+  "topic": "Use DAX time intelligence functions in semantic models",
+  "difficulty": 2,
   "source": "bank",
-  "tags": ["ingest-transform", "dataflows-gen2", "level-1"],
+  "tags": ["module:dax-power-bi-time-intelligence", "path:lp3", "primary-path:lp3"],
   "content": {
-    "question": "What type of tool is a Dataflow Gen2 fundamentally classified as?",
-    "options": { "A": "A reporting tool", "B": "A cloud-based ETL tool", "C": "A row-level security engine", "D": "A streaming engine" },
+    "question": "Which requirement must a table meet before DAX time intelligence functions can use it as a date table?",
+    "options": {
+      "A": "It must be created in Power Query",
+      "B": "It must contain one row per day with no gaps across complete years",
+      "C": "It must use a text column as its key",
+      "D": "It must be on the many side of every relationship"
+    },
     "correct": "B",
-    "explanation": "Dataflows are cloud-based ETL tools for building scalable transformation processes..."
+    "explanation": "Time intelligence functions need a contiguous date column: one row per day, no gaps, spanning whole years..."
   }
 }
 ```
@@ -200,12 +219,18 @@ nothing may assume four.
 
 - Timer shown as a shrinking ring around the question number
 - Keyboard shortcuts on desktop: A/B/C/D
-- Results screen shows domain breakdown and a "review missed" CTA
+- Results screen shows domain breakdown and per-domain accuracy
 
 ### 6.2 Code Review
 
-**Purpose**: Drill the three languages DP-700 names explicitly — SQL,
-PySpark, and KQL — plus pipeline/Dataflow JSON.
+**Status**: **Switched off at launch.** `CODE_REVIEW_ENABLED` in
+`frontend/src/lib/features.ts` is `false`, mirroring `gameModes.codeReview` in
+`exams.config.json`. With it off, the Learn card, the Daily Review link, and
+the post-quiz "review missed" link are hidden, and `/learn/code-review/*`
+redirects to `/learn`. Flipping the flag restores all of it.
+
+**Purpose (when enabled)**: Drill the two formula languages PL-300 leans on —
+DAX and Power Query M.
 
 **Sub-modes**:
 
@@ -215,31 +240,33 @@ PySpark, and KQL — plus pipeline/Dataflow JSON.
 | `what-does-this-do` | Read the snippet, pick the accurate description |
 | `fill-the-blank` | Exactly one `___BLANK___`; pick the only valid completion |
 
-**Languages**: `python` (PySpark), `sql` (T-SQL), `kql`, `json` (pipeline and
-Dataflow definitions). Snippets are highlighted with real Shiki grammars.
+**Languages**: the schema and highlighter still carry the DP-700 set
+(`python`, `sql`, `kql`, `json`). Turning the mode on for PL-300 requires
+adding `dax` and `m` to `CodeReviewLanguage`, both JSON Schemas, and the Shiki
+grammar list, then authoring items. Until then the bank holds no code-review
+items and `exams.config.json` targets zero of them.
 
-**Data Fields**:
+**Data Fields (illustrative, once `dax` exists)**:
 ```json
 {
   "id": "uuid",
   "type": "code-review",
-  "domain": "monitor-optimize",
-  "topic": "Spark Performance",
+  "domain": "model-data",
+  "topic": "CALCULATE",
   "difficulty": 3,
   "content": {
     "sub_mode": "find-the-bug",
-    "language": "python",
-    "snippet": "df = spark.read.format(\"delta\").load(path)\nfor c in cols:\n    print(df.count())\n...",
-    "prompt": "Identify the performance flaw in this notebook cell.",
+    "language": "dax",
+    "snippet": "Sales LY =\nCALCULATE(\n    [Total Sales],\n    SAMEPERIODLASTYEAR('Sales'[OrderDate])\n)",
+    "prompt": "This measure returns blank in every visual. What is wrong?",
     "options": { "A": "...", "B": "...", "C": "...", "D": "..." },
     "correct": "A",
-    "explanation": "count() on an uncached dataframe recomputes the whole lineage each iteration..."
+    "explanation": "Time intelligence should reference the marked date table, not a fact-table date column..."
   }
 }
 ```
 
-Authoring guidance, including a catalogue of real Fabric traps, lives in
-`tools/author/prompts/code-review.md`.
+Authoring guidance lives in `tools/author/prompts/code-review.md`.
 
 ### 6.3 Daily Review
 
@@ -251,18 +278,16 @@ is unlimited practice without inflating either number.
 
 ### 6.4 Retired and never-built modes
 
-Recorded so the history stays legible:
+Recorded so the history stays legible. All three predate the PL-300 port:
 
-- **Flashcards** — shipped (spec 004), removed 2026-08-06. The DP-700 bank is
-  built from practice-quiz markdown whose true/false section now imports as a
-  two-option MCQ, leaving no producer of flashcard items. Migration
-  `0015_drop_flashcards.sql` dropped the type. In the 1.0 draft this mode
-  occupied §6.1.
+- **Flashcards** — shipped (spec 004), removed 2026-08-06 in the DP-700 app.
+  The bank is built from practice-quiz markdown whose true/false section
+  imports as a two-option MCQ, leaving no producer of flashcard items.
+  Migration `0015_drop_flashcards.sql` dropped the type.
 
-- **Product Identification** — specified in the 1.0 draft at §6.3, never
-  built. Replaced by Code Review (spec 006): DP-700 has thin product-breadth
-  but heavy code content, which inverts the rationale. The `product-id` type
-  never existed in the database.
+- **Product Identification** — specified in the original 1.0 draft, never
+  built. Replaced by Code Review (spec 006). The `product-id` type never
+  existed in the database.
 
 ---
 
@@ -275,8 +300,8 @@ never calls an AI API.
 
 | Path | Use |
 |---|---|
-| **Markdown import** (primary) | Author a practice quiz as markdown in `bank/knowledge/`, run `pnpm -C tools import:md`. Sections A and C become MCQs, Section B becomes two-option true/false MCQs. IDs are UUIDv5 over `<file>#<number>`, so re-import is idempotent. |
-| **Claude drafting** | `pnpm -C tools author draft` for topics the markdown doesn't cover — especially code-review items, which the quiz format does not produce. |
+| **Markdown import** (primary) | Author a practice quiz per Microsoft Learn module as markdown in `bank/knowledge/`, run `pnpm -C tools import:md`. Sections A and C become MCQs, Section B becomes two-option true/false MCQs. IDs are UUIDv5 over `<file>#<number>`, so re-import is idempotent. The header line names the PL-300 domain(s) in prose ("Prepare the data", "Model the data", "Visualize and analyze the data", "Manage and secure Power BI"). |
+| **Claude drafting** | `pnpm -C tools author draft` for topics the markdown doesn't cover. |
 
 ### 7.2 Authoring Workflow
 
@@ -293,7 +318,7 @@ never calls an AI API.
 
 ### 7.3 Prompt Design Principles
 
-- Always include: domain, topic, difficulty level, exam context ("DP-700")
+- Always include: domain, topic, difficulty level, exam context ("PL-300")
 - For generation: include existing item IDs to suppress duplicates
 - Temperature: `0.7` for generation, `0.3` for explanation rewrites
 - Always request JSON output for generation
@@ -302,7 +327,8 @@ never calls an AI API.
 
 ## 8. Data Model (Supabase)
 
-Fifteen migrations under `supabase/migrations/`. Abridged shape:
+Twenty migrations under `supabase/migrations/`, applied to the PL-300 project
+with versions `0001`–`0020`. Abridged shape:
 
 ```sql
 
@@ -310,14 +336,15 @@ Fifteen migrations under `supabase/migrations/`. Abridged shape:
 questions (
   id uuid PRIMARY KEY,
   type text,           -- 'mcq' | 'code-review'
-  domain text,         -- 'implement-manage' | 'ingest-transform' | 'monitor-optimize'
-  topic text,
+  domain text,         -- 'prepare-data' | 'model-data' | 'visualize-analyze' | 'manage-secure'
+  topic text,          -- the Microsoft Learn module title
   difficulty int,      -- 1 (easy) to 3 (hard)
   source text,         -- 'bank' | 'ai-generated'
   reviewer_id text,    -- required when source = 'ai-generated'
   reviewed_at timestamptz,
   content jsonb,       -- shape enforced per type by CHECK
   content_hash text,
+  tags text[],         -- module:<slug>, path:<id>, primary-path:<id>
   created_at timestamptz
 )
 
@@ -340,9 +367,11 @@ sessions (
   id uuid PRIMARY KEY,
   user_id uuid REFERENCES profiles ON DELETE CASCADE,
   mode text,           -- 'mcq' | 'code-review' | 'daily-review'
-  topic text, score_pct float, duration_seconds int, completed_at timestamptz
+  topic text, score_pct float, duration_seconds int, completed_at timestamptz,
+  question_count int, correct_count int
 )
 
+quiz_attempt_summaries  -- security_invoker view: attempts, best, latest per quiz
 subscriptions (...)     -- Stripe plan state
 admins (...)            -- gates /admin and question writes
 webhook_events (...)    -- Stripe webhook idempotency
@@ -386,11 +415,12 @@ Simplified **SM-2**, implemented in `frontend/src/lib/spacing.ts`:
 | Screen | Key Elements |
 |---|---|
 | **Home / Dashboard** | Daily streak, XP bar, Daily Review hero, quick-start CTAs, bank size |
-| **Mode Selector** | Two mode cards (Quiz / Code Review) with live available-item counts |
+| **Mode Selector** | Mode cards with live available-item counts — Quiz only while Code Review is off |
 | **Quiz Session** | Question + tappable options, optional timer ring, explanation panel |
-| **Code Review Session** | Highlighted snippet, prompt, four options, explanation |
-| **Results Screen** | Score, domain breakdown, XP earned, "Review Missed" CTA |
-| **Progress Dashboard** | Three-axis domain radar, streak calendar, focus areas |
+| **Code Review Session** | Highlighted snippet, prompt, four options, explanation (hidden at launch) |
+| **Results Screen** | Score, domain breakdown, XP earned |
+| **Progress Dashboard** | Four-axis domain radar, streak calendar, focus areas |
+| **History** | Past attempts per quiz with best and latest scores |
 | **Admin** | Question CRUD with live schema validation |
 
 ### 10.3 Mobile Gestures
@@ -410,45 +440,40 @@ Keyboard equivalents exist for every gesture.
 |---|---|
 | **XP Points** | `10 × correct + 50` per completed session; the first (non-extended) Daily Review batch adds `+20` |
 | **Daily Streak** | Days in a row with at least one session |
-| **Level Badges** | Foundation → Practitioner → Engineer → Expert (§5.1) |
+| **Level Badges** | Foundation → Practitioner → Analyst → Expert (§5.1) |
 | **Domain Mastery** | Per-domain accuracy on the progress radar |
 
 ---
 
 ## 12. Question Bank Seed Plan
 
-Target is **200 items**, weighted evenly across the three domains to match the
-exam's even domain weighting (`exams.config.json` → `questionTargets`).
+Target is **200 MCQ items**, weighted to the exam's domain weights
+(`exams.config.json` → `questionTargets`):
 
-Current bank — 86 items, all MCQ, generated from five Microsoft Learn module
-quizzes in `bank/knowledge/`:
+| Domain | Weight | Target |
+|---|---|---|
+| `prepare-data` | 25–30% | 55 |
+| `model-data` | 25–30% | 55 |
+| `visualize-analyze` | 25–30% | 55 |
+| `manage-secure` | 15–20% | 35 |
+| **Total** | | **200** |
 
-| Domain | MCQ | Code Review | Total |
-|---|---|---|---|
-| `implement-manage` | 52 | 0 | 52 |
-| `ingest-transform` | 34 | 0 | 34 |
-| `monitor-optimize` | 0 | 0 | 0 |
-| **Total** | **86** | **0** | **86** |
+Current state — the PL-300 database holds **no questions yet**.
+`supabase/seed/content/mcq.json` and `bank/knowledge/` still contain the
+DP-700 material inherited from the port; it uses retired domain slugs and
+cannot be seeded into the PL-300 database. Both are replaced as PL-300 module
+quizzes are written. Launch needs roughly 30–50 items; the spaced-repetition
+loop feels rich from about 150.
 
-Known gaps, in priority order:
-
-1. **`monitor-optimize` has no items.** No source module covers it yet.
-2. **Code Review has no items.** The quiz markdown contains no code snippets;
-   these must be authored via `tools/author` (§7).
-
-3. **Answer-letter distribution is skewed** — B is correct in roughly half the
-   bank, inherited from the source material. Correcting it means shuffling
-   options *and* rewriting the letter references inside explanations, which
-   cannot be done safely by pattern matching.
-
-Content sourced from the official Microsoft Learn DP-700 study guide and
-module content, paraphrased rather than copied.
+Content is sourced from the official Microsoft Learn PL-300 study guide and
+the five learning paths' module content, paraphrased rather than copied.
 
 ---
 
 ## 13. Development Phases
 
-Phases 1–4 are delivered. Feature-level specs live under `specs/`.
+Phases 1–4 were delivered in the DP-700 app and carried over unchanged.
+Feature-level specs live under `specs/`.
 
 ### Phase 1 — Foundation ✅
 
@@ -460,7 +485,7 @@ Phases 1–4 are delivered. Feature-level specs live under `specs/`.
 
 ### Phase 2 — Core Game ✅
 
-- [x] Code Review mode (spec 006) — replaced Product ID
+- [x] Code Review mode (spec 006) — replaced Product ID; switched off for PL-300 launch
 - [x] Timer for MCQ
 - [x] Results screen with domain breakdown
 - [x] User progress tracking, streak + XP
@@ -471,6 +496,7 @@ Phases 1–4 are delivered. Feature-level specs live under `specs/`.
 - [x] Spaced repetition / Daily Review (spec 008)
 - [x] Progress dashboard with radar (spec 007)
 - [x] Admin question editor (spec 013)
+- [x] Quiz history and attempt counts (spec 014)
 
 ### Phase 4 — Polish & Launch ✅
 
@@ -479,12 +505,14 @@ Phases 1–4 are delivered. Feature-level specs live under `specs/`.
 - [x] Pro tier + Stripe plumbing (spec 011)
 - [x] Lighthouse gate ≥ 90 (spec 012)
 
-### Phase 5 — DP-700 content (current)
+### Phase 5 — PL-300 port and content (current)
 
-- [ ] Fill `monitor-optimize`
-- [ ] Author code-review items across PySpark / T-SQL / KQL
-- [ ] Grow the bank toward the 200-item target
-- [ ] Resolve the answer-letter skew
+- [x] Port taxonomy, branding, and storage namespace to PL-300
+- [x] Provision Supabase (`PL-300`) and Vercel (`azure-pl-300`)
+- [ ] Replace the importer's DP-700 module map with the PL-300 Learn modules
+- [ ] Write PL-300 module quizzes and seed the first 30–50 items
+- [ ] Grow the bank toward the 200-item target, all four domains covered
+- [ ] Decide whether to enable Code Review with DAX and M
 
 ---
 
@@ -503,7 +531,7 @@ Phases 1–4 are delivered. Feature-level specs live under `specs/`.
 ## 15. Resolved Decisions
 
 1. **Auth model**: **Guest mode with local storage.** Anyone can start
-   immediately; progress lives in localStorage under the `dp700game.*`
+   immediately; progress lives in localStorage under the `pl300game.*`
    namespace. Optional magic-link sign-in migrates local progress into the
    profile at a session boundary.
 
@@ -512,9 +540,9 @@ Phases 1–4 are delivered. Feature-level specs live under `specs/`.
    stats, and the exam-day countdown — non-essential features only. No paid
    feature blocks exam preparation.
 
-3. **Azure icons**: **Moot.** The licensing question existed only for Product
-   Identification mode, which was never built (§6.4). No Microsoft icon assets
-   ship with the app.
+3. **Microsoft icons**: **Moot.** The licensing question existed only for
+   Product Identification mode, which was never built (§6.4). No Microsoft
+   icon assets ship with the app.
 
 4. **Localization**: **English only for v1.** No i18n framework; strings are
    inline.
@@ -529,7 +557,13 @@ Phases 1–4 are delivered. Feature-level specs live under `specs/`.
    schema requires only options A and B, so a true/false question needs no
    invented distractors and no new question type.
 
+7. **Code Review at launch**: **Off.** PL-300 has no PySpark, T-SQL, or KQL;
+   its formula languages are DAX and M, which the schema does not yet admit.
+   The mode ships hidden behind `CODE_REVIEW_ENABLED` rather than with an
+   empty or off-topic bank.
+
 ---
 
 *Spec 1.0 authored with Claude (Anthropic) before development kickoff. 2.0
-rewritten 2026-08-06 to describe what actually shipped.*
+rewritten 2026-08-06 to describe what shipped in the DP-700 app. 3.0
+rewritten 2026-11-30 for the PL-300 port.*

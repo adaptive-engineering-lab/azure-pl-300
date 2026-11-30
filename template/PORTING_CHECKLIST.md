@@ -20,13 +20,12 @@ File: [`frontend/src/lib/questions/types.ts`](../frontend/src/lib/questions/type
 - [ ] Update the `Domain` string-literal union:
 
   ```ts
-  // Before (DP-700):
+  // Before (PL-300):
   export type Domain =
-    | 'implement-manage'
-    | 'ingest-transform'
-    | 'monitor-optimize'
-    | 'implement-manage'
-    | 'ingest-transform';
+    | 'prepare-data'
+    | 'model-data'
+    | 'visualize-analyze'
+    | 'manage-secure';
 
   // After (AZ-900 example):
   export type Domain =
@@ -120,22 +119,22 @@ Easiest. Edit the migration in place before first `supabase db push`:
 
 ### `frontend/src/pages/LearnIndexPage.tsx`
 
-- [ ] If you set `gameModes.codeReview: false` in `exams.config.json`, hide the Code Review mode card. The page already keys off the flag — verify by running the dev server and looking at `/learn`.
+- [ ] The frontend does not read `exams.config.json` at runtime. Code Review is gated by `CODE_REVIEW_ENABLED` in [`frontend/src/lib/features.ts`](../frontend/src/lib/features.ts) — keep it in step with `gameModes.codeReview`. When it is `false` the Learn card, the Daily Review and post-quiz links are hidden and `/learn/code-review/*` redirects to `/learn`. Verify on the dev server at `/learn`. (PL-300 ships with it `false`.)
 
 ### Other copy mentions
 
-- [ ] grep for `DP-700` across the codebase and replace where it's user-facing (not in archived spec files):
+- [ ] grep for `PL-300` across the codebase and replace where it's user-facing (not in archived spec files):
 
   ```bash
-  grep -rn "DP-700" --include="*.tsx" --include="*.ts" --include="*.html" --include="*.md" \
+  grep -rn "PL-300" --include="*.tsx" --include="*.ts" --include="*.html" --include="*.md" \
     frontend/ README.md vercel.json | grep -v "specs/"
   ```
 
-- [ ] grep for the old exam title strings too (`Implementing Data Engineering Solutions`, `Fabric Data Engineer`, etc.).
+- [ ] grep for the old exam title strings too (`Power BI Data Analyst`, `Power BI`, `pl300game`, `pl-300`, etc.). Also rename the localStorage namespace in `frontend/src/lib/storage/namespace.ts` and the inline script in `index.html`, so two exam apps on the same origin (e.g. `localhost:5173`) never share saved progress.
 
 ### `README.md`
 
-- [ ] Rewrite the project-level README hero, sections that mention DP-700 specifically, and the architecture diagram captions. Most of the doc is exam-agnostic and can stay.
+- [ ] Rewrite the project-level README hero, sections that mention PL-300 specifically, and the architecture diagram captions. Most of the doc is exam-agnostic and can stay.
 
 ---
 
@@ -163,8 +162,9 @@ Easiest. Edit the migration in place before first `supabase db push`:
 ### Vercel
 
 - [ ] Create a new Vercel project, point at the new GitHub repo. `vercel.json` carries the build settings (builds in `frontend/`, publishes `frontend/dist`, SPA rewrite) — leave the dashboard's Framework Preset and build commands alone, since `vercel.json` overrides them.
+- [ ] If the project was created by the Supabase ↔ Vercel Marketplace integration, check Project Settings → Build: it may set **Root Directory** to `frontend` and **Framework** to Vite. Clear both (root `./`, framework "Other"), or the build fails with `cd: frontend: No such file or directory`. The integration's own variables (`SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_*`, …) are not the ones the app reads, and it sets them for Production only.
 - [ ] Set env vars for **both Production and Preview**: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`. Vite bakes them in at build time, so set them before the first deploy or redeploy after.
-- [ ] Trigger a deploy.
+- [ ] Trigger a deploy. If Web Analytics is enabled afterwards, redeploy: `/_vercel/insights/script.js` only exists on deployments built after it was switched on (before that the SPA rewrite serves HTML there and the console shows `Unexpected token '<'`).
 - [ ] Verify in browser: home page loads, console clean, "N questions across K domains" line reflects the new bank.
 - [ ] Verify a deep link (e.g. `/learn/quiz`) returns the app on a hard reload, not a 404 — that exercises the SPA rewrite.
 - [ ] Deployment Protection defaults to on for a team project. If the app should be publicly reachable, turn off Vercel Authentication (Project Settings → Deployment Protection) or the `.vercel.app` URLs will redirect visitors to a Vercel login.
@@ -180,7 +180,7 @@ Easiest. Edit the migration in place before first `supabase db push`:
 ## 8. Privacy + Terms
 
 - [ ] Open `frontend/src/pages/PrivacyPolicyPage.tsx` and `TermsOfServicePage.tsx`.
-- [ ] Update the exam name from "DP-700 Study" to "AZ-900 Study" (or whatever).
+- [ ] Update the exam name from "PL-300 Study" to "AZ-900 Study" (or whatever).
 - [ ] Confirm operator name, contact email, Supabase region, and governing jurisdiction are still correct (or update them).
 
 ---
@@ -200,10 +200,10 @@ If you're launching free-tier-only: do nothing. The billing surface gracefully s
 
 ## 10. Specs folder
 
-- [ ] Decide what to keep. The 13 DP-700 specs document HOW each feature was built, which is useful reference material. But they're cluttered with DP-700-specific intent and STATUS notes.
+- [ ] Decide what to keep. The 14 specs document HOW each feature was built, which is useful reference material. But they're cluttered with exam-specific intent and STATUS notes.
 - [ ] Options:
   - **Keep** as-is — historic reference, no harm.
-  - **Archive** by moving `specs/` → `specs.dp-700/` and starting a fresh `specs/` for the new exam.
+  - **Archive** by moving `specs/` → `specs.pl-300/` and starting a fresh `specs/` for the new exam.
   - **Trim** to spec.md + plan.md only, dropping tasks.md (which is exam-specific and already executed).
 
 For Option A (forking): archiving is usually right. For Option B (multi-exam in one repo): keep + reorganize.
@@ -243,7 +243,7 @@ For Option A (forking): archiving is usually right. For Option B (multi-exam in 
 
 ## Rough effort
 
-For someone who's done this once already and is forking AZ-900 / AI-900 from the DP-700 base:
+For someone who's done this once already and is forking AZ-900 / AI-900 from the PL-300 base:
 
 - **Code changes**: 30 minutes (taxonomy + types + copy)
 - **Initial content (30-50 items)**: 4-8 hours of authoring

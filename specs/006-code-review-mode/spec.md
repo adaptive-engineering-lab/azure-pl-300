@@ -2,22 +2,41 @@
 
 **Feature Branch**: `006-code-review-mode`
 **Created**: 2026-05-16
-**Status**: Draft
-**Replaces**: `006-product-id-mode` (not applicable for DP-700 — insufficient product breadth)
+**Status**: Shipped (DP-700 app); **switched off for the PL-300 launch** — see "PL-300 status" below
+**Replaces**: `006-product-id-mode` (never built — insufficient product breadth)
 
 ---
 
 ## Context
 
-DP-700 tests a learner's ability to *operate* a small set of tools deeply —
-Azure Machine Learning, Microsoft Foundry, GitHub Actions, MLflow. The exam
-regularly surfaces YAML configuration, Python API calls, and CLI snippets as
-the basis for scenario questions. Code Review mode mirrors this: a learner
-sees a real-looking snippet and must identify what is wrong, missing, or
-correct — the same cognitive skill the exam tests.
+PL-300 tests a learner's ability to work in two formula languages: DAX, for
+measures, calculated columns, and calculated tables in the semantic model,
+and Power Query M, for shaping data before it loads. Scenario questions
+regularly hinge on reading a short DAX measure or M step and spotting why it
+returns the wrong result. Code Review mode mirrors this: a learner sees a
+real-looking snippet and must identify what is wrong, missing, or correct —
+the same cognitive skill the exam tests.
 
-This mode replaces Product-ID for the DP-700 app. It is not being
-backported to AZ-104.
+The mode was built for the DP-700 app, where the snippets were PySpark,
+T-SQL, and KQL, and replaced Product-ID there.
+
+### PL-300 status
+
+Off at launch. `CODE_REVIEW_ENABLED` in `frontend/src/lib/features.ts` is
+`false` (mirroring `gameModes.codeReview: false` in `exams.config.json`):
+the Learn card and every link into the mode are hidden and
+`/learn/code-review/*` redirects to `/learn`. The pages, components, schema,
+and session logic below are unchanged and still pass their tests.
+
+Turning it on requires:
+
+1. Adding `dax` and `m` to `CodeReviewLanguage`
+   (`frontend/src/lib/questions/types.ts`), to the `language` enum in both
+   `code-review.schema.json` copies, and to the Shiki grammar list in
+   `SnippetView.tsx`.
+2. Authoring DAX / M items (see `tools/author/prompts/code-review.md`) and
+   setting a non-zero `questionTargets.byType['code-review']`.
+3. Flipping `CODE_REVIEW_ENABLED` and `gameModes.codeReview` together.
 
 ---
 
@@ -25,7 +44,7 @@ backported to AZ-104.
 
 ### User Story 1 — Learner Spots the Bug in a Snippet (Priority: P1)
 
-A learner is shown a short code or YAML snippet (8–20 lines) with a single
+A learner is shown a short code snippet (8–20 lines) with a single
 deliberate flaw. Four labelled options describe what is wrong. The learner
 picks one, sees immediate feedback — correct/incorrect, the right answer
 highlighted, and a plain-English explanation of why the flaw matters and
@@ -132,8 +151,8 @@ Pick correct and incorrect options; verify same feedback behaviour as US1.
 
 ### Functional Requirements
 
-- **FR-001**: The system MUST display code and YAML snippets with syntax
-  highlighting appropriate to the language (`python`, `yaml`, `bash`).
+- **FR-001**: The system MUST display code snippets with syntax
+  highlighting appropriate to the language (`python`, `sql`, `kql`, `json` today; `dax` and `m` planned for PL-300).
 - **FR-002**: The system MUST present exactly four labelled options (A–D)
   per item, with no pre-selection on load.
 - **FR-003**: The system MUST render the correct option in success color
@@ -149,8 +168,9 @@ Pick correct and incorrect options; verify same feedback behaviour as US1.
   `fill-the-blank`.
 - **FR-008**: The system MUST render `___BLANK___` in `fill-the-blank`
   items as a visually distinct placeholder, not as literal underscores.
-- **FR-009**: The system MUST display the language label (`Python`,
-  `YAML`, `Bash`) above or within the code block.
+- **FR-009**: The system MUST display the language label (`PySpark`,
+  `T-SQL`, `KQL`, `JSON` today; `DAX`, `M` once enabled for PL-300) above
+  or within the code block.
 - **FR-010**: The system MUST show a results screen on session completion
   with: score %, time taken, list of missed items with correct answers.
 - **FR-011**: The system MUST preserve in-progress session state across
@@ -186,29 +206,32 @@ The `content` JSONB column carries the code-review payload.
 {
   "id": "<uuid>",
   "type": "code-review",
-  "domain": "ingest-transform",
-  "topic": "Hyperparameter Tuning",
+  "domain": "model-data",
+  "topic": "Write DAX formulas for semantic models",
   "difficulty": 2,
   "source": "ai-generated",
   "reviewer_id": "XY",
   "reviewed_at": "2026-05-16T00:00:00Z",
-  "tags": ["ingest-transform", "hyperparameter-tuning", "level-2"],
+  "tags": ["module:dax-power-bi-write-formulas", "path:lp3", "primary-path:lp3"],
   "content": {
     "sub_mode": "find-the-bug",
-    "language": "python",
-    "snippet": "from azure.ai.ml.sweep import Choice, Normal\n\ncommand_job_for_sweep = job(\n    batch_size=Choice(values=[16, 32, 64]),\n    learning_rate=Normal(mu=10, sigma=3),\n)\n\nsweep_job = command_job_for_sweep.sweep(\n    sampling_algorithm=\"bayesian\",\n    primary_metric=\"accuracy\",\n    goal=\"maximize\"\n)",
-    "prompt": "This sweep job will fail at runtime. What is wrong?",
+    "language": "dax",
+    "snippet": "Total Revenue =\nSUM ( Sales[Quantity] * Sales[Unit Price] )",
+    "prompt": "This measure is rejected with an error when you commit it. What is wrong?",
     "options": {
-      "A": "Normal() is not supported with Bayesian sampling",
-      "B": "Choice() requires a range() instead of a list",
-      "C": "The goal should be set to 'minimize' for accuracy",
-      "D": "sweep() must be called before defining the search space"
+      "A": "SUM accepts only a single column reference; row-by-row multiplication needs SUMX",
+      "B": "Measures cannot reference columns from the Sales table directly",
+      "C": "Column names containing spaces must be wrapped in double quotes",
+      "D": "The measure needs a CALCULATE wrapper before it can aggregate"
     },
     "correct": "A",
-    "explanation": "Bayesian sampling only supports Choice, Uniform, and QUniform expressions. Normal and LogNormal are continuous distributions that Bayesian cannot handle — the job raises a validation error at submission. The fix is to replace Normal(mu=10, sigma=3) with Uniform(min=1, max=20) or a Choice of discrete values."
+    "explanation": "SUM is an aggregation function that takes exactly one column. Multiplying two columns is a row-level expression, so it needs an iterator: Total Revenue = SUMX ( Sales, Sales[Quantity] * Sales[Unit Price] ). SUMX evaluates the expression for each row of Sales in row context and then sums the results."
   }
 }
 ```
+
+`"language": "dax"` is illustrative: the current schema admits only the
+DP-700 set (`python`, `sql`, `kql`, `json`). See "PL-300 status" above.
 
 ### Sub-mode values and prompts
 
@@ -220,7 +243,7 @@ The `content` JSONB column carries the code-review payload.
 
 ### Language values
 
-`python` · `yaml` · `bash`
+`python` · `sql` · `kql` · `json` (shipped) — `dax` · `m` (planned for PL-300)
 
 ---
 
@@ -229,7 +252,7 @@ The `content` JSONB column carries the code-review payload.
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://dp700game.local/contracts/code-review.schema.json",
+  "$id": "https://pl300game.local/contracts/code-review.schema.json",
   "title": "Code Review Item",
   "type": "object",
   "required": ["id", "type", "domain", "topic", "difficulty", "source", "content"],
@@ -250,7 +273,7 @@ The `content` JSONB column carries the code-review payload.
       "additionalProperties": false,
       "properties": {
         "sub_mode":    { "enum": ["find-the-bug", "what-does-this-do", "fill-the-blank"] },
-        "language":    { "enum": ["python", "yaml", "bash"] },
+        "language":    { "enum": ["python", "sql", "kql", "json"] },
         "snippet":     { "type": "string", "minLength": 1, "maxLength": 2000 },
         "prompt":      { "type": "string", "minLength": 1, "maxLength": 200 },
         "options": {
@@ -278,11 +301,10 @@ The `content` JSONB column carries the code-review payload.
   "$defs": {
     "domain": {
       "enum": [
-        "implement-manage",
-        "ingest-transform",
-        "monitor-optimize",
-        "implement-manage",
-        "ingest-transform"
+        "prepare-data",
+        "model-data",
+        "visualize-analyze",
+        "manage-secure"
       ]
     },
     "source": { "enum": ["bank", "ai-generated"] }
@@ -295,14 +317,14 @@ The `content` JSONB column carries the code-review payload.
 ## Supabase migration change
 
 The only schema change needed is adding `'code-review'` to the
-`questions_type_chk` constraint. Replace the AZ-104 constraint:
+`questions_type_chk` constraint. This change was made when the mode was first built (AZ-104 → DP-700) and carries over unchanged:
 
 ```sql
 -- Before (AZ-104)
 CONSTRAINT questions_type_chk
   CHECK (type IN ('flashcard', 'mcq', 'product-id')),
 
--- After (DP-700)
+-- After (DP-700, carried into PL-300)
 CONSTRAINT questions_type_chk
   CHECK (type IN ('flashcard', 'mcq', 'code-review')),
 ```

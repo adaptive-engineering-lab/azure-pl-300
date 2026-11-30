@@ -674,9 +674,9 @@ Until those four steps happen, the **Upgrade to Pro** button on `/settings/billi
 ```bash
 ANTHROPIC_API_KEY=sk-ant-... \
 pnpm -C tools/author cli draft \
-  --type=mcq --domain=ingest-transform --topic=MLflow \
+  --type=mcq --domain=model-data --topic=CALCULATE \
   --difficulty=2 --count=10
-# → writes tools/author/drafts/2026-05-19-mcq-mlflow.json
+# → writes tools/author/drafts/2026-11-30-mcq-CALCULATE.json
 
 # Review the file by hand, delete items you don't like, then:
 pnpm -C tools/author cli promote tools/author/drafts/<file>.json --reviewer=la
@@ -708,7 +708,7 @@ specs/00X-<feature-name>/
 └── checklists/   # requirements traceability
 ```
 
-13 specs landed for the DP-700 fork (001 through 013, plus 011-pro-surfaces). Most `tasks.md` files end with a `STATUS YYYY-MM-DD` section documenting which tasks landed in compact form versus the original per-file breakdown — useful for understanding intent vs reality.
+14 specs (001 through 014, plus 011-pro-surfaces) were built in the DP-700 app and carried into PL-300 unchanged in substance; their exam references now read PL-300. Most `tasks.md` files end with a `STATUS YYYY-MM-DD` section documenting which tasks landed in compact form versus the original per-file breakdown — useful for understanding intent vs reality.
 
 The `/speckit-*` slash commands (`/speckit-tasks`, `/speckit-implement`, `/speckit-analyze`) are how this codebase was driven from specs to code.
 

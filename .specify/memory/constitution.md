@@ -1,6 +1,27 @@
 <!--
 SYNC IMPACT REPORT
 ==================
+Version change: 2.0.0 → 3.0.0
+Bump rationale: MAJOR. The product was ported from DP-700 to PL-300.
+Principle II fixes the domain set, and that set changed from the three
+DP-700 domains to the four PL-300 domains (prepare-data, model-data,
+visualize-analyze, manage-secure) — a backward-incompatible redefinition.
+
+Modified principles:
+- II. "Domain-Aligned Content Integrity": domain set is now the four
+  official PL-300 domains; item types listed as the shipped ones
+  (MCQ, code-review) instead of the retired flashcard / product-ID.
+
+Sections updated: title; spec references now point at
+PL300-Game-Spec.md (renamed from DP700-Game-Spec.md, section numbers
+unchanged).
+
+Templates: no template edits required. CLAUDE.md unchanged.
+
+Spec sync: PL300-Game-Spec.md 3.0 rewritten in the same change set.
+
+--- Previous report (1.0.0 → 2.0.0) ---
+
 Version change: 1.0.0 → 2.0.0
 Bump rationale: MAJOR. The "Technology & Platform Constraints" section
 previously listed Anthropic Claude (via /api/ai edge function) as a
@@ -25,7 +46,7 @@ Sections updated:
 
 Templates: no template edits required. CLAUDE.md unchanged.
 
-Spec sync: DP700-Game-Spec.md updated in same change set
+Spec sync: DP700-Game-Spec.md (now PL300-Game-Spec.md) updated in same change set
 (§3.2 backend table, §6.1/§6.2 AI Enhancement blocks, §7 rewritten as
 "AI-Assisted Content Authoring (Offline)", §13 Phase 3 repurposed).
 
@@ -33,7 +54,7 @@ Deferred / TODOs: §15 open questions still being walked through
 interactively; will land in spec as decisions are made.
 -->
 
-# DP-700 Learning Game Constitution
+# PL-300 Learning Game Constitution
 
 ## Core Principles
 
@@ -52,10 +73,11 @@ breaks the habit-forming loop the product depends on.
 
 ### II. Domain-Aligned Content Integrity
 
-Every question, flashcard, and product-ID item MUST carry an explicit
+Every question item (MCQ and code-review) MUST carry an explicit
 `domain`, `topic`, `difficulty`, and `source` field as defined in the spec's
-data model. The domain set is fixed to the three official DP-700 exam
-domains; new domains require a constitution amendment. AI-generated content
+data model. The domain set is fixed to the four official PL-300 exam
+domains (`prepare-data`, `model-data`, `visualize-analyze`,
+`manage-secure`); new domains require a constitution amendment. AI-generated content
 MUST be tagged `source: "ai-generated"` and MUST NOT be promoted into the
 seeded bank without human review.
 
@@ -68,7 +90,7 @@ weak-area dashboard, and the level-progression gates.
 The production runtime MUST NOT make outbound calls to any AI provider.
 Claude is used **only** by the maintainer, offline, to draft and refine
 question-bank entries. All AI-authored items MUST be validated against
-the JSON schemas in DP700-Game-Spec.md §8, reviewed by a human, tagged
+the JSON schemas in PL300-Game-Spec.md §8, reviewed by a human, tagged
 `source: "ai-generated"`, and committed to the seed bank before reaching
 users. Any future proposal to add a runtime AI feature ("Explain more",
 on-demand generation, weak-area summaries) requires an amendment of
@@ -129,7 +151,7 @@ requires a MAJOR version bump of this constitution:
 ## Development Workflow & Quality Gates
 
 - **Phased delivery**: Work proceeds in the four phases defined in
-  DP700-Game-Spec.md §13. A later phase MUST NOT consume scope from
+  PL300-Game-Spec.md §13. A later phase MUST NOT consume scope from
   an earlier phase without rebaselining the spec.
 - **Specs precede code**: Every feature branch MUST originate from a
   spec under `specs/###-feature-name/` produced by `/speckit-specify`,
@@ -169,4 +191,4 @@ reviewer MUST approve the amendment in addition to any code review.
 feature against the Constitution Check gate using the principles
 above. Unjustified violations block plan acceptance.
 
-**Version**: 2.0.0 | **Ratified**: 2026-05-11 | **Last Amended**: 2026-05-11
+**Version**: 3.0.0 | **Ratified**: 2026-05-11 | **Last Amended**: 2026-11-30

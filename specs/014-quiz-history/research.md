@@ -9,7 +9,7 @@ Each section records a decision, why it was made, and what was rejected. Line re
 | Concern | Where | Behavior |
 | --- | --- | --- |
 | Finishing a quiz | `frontend/src/pages/QuizSessionPage.tsx` `nextQuestion()` | Calls `recordSession({ mode: 'mcq', topic, scorePct, durationSeconds })`. `topic` is the module title, or `null` for the mixed quiz. Leaving mid-quiz records nothing (already meets FR-004). |
-| Local session record | `frontend/src/lib/store/index.ts` `recordSession` | Prepends a `GuestSession` with a client `crypto.randomUUID()` id to `sessions[]`, capped at `SESSIONS_CAP = 500`. Persisted to localStorage (`dp700game.v1.state`). |
+| Local session record | `frontend/src/lib/store/index.ts` `recordSession` | Prepends a `GuestSession` with a client `crypto.randomUUID()` id to `sessions[]`, capped at `SESSIONS_CAP = 500`. Persisted to localStorage (`pl300game.v1.state`). |
 | Server push of sessions | `frontend/src/components/MigrationPrompt.tsx`, mounted in `AppShell` | Runs **once per AppShell mount** for a signed-in user. It calls `executeMigration` (selects existing ids, inserts the rest) and then `hydrateStoreFromServer`. There's no push when a quiz finishes. |
 | Hydrate | `frontend/src/lib/migration/hydrate.ts` → store `hydrateFromServer` | **Replaces** local `sessions[]` with the newest 500 server rows. |
 | Profile push | `frontend/src/lib/auth/AuthProvider.tsx` | Debounced store subscription pushes `profile` while signed in. This is the pattern to copy. |

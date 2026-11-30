@@ -154,7 +154,7 @@ On History, the learner can narrow the list by quiz, by date range (Last 7 days 
 
 ## Assumptions
 
-- The pass mark is 70% (≥ 70% passes). That matches the DP-700 exam's pass bar of 700/1000. It's fixed for v1 and applies to every quiz.
+- The pass mark is 70% (≥ 70% passes). That matches the PL-300 exam's pass bar of 700/1000. It's fixed for v1 and applies to every quiz.
 - A quiz is identified by its module title, as the quiz picker shows it today. If a module is renamed, attempts made under the old name are treated as a different quiz.
 - Attempts are kept for as long as the account exists. There's no separate retention limit.
 - Score % is rounded to a whole number, as the results screen does today. Duration is shown as minutes and seconds.
