@@ -4884,6 +4884,1110 @@
     }
   },
   {
+    "id": "4a09da2a-24d6-5295-bc26-25c6b0bd410c",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "What is the Power BI service?",
+      "options": {
+        "A": "A desktop application for building data models",
+        "B": "The Software as a Service (SaaS) part of Power BI, accessed through a web browser",
+        "C": "A mobile app for viewing dashboards offline",
+        "D": "A command-line tool for deploying reports"
+      },
+      "correct": "B",
+      "explanation": "You typically build a report in Power BI Desktop and publish it to the service at app.powerbi.com, where users consume and interact with it."
+    }
+  },
+  {
+    "id": "4bdab4d1-f8f8-58db-b5a8-2adb9fcc092e",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How does a dashboard differ from a report?",
+      "options": {
+        "A": "A dashboard can have many pages, while a report has one",
+        "B": "A dashboard can use only one semantic model",
+        "C": "A dashboard offers more interactive features, such as drilling down",
+        "D": "A dashboard is a single page that can hold visuals from multiple reports and semantic models"
+      },
+      "correct": "D",
+      "explanation": "Reports can have many pages but use only one semantic model, and they offer richer interactivity such as filtering and drilling down."
+    }
+  },
+  {
+    "id": "4fbea113-fb0c-5331-8c68-352cc2fdf362",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "In a dashboard, what is a tile?",
+      "options": {
+        "A": "A visual pinned to the dashboard from a report",
+        "B": "A report page embedded in a workspace",
+        "C": "A folder inside a workspace",
+        "D": "A filter applied to every visual on the dashboard"
+      },
+      "correct": "A",
+      "explanation": "A dashboard can contain tiles from multiple reports. Because it's a single page, an effective dashboard shows only the key highlights and links readers to the reports for detail."
+    }
+  },
+  {
+    "id": "11cfb4be-3cdf-571e-b697-cd7caeb8b3a2",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which feature do dashboards support that reports don't?",
+      "options": {
+        "A": "Subscriptions",
+        "B": "Favorites",
+        "C": "Alerts on certain tiles",
+        "D": "Natural language queries"
+      },
+      "correct": "C",
+      "explanation": "Both dashboards and reports allow subscriptions, favorites, and natural language queries, but only dashboards support alerts."
+    }
+  },
+  {
+    "id": "40d632d2-59c3-5485-a31a-0eebc49cc586",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Where can you create a dashboard?",
+      "options": {
+        "A": "Only in the Power BI service",
+        "B": "Only in Power BI Desktop",
+        "C": "In both Power BI Desktop and the Power BI service",
+        "D": "Only in Power BI Report Builder"
+      },
+      "correct": "A",
+      "explanation": "Dashboards aren't available in Power BI Desktop. You create one by pinning visuals from reports in the service."
+    }
+  },
+  {
+    "id": "dddd4421-ce40-5d2b-bc65-87b429011326",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A workspace uses the Power BI Pro workspace type. Which license must every user who accesses it have?",
+      "options": {
+        "A": "A free Microsoft Fabric license",
+        "B": "A Power BI Pro or Premium Per User (PPU) license",
+        "C": "Only a Microsoft 365 license",
+        "D": "No license is needed to access a workspace"
+      },
+      "correct": "B",
+      "explanation": "The Pro workspace type suits small to medium teams, but doesn't support advanced features such as larger model sizes or AI capabilities."
+    }
+  },
+  {
+    "id": "1755e0df-9fa7-5f3d-b411-d571251a6f74",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How many scheduled data refreshes per day does a Premium Per User (PPU) workspace support?",
+      "options": {
+        "A": "Up to 4",
+        "B": "Up to 8",
+        "C": "Up to 24",
+        "D": "Up to 48"
+      },
+      "correct": "D",
+      "explanation": "PPU adds advanced capabilities to Pro features, including 48 scheduled refreshes per day, AI-powered features, and larger semantic models."
+    }
+  },
+  {
+    "id": "760be067-dfcf-5738-aaca-3859630567e0",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which workspace role has read-only access to reports and dashboards?",
+      "options": {
+        "A": "Contributor",
+        "B": "Member",
+        "C": "Viewer",
+        "D": "Admin"
+      },
+      "correct": "C",
+      "explanation": "Viewers can view and interact with reports and dashboards without making changes. Contributors, Members, and Admins can all change content."
+    }
+  },
+  {
+    "id": "e20996cf-5797-5607-b558-a8dcde298bb7",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which workspace role can publish and update apps but can't delete the workspace?",
+      "options": {
+        "A": "Contributor",
+        "B": "Member",
+        "C": "Viewer",
+        "D": "Admin"
+      },
+      "correct": "B",
+      "explanation": "Members manage content, publish and update apps, share items, and modify data settings, but can't delete the workspace or manage Admin roles. Only Admins can delete the workspace."
+    }
+  },
+  {
+    "id": "99a36406-d9bd-56e3-88ef-a9d318add56d",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You republish a modified report from Power BI Desktop. What does Power BI do before replacing the published semantic model?",
+      "options": {
+        "A": "It shows how many workspaces, reports, and dashboards are potentially affected and asks you to confirm",
+        "B": "It creates a second copy of the semantic model with a version number",
+        "C": "It deletes every dashboard tile that uses the semantic model",
+        "D": "It sends an email to every workspace member"
+      },
+      "correct": "A",
+      "explanation": "The semantic model is published with the report, so replacing it can affect other content built on it."
+    }
+  },
+  {
+    "id": "3b26e12e-b971-5d1a-917e-f63d71037b42",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You upload a .pbix file to a workspace from a SharePoint site. How does the Power BI service handle later changes to that file?",
+      "options": {
+        "A": "It never picks up changes; you must upload the file again",
+        "B": "It picks up changes only when the report owner signs in",
+        "C": "It syncs changes only during a manual refresh",
+        "D": "It keeps a connection to the file and syncs changes approximately every hour"
+      },
+      "correct": "D",
+      "explanation": "Files uploaded from OneDrive for work or school or SharePoint stay connected. A file uploaded from your computer through Browse has no such connection."
+    }
+  },
+  {
+    "id": "a183577d-40c4-5d5e-8f7c-e5af94ef9902",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How many levels deep can you nest subfolders in a workspace?",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "10",
+        "D": "There's no limit"
+      },
+      "correct": "C",
+      "explanation": "You can create nested subfolders up to 10 levels deep, and move single or multiple items into folders and subfolders."
+    }
+  },
+  {
+    "id": "7a5fb977-a025-5143-bebd-8d39e6297b56",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? My Workspace is private to an individual user.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "My Workspace is private. Shared workspaces can be accessed by multiple users with assigned roles."
+    }
+  },
+  {
+    "id": "d9d90209-f6bb-5bc7-8b9d-e73889a9dfeb",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? When you publish a report from Power BI Desktop, only the report is published and the semantic model stays on your computer.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "The semantic model is published with the report, so its tables, relationships, and measures are available in the service for new reports or dashboards."
+    }
+  },
+  {
+    "id": "e41549b2-e88a-503e-a776-677e119f49d4",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? Users with only a Power BI Pro license can access content in a Premium Per User (PPU) workspace.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "PPU workspaces can only be accessed by other PPU-licensed users, which makes them less flexible for broad sharing."
+    }
+  },
+  {
+    "id": "b96db7a8-e31d-5d21-a16e-80778a718826",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-1",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? You can assign workspace roles to security groups, Microsoft 365 groups, and distribution lists, as well as to individuals. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Workspace roles can go to individuals and to user groups, including security groups, Microsoft 365 groups, and distribution lists."
+    }
+  },
+  {
+    "id": "5ee141ae-0f27-5e26-aca3-d2aa29478873",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-2",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A whole department needs a curated set of related reports and dashboards in one place. You want to control what's included and when updates are released, without sharing each item or managing the workspace access list. What should you do?",
+      "options": {
+        "A": "Publish an app from the workspace",
+        "B": "Email the .pbix file to the department",
+        "C": "Add everyone to the workspace as Admins",
+        "D": "Share each report individually"
+      },
+      "correct": "A",
+      "explanation": "Apps package related content in one place, give the designer control over what's included and who can access it, and release updates as new app versions. Emailing .pbix files causes version control problems."
+    }
+  },
+  {
+    "id": "1799c4d5-4852-5076-a232-4c8e6c25f21d",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-2",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A colleague needs to create, edit, and delete reports in a workspace, but shouldn't publish apps, share items, or change workspace settings. Which role should you assign?",
+      "options": {
+        "A": "Viewer",
+        "B": "Contributor",
+        "C": "Member",
+        "D": "Admin"
+      },
+      "correct": "B",
+      "explanation": "Contributors can create, edit, and delete content, but don't control app publishing, sharing, or workspace settings. Members can publish apps and share items."
+    }
+  },
+  {
+    "id": "687b9b91-73e7-51aa-ac32-be1a034048c3",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-2",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A team needs to create dataflows, pipelines, and data warehouses, and wants real-time streaming and enterprise-grade performance. Which workspace type should you choose?",
+      "options": {
+        "A": "My Workspace",
+        "B": "Power BI Pro",
+        "C": "Fabric Capacity",
+        "D": "Premium Per User"
+      },
+      "correct": "C",
+      "explanation": "A Fabric Capacity workspace allocates dedicated cloud resources and supports all advanced features, including dataflows, pipelines, data warehouses, and real-time streaming."
+    }
+  },
+  {
+    "id": "c707eaec-f057-5354-bb60-ca3581c68e35",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage workspaces in Power BI service",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-workspaces-in-power-bi-service",
+      "level-2",
+      "order:18",
+      "module:manage-workspaces-power-bi-service",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You want to publish reports from Power BI Desktop straight into a specific folder in a workspace. What should you do first?",
+      "options": {
+        "A": "Upload the report from OneDrive instead",
+        "B": "Ask a workspace Admin to create a dashboard",
+        "C": "Convert the workspace to My Workspace",
+        "D": "Enable the Publish dialogs support folder selection setting in Power BI Desktop's Preview features"
+      },
+      "correct": "D",
+      "explanation": "With the setting enabled, the publish dialog lets you choose a folder in the service, which is a preview feature."
+    }
+  },
+  {
+    "id": "a6fa70fa-a752-5960-9d12-605099c55152",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "What does an on-premises data gateway do?",
+      "options": {
+        "A": "Connects on-premises data sources to Power BI and other Microsoft cloud services without moving the data to the cloud",
+        "B": "Copies on-premises databases into the Power BI service",
+        "C": "Converts Import mode models to DirectQuery",
+        "D": "Encrypts reports before they're published"
+      },
+      "correct": "A",
+      "explanation": "The gateway also serves Power Automate and Power Apps. It transfers data securely between on-premises systems and the cloud."
+    }
+  },
+  {
+    "id": "5a707536-946d-57ae-a865-c3af2836d85b",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which gateway mode lets only one user connect to data sources, works only with Power BI, and can't be shared?",
+      "options": {
+        "A": "Standard mode",
+        "B": "Virtual network (VNet) data gateway",
+        "C": "Personal mode",
+        "D": "Cloud mode"
+      },
+      "correct": "C",
+      "explanation": "A personal mode gateway runs on your local computer, which needs to stay online. Standard mode lets multiple users connect to multiple data sources."
+    }
+  },
+  {
+    "id": "d08ac46e-6410-5e5c-9850-2139e2cda391",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "When the service queries an on-premises source through a gateway, where does the gateway cloud service push the request?",
+      "options": {
+        "A": "Azure Data Factory",
+        "B": "Azure Event Hubs",
+        "C": "The Power BI Desktop file",
+        "D": "Azure Service Bus"
+      },
+      "correct": "D",
+      "explanation": "The cloud service sends the query and encrypted credentials to the gateway queue, the gateway cloud service pushes the request to Service Bus, and the gateway picks it up, decrypts the credentials, and runs the query."
+    }
+  },
+  {
+    "id": "9f3404f9-7147-5adf-b676-ab0f1dce2720",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Where in the Power BI service do you add a data source to a gateway?",
+      "options": {
+        "A": "Workspace settings > Premium",
+        "B": "Settings > Manage connections and gateways",
+        "C": "The semantic model's Endorsement settings",
+        "D": "The Admin portal's Tenant settings"
+      },
+      "correct": "B",
+      "explanation": "You provide the gateway cluster, a connection name and type, the server and database names, and an authentication method: Basic, Windows, OAuth 2.0, or Service Principal."
+    }
+  },
+  {
+    "id": "6ce79ebb-1289-5b27-8f4e-704c7a5fd94e",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which data source doesn't need a gateway for scheduled refresh?",
+      "options": {
+        "A": "An on-premises SQL Server database",
+        "B": "SharePoint Online",
+        "C": "A file share on a local server",
+        "D": "An Oracle database in your own datacenter"
+      },
+      "correct": "B",
+      "explanation": "Cloud services don't need a gateway because the data is already in the cloud. You only provide credentials for the connection."
+    }
+  },
+  {
+    "id": "d3c13a4d-24c7-535d-92e5-799370060d3a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Your semantic model is on shared capacity. How many daily refresh time slots can you configure?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "48"
+      },
+      "correct": "C",
+      "explanation": "Shared capacity allows up to eight daily time slots; Power BI Premium allows 48."
+    }
+  },
+  {
+    "id": "928b4c9f-3cfb-5db1-99bb-d1fa94bc6e69",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You schedule a refresh for 8:00 AM. When does Power BI start it?",
+      "options": {
+        "A": "Exactly at 8:00 AM, every time",
+        "B": "At the next full hour after 8:00 AM",
+        "C": "Only after a user opens the report",
+        "D": "On a best-effort basis, aiming for within 15 minutes, with a delay of up to an hour possible"
+      },
+      "correct": "D",
+      "explanation": "The delay can happen when the service can't allocate the resources sooner."
+    }
+  },
+  {
+    "id": "39b8ce45-5774-5aea-9504-8240225bf311",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "After how many consecutive failures does Power BI disable a refresh schedule?",
+      "options": {
+        "A": "Four",
+        "B": "Two",
+        "C": "Ten",
+        "D": "It never disables the schedule automatically"
+      },
+      "correct": "A",
+      "explanation": "The schedule is also disabled after two months without visits to the report or its dashboards, or after an unrecoverable error such as expired credentials. You can't change the failure threshold."
+    }
+  },
+  {
+    "id": "e906bca6-08c2-54ee-8428-f4c0f60a34b9",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which two parameters does incremental refresh use to filter the data?",
+      "options": {
+        "A": "StartDate and EndDate",
+        "B": "RangeStart and RangeEnd",
+        "C": "RefreshFrom and RefreshTo",
+        "D": "MinDate and MaxDate"
+      },
+      "correct": "B",
+      "explanation": "Both are Date/Time parameters. In Power BI Desktop they limit the imported data; in the service they become the sliding window that decides which data to pull."
+    }
+  },
+  {
+    "id": "e49aed2f-4cf8-5232-8b72-895b281ec225",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You filter OrderDate with the incremental refresh parameters. Which condition avoids counting rows twice?",
+      "options": {
+        "A": "OrderDate is after RangeStart and before or equal to RangeEnd",
+        "B": "OrderDate is after or equal to RangeStart and after or equal to RangeEnd",
+        "C": "OrderDate is after or equal to RangeStart and before RangeEnd",
+        "D": "OrderDate is before or equal to RangeStart and before or equal to RangeEnd"
+      },
+      "correct": "C",
+      "explanation": "Including the start and excluding the end means a row on a boundary falls into exactly one partition."
+    }
+  },
+  {
+    "id": "a224bfb3-5d0d-59a4-a723-40a3c0cec385",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Who can certify a semantic model?",
+      "options": {
+        "A": "Any user with write permissions on the workspace",
+        "B": "Anyone who can view the semantic model",
+        "C": "Only the semantic model's original author",
+        "D": "Only authorized users; other users can request certification"
+      },
+      "correct": "D",
+      "explanation": "Certification is a selective process. If the option is greyed out, admins can provide a link that explains how to get the model certified."
+    }
+  },
+  {
+    "id": "324423d7-d15f-591d-b36b-6583ca70677d",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "What do you need in order to promote a semantic model?",
+      "options": {
+        "A": "Write permissions on the workspace that contains it",
+        "B": "A Fabric capacity",
+        "C": "Approval from a Power BI administrator",
+        "D": "The Viewer role on the workspace"
+      },
+      "correct": "A",
+      "explanation": "Promotion highlights content you think is valuable and ready for others, and adds a badge in the Endorsement column."
+    }
+  },
+  {
+    "id": "c1df0aa4-ab63-5de4-b4c8-465f83375658",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? An on-demand refresh changes the time of the next scheduled refresh.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "An on-demand refresh, using Refresh now, doesn't affect the next scheduled refresh time. It's useful for getting the latest data or testing a gateway configuration."
+    }
+  },
+  {
+    "id": "7d8ebf05-3612-56ea-a45a-0a39d0790b24",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? Query caching caches queries only for the initial page that a user lands on, not for later interactions with the report.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Caching happens the first time a user opens the report, for the landing page only. Cached results respect bookmarks, default filters, and security labels, and are specific to the user."
+    }
+  },
+  {
+    "id": "8e4818a6-c173-5047-80a7-d3ca55b11aee",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? Incremental refresh should only be used on data sources and queries that support query folding.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Without query folding, incremental refresh still pulls all the data, possibly several times, which gives a poor experience."
+    }
+  },
+  {
+    "id": "79da110c-f548-5a7c-a124-a30ffb470f3d",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-1",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? Any workspace role, including Viewer, can open a workspace's lineage view. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Every workspace has a lineage view, but you need at least the Contributor role to see it."
+    }
+  },
+  {
+    "id": "7315de58-62de-5d24-80c9-0d7d8208b116",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-2",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You're the only report creator in your organization. Your reports refresh from Excel files on your own computer, and no one else needs the connection. Which gateway fits?",
+      "options": {
+        "A": "A standard mode gateway shared with the whole organization",
+        "B": "A virtual network (VNet) data gateway",
+        "C": "No gateway, because the files are local",
+        "D": "A personal mode gateway installed on your computer, which must stay online for refresh"
+      },
+      "correct": "D",
+      "explanation": "Personal mode suits a sole report creator. Local files still need a gateway, because they aren't in the cloud."
+    }
+  },
+  {
+    "id": "b5b791a6-c6a2-5f2f-9b00-a64f9af10435",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-2",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A Sales table holds millions of rows covering five years. Only the last 10 days of data ever change, and full refreshes are slow. What should you do?",
+      "options": {
+        "A": "Increase the number of scheduled refresh time slots",
+        "B": "Switch to on-demand refreshes only",
+        "C": "Define an incremental refresh policy that stores five years and refreshes the last 10 days, then publish to the service",
+        "D": "Split the table into one semantic model per year"
+      },
+      "correct": "C",
+      "explanation": "The first refresh loads the history, and later refreshes only reload the last 10 days, which is quicker, more reliable, and uses fewer resources."
+    }
+  },
+  {
+    "id": "94dae845-99db-5dcc-8ddb-1bfbfbe90577",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-2",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Reports on a Premium capacity are slow to load. Their semantic model is refreshed rarely but opened often. What should you do?",
+      "options": {
+        "A": "Turn on query caching for the semantic model in its settings",
+        "B": "Certify the semantic model",
+        "C": "Disable the scheduled refresh",
+        "D": "Use a personal mode gateway"
+      },
+      "correct": "A",
+      "explanation": "Query caching suits models that are refreshed rarely but accessed often, and it's available on Fabric, Premium, or Embedded capacity. Certification doesn't change performance."
+    }
+  },
+  {
+    "id": "1dfe6671-2d85-51a9-9a5e-1f855385bdcc",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Manage semantic models in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "manage-semantic-models-in-power-bi",
+      "level-2",
+      "order:19",
+      "module:manage-datasets-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "The database team plans to take an on-premises SQL Server offline for maintenance. You need to know which semantic models and reports across the organization will be affected. What should you use?",
+      "options": {
+        "A": "The refresh history of one semantic model",
+        "B": "Data source impact analysis in lineage view",
+        "C": "Query caching",
+        "D": "The Endorsement settings"
+      },
+      "correct": "B",
+      "explanation": "It shows where a data source is used across the organization, which helps when a source goes offline. Semantic model impact analysis does the same for a model's downstream content."
+    }
+  },
+  {
     "id": "670b8208-dd8d-5c45-bd67-fae37d9af25e",
     "type": "mcq",
     "domain": "manage-secure",
@@ -5349,6 +6453,1662 @@
       },
       "correct": "D",
       "explanation": "A dashboard is a single page of the most important information, and selecting a tile opens the detailed report. A dashboard can combine tiles from several reports, which a single report page cannot do without duplicating visuals."
+    }
+  },
+  {
+    "id": "c55d8319-6abd-5b66-bfff-d25c0f5260da",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Why are workspace roles described as \"all-or-nothing\"?",
+      "options": {
+        "A": "A role can only be assigned to one user at a time",
+        "B": "Every role has full edit rights",
+        "C": "Users with access to a workspace can see all its items; you can't exclude specific items",
+        "D": "Removing a user deletes all the content they created"
+      },
+      "correct": "C",
+      "explanation": "That's why item-level sharing and apps exist, for when only some content should reach an audience."
+    }
+  },
+  {
+    "id": "fa25441f-58a7-5705-9e2d-f4ac567e540b",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "In which workspace role is row-level security (RLS) enforced?",
+      "options": {
+        "A": "Viewer",
+        "B": "Contributor",
+        "C": "Member",
+        "D": "Admin"
+      },
+      "correct": "A",
+      "explanation": "RLS is enforced only for Viewers, which makes the Viewer role useful for sharing sensitive or restricted data securely."
+    }
+  },
+  {
+    "id": "0ac55f1f-64e8-5f48-8c3e-bde8389704e0",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which users can a workspace Member add to the workspace?",
+      "options": {
+        "A": "Users at any role, including Admin",
+        "B": "No one; only Admins can add users",
+        "C": "Only Viewers",
+        "D": "Users at Contributor level or below, without changing or removing existing users"
+      },
+      "correct": "D",
+      "explanation": "Only an Admin can change or remove existing users. Members can also publish, unpublish, and change permissions for apps."
+    }
+  },
+  {
+    "id": "db3ee210-0090-5072-a1bc-871feb78440a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You share a report directly with a colleague. What can they do?",
+      "options": {
+        "A": "Edit the report and republish it",
+        "B": "View and interact with it, and access its semantic model unless RLS applies",
+        "C": "See every other item in the workspace",
+        "D": "Only see a static image of the report"
+      },
+      "correct": "B",
+      "explanation": "Item-level sharing doesn't let recipients edit, and it doesn't expose the rest of the workspace."
+    }
+  },
+  {
+    "id": "771ce4ab-643c-584c-aad2-660e7bfafdbd",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which audiences can a sharing link be configured for?",
+      "options": {
+        "A": "People in your organization, People with existing access, or Specific people",
+        "B": "Viewers, Contributors, or Members",
+        "C": "Pro users, PPU users, or free users",
+        "D": "Security groups only"
+      },
+      "correct": "A",
+      "explanation": "Each option gives a different level of control. You can also grant access directly to individuals or groups."
+    }
+  },
+  {
+    "id": "2ff156c5-235b-5adc-8541-38e6d985db7c",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How many workspace apps can a single workspace publish?",
+      "options": {
+        "A": "Up to 25",
+        "B": "One",
+        "C": "One per audience",
+        "D": "There's no limit"
+      },
+      "correct": "B",
+      "explanation": "A workspace publishes only one workspace app, and its content must come from that workspace. Org apps remove this limit."
+    }
+  },
+  {
+    "id": "d400f5e4-a5cf-5542-8917-4540cc1d8b12",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "What happens when you unpublish a workspace app?",
+      "options": {
+        "A": "The workspace and all its content are deleted",
+        "B": "The app is hidden from new users but stays available to existing ones",
+        "C": "The app is removed from all users, and their customizations such as bookmarks and comments are deleted",
+        "D": "Only the app's theme is reset"
+      },
+      "correct": "C",
+      "explanation": "The workspace and its contents stay intact."
+    }
+  },
+  {
+    "id": "b85165cf-8c3c-5226-9a28-dc7fb73bd76a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How many audience groups can you create for one app?",
+      "options": {
+        "A": "3",
+        "B": "10",
+        "C": "100",
+        "D": "25"
+      },
+      "correct": "D",
+      "explanation": "Audiences let one app show different content to different groups, instead of creating several apps or workspaces."
+    }
+  },
+  {
+    "id": "4a8102e8-5405-51eb-9516-4f1936c24280",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How many users and user groups combined can have access to one app?",
+      "options": {
+        "A": "1,000",
+        "B": "10,000",
+        "C": "25,000",
+        "D": "There's no limit"
+      },
+      "correct": "B",
+      "explanation": "Use security groups rather than individual accounts to stay within the limit."
+    }
+  },
+  {
+    "id": "ae03db7a-84f2-5c31-af84-b7264502d66f",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do changes to an org app reach its consumers?",
+      "options": {
+        "A": "They're visible immediately after you save, with no separate publish step",
+        "B": "Only after you select Update app",
+        "C": "Only after each consumer reinstalls the app",
+        "D": "Only after the next scheduled refresh"
+      },
+      "correct": "A",
+      "explanation": "Workspace apps need an explicit update. Org app consumers also don't install the app; it appears in their item lists, such as Recent."
+    }
+  },
+  {
+    "id": "18182a86-5bc5-5e67-874e-7e6aa07ba17f",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Before anyone can create an org app, which tenant setting must a Fabric administrator enable?",
+      "options": {
+        "A": "Allow XMLA endpoints",
+        "B": "Enable usage metrics",
+        "C": "Users can discover and create org apps",
+        "D": "Publish to web"
+      },
+      "correct": "C",
+      "explanation": "The workspace must also be Pro, Fabric trial, Premium capacity, or Fabric capacity, and the creator needs at least the Contributor role."
+    }
+  },
+  {
+    "id": "39ce546f-c422-5e43-91f9-462a6173efbe",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A report and its semantic model have different sensitivity labels. You download the .pbix file from the service. Which label does the file get?",
+      "options": {
+        "A": "The report's label",
+        "B": "The semantic model's label",
+        "C": "No label",
+        "D": "The more restrictive of the two labels"
+      },
+      "correct": "D",
+      "explanation": "In the other direction, a label applied to a .pbix file in Power BI Desktop is inherited by the report and semantic model when you publish."
+    }
+  },
+  {
+    "id": "2d4c63d2-8dd7-5b60-9696-a55b98d68a26",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? All the content in a workspace app must come from the workspace that publishes it.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "This keeps the app tightly coupled to its source workspace and simplifies management."
+    }
+  },
+  {
+    "id": "c47da5b4-b50d-5ab2-a37d-5aa9190de78c",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? A workspace Viewer can create an org app.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "You need at least the Contributor role to create an org app. Changes that affect consumer access need Admin or Member permissions."
+    }
+  },
+  {
+    "id": "801d4c14-4568-5220-a50e-17e9c72a27de",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? A sensitivity label stays on content when it's exported to supported formats such as Excel, PowerPoint, or PDF.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Labels from Microsoft Purview Information Protection travel with the data, so the protection settings apply outside Power BI too."
+    }
+  },
+  {
+    "id": "4b0e9988-6b53-5111-85b3-d9848c81917b",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-1",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? The Viewer role is enough to see the usage metrics for a report. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Usage metrics need a Pro or PPU license, at least the Contributor role, and usage metrics enabled by a Fabric administrator."
+    }
+  },
+  {
+    "id": "0e70d4db-b25d-5cb0-a470-0d1a65cb67d4",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-2",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "The sales, marketing, and finance teams each need a different set of reports from the same workspace. You want one place to manage what each team sees. What should you do?",
+      "options": {
+        "A": "Create a workspace for each team",
+        "B": "Publish one app with an audience for each team, and assign security groups to the audiences",
+        "C": "Add every team member to the workspace as a Viewer",
+        "D": "Share each report separately with each person"
+      },
+      "correct": "B",
+      "explanation": "Hide or show each item per audience, so users see only the content for their role. Separate workspaces add management overhead."
+    }
+  },
+  {
+    "id": "7b387cbe-0ecd-5bb4-bb83-7ec2e16830cc",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-2",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You need to give an external partner access to one report, without exposing anything else in the workspace. What should you use?",
+      "options": {
+        "A": "Give the partner the Viewer role in the workspace",
+        "B": "Publish a workspace app to the whole organization",
+        "C": "Add the partner as a workspace Member",
+        "D": "Share that single report with item-level sharing"
+      },
+      "correct": "D",
+      "explanation": "Item-level sharing overcomes the all-or-nothing limit of workspace roles. A workspace role would expose every item."
+    }
+  },
+  {
+    "id": "9659da9f-c8a0-535a-bdd8-67337b8b6a6f",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-2",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A workspace is on an F64 Fabric capacity, and you publish an app to users who have no Pro or PPU license. What can they do?",
+      "options": {
+        "A": "View the app content, but not copy reports or create reports from the underlying semantic models",
+        "B": "Nothing; every app user needs a Pro license",
+        "C": "View, copy, and build new reports on the semantic models",
+        "D": "Edit the app's content in the workspace"
+      },
+      "correct": "A",
+      "explanation": "On Premium or F64-and-higher capacity, free users can view app content. Outside that capacity, every app user needs Pro or PPU."
+    }
+  },
+  {
+    "id": "1d0a723a-b0a6-55ba-9f05-2b753c84a32e",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Choose a content distribution method",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "choose-a-content-distribution-method",
+      "level-2",
+      "order:20",
+      "module:choose-content-distribution-method",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Two teams each need their own targeted app from the same workspace. One app includes a Fabric notebook and a real-time dashboard, and changes should reach consumers as soon as you save. What should you use?",
+      "options": {
+        "A": "A workspace app with two audiences",
+        "B": "Subscriptions for each team",
+        "C": "Org apps",
+        "D": "Item-level sharing of each item"
+      },
+      "correct": "C",
+      "explanation": "A workspace can have several org apps, they can include Fabric notebooks and real-time dashboards, and saved changes reach consumers immediately."
+    }
+  },
+  {
+    "id": "c77b5659-b992-5260-b63e-cdfcefa8d3f2",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do you add a visual to a dashboard?",
+      "options": {
+        "A": "Create the dashboard in Power BI Desktop and publish it",
+        "B": "Export the visual as an image and upload it",
+        "C": "Copy the visual's DAX query into the dashboard",
+        "D": "In the Power BI service, select the Pin visual icon in the visual's header"
+      },
+      "correct": "D",
+      "explanation": "You can pin to a new or existing dashboard, then resize and move the tile. Dashboards are created in the service, not in Power BI Desktop."
+    }
+  },
+  {
+    "id": "d2b71afd-f103-5e94-9a5b-2e21ff3b05fc",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You change a visual in a report and republish it to the service. What happens to the dashboard tile pinned from it?",
+      "options": {
+        "A": "The tile reflects the changes",
+        "B": "The tile is removed from the dashboard",
+        "C": "The tile keeps showing the old version until you pin it again",
+        "D": "The tile turns into a static image"
+      },
+      "correct": "A",
+      "explanation": "A pinned visual stays connected to its report, so changes you republish show up on the dashboard."
+    }
+  },
+  {
+    "id": "dfe5598a-f0b9-55c7-870a-1f5f29e1aecc",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "On which visuals can you set data alerts?",
+      "options": {
+        "A": "Tables and matrices",
+        "B": "KPI visuals, gauges, and cards",
+        "C": "Maps and scatter charts",
+        "D": "Slicers and buttons"
+      },
+      "correct": "B",
+      "explanation": "Alerts notify you when a data point is above or below a threshold you set. They're only available in the Power BI service."
+    }
+  },
+  {
+    "id": "0f8db37f-31b0-5c92-8800-4490338d7e7a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Where are data alerts delivered?",
+      "options": {
+        "A": "Only to the dashboard owner's email",
+        "B": "As a pop-up in Power BI Desktop",
+        "C": "To the Notification Center in Power BI, and optionally by email",
+        "D": "To the workspace's activity log only"
+      },
+      "correct": "C",
+      "explanation": "You also choose how frequently alerts are sent, and can turn an alert on or off with its toggle."
+    }
+  },
+  {
+    "id": "4a7f1fea-630b-5189-a7d1-6293f4cd4349",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which feature is the recommended way to explore dashboard data with natural language now that Q&A is being retired?",
+      "options": {
+        "A": "Copilot for Power BI",
+        "B": "Quick insights",
+        "C": "Smart narrative",
+        "D": "Analyze in Excel"
+      },
+      "correct": "A",
+      "explanation": "Q&A is being retired in December 2026, and Copilot gives a more advanced, integrated natural language experience. Open it from Copilot in the left navigation bar."
+    }
+  },
+  {
+    "id": "90f55d76-a9e7-582a-a445-c8c4940ebc0a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You open the Copilot pane while viewing a report. What can Copilot do?",
+      "options": {
+        "A": "Only change the report theme",
+        "B": "Only translate the report into other languages",
+        "C": "Only refresh the semantic model",
+        "D": "Summarize report pages, answer data questions, and generate visualizations"
+      },
+      "correct": "D",
+      "explanation": "Copilot uses the report and semantic model as context, and can even calculate new values with DAX."
+    }
+  },
+  {
+    "id": "cf48f56c-4337-5523-8b2f-4408698c5b13",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which data does Quick insights work with?",
+      "options": {
+        "A": "Only DirectQuery data",
+        "B": "Only data imported into Power BI",
+        "C": "Only data from streaming semantic models",
+        "D": "Any data, including DirectQuery and live connections"
+      },
+      "correct": "B",
+      "explanation": "Quick insights doesn't work with DirectQuery, and it's available in the Power BI service only."
+    }
+  },
+  {
+    "id": "8ccacc71-17f9-53f4-9e2f-deb06b53574a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How many insight cards can the Quick Insights page show?",
+      "options": {
+        "A": "Up to 8",
+        "B": "Up to 16",
+        "C": "Up to 32",
+        "D": "Up to 64"
+      },
+      "correct": "C",
+      "explanation": "Each card has a chart or graph plus a short description, and you can pin any card to a dashboard."
+    }
+  },
+  {
+    "id": "e686420c-d848-5458-b57f-a791041ab8dc",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You open an insight card in Focus mode and select Get insights. What happens?",
+      "options": {
+        "A": "Power BI runs scoped insights on that card so you can drill into the data",
+        "B": "Power BI pins the card to a new dashboard",
+        "C": "Power BI exports the card to PowerPoint",
+        "D": "Power BI deletes the card from the page"
+      },
+      "correct": "A",
+      "explanation": "In Focus mode you can also filter the visual, pin it, or exit back to the insights canvas."
+    }
+  },
+  {
+    "id": "aa802b86-80f3-5f54-be9c-ca12b8aa6743",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "What is the default dashboard theme?",
+      "options": {
+        "A": "Dark",
+        "B": "Color-blind friendly",
+        "C": "Light",
+        "D": "Custom"
+      },
+      "correct": "C",
+      "explanation": "The other options are Dark, Color-blind friendly, and Custom. You can also upload or download a JSON theme."
+    }
+  },
+  {
+    "id": "69b178df-06c9-50c4-b166-3b2d2a554234",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do you pin an entire report page to a dashboard?",
+      "options": {
+        "A": "Pin each visual one at a time, then group them",
+        "B": "Select Pin visual on the page's background",
+        "C": "Export the page to PDF and upload it",
+        "D": "Select the ellipsis on the report's navigation bar, then Pin to a dashboard and Pin live"
+      },
+      "correct": "D",
+      "explanation": "The page appears as one tile, so there are no reformatting options. Pinning individual tiles is still recommended first."
+    }
+  },
+  {
+    "id": "1231e9c4-3bc8-53c7-bf73-04677c4af984",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do you optimize a dashboard for phones in the Power BI service?",
+      "options": {
+        "A": "Install the Power BI Mobile app and drag tiles there",
+        "B": "Select the Edit dropdown, then Mobile layout, and choose which tiles to show",
+        "C": "Apply the Color-blind friendly theme",
+        "D": "Pin a live report page"
+      },
+      "correct": "B",
+      "explanation": "You can resize and reorder tiles, then switch back with Web layout. In Power BI Desktop, View > Mobile Layout sets a report's mobile view."
+    }
+  },
+  {
+    "id": "53eacd2d-1871-59e8-b1f9-4275ce3d7027",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? A dashboard can show tiles pinned from reports that use different semantic models.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Pinning visuals from different semantic models is one of the biggest benefits of a dashboard. A report is typically based on a single semantic model."
+    }
+  },
+  {
+    "id": "1620ba45-5c01-5533-8768-bc69900e7dfb",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? Only the owner of a dashboard can set data alerts on its tiles.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Data alerts are available to all consumers to configure for themselves."
+    }
+  },
+  {
+    "id": "1d0d377d-2f86-57f6-b17e-5d29021098e7",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? When you pin a live report page to a dashboard, its slicers and filters still work.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "A live page keeps its slicers and filters, shows the same data as the report, and reflects report changes when the page is refreshed."
+    }
+  },
+  {
+    "id": "b06c0ad9-3796-5535-85cb-8ce028b1555c",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-1",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? You can run Quick insights on a semantic model in Power BI Desktop. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Quick insights is available only in the Power BI service, from More options next to the semantic model in a workspace."
+    }
+  },
+  {
+    "id": "a0342138-0906-505c-a7dc-bfde743b2687",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-2",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A store manager wants an email whenever inventory on a card tile drops under 500 units. What should they do?",
+      "options": {
+        "A": "Subscribe to the report",
+        "B": "Pin a live report page to the dashboard",
+        "C": "Open Manage Alerts on the tile, add an alert rule with a Below threshold of 500, and turn on email",
+        "D": "Run Quick insights on the semantic model"
+      },
+      "correct": "C",
+      "explanation": "Alerts work on cards, gauges, and KPI visuals. A subscription sends snapshots on a schedule, not when a value crosses a threshold."
+    }
+  },
+  {
+    "id": "1f3ddc14-a4cd-5039-b448-5f8938e92b33",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-2",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You want a chart that shows total sales by region for last quarter on your dashboard, without searching through reports to find it. What is the fastest approach?",
+      "options": {
+        "A": "Ask Copilot for Power BI, then pin the visualization it returns",
+        "B": "Build a new report in Power BI Desktop and publish it",
+        "C": "Apply a custom dashboard theme",
+        "D": "Set up a data alert"
+      },
+      "correct": "A",
+      "explanation": "Copilot answers the question with a visual that you can pin to a new or existing dashboard in seconds."
+    }
+  },
+  {
+    "id": "053c1c4f-59c7-521b-9222-a6ad693ecf20",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-2",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Some dashboard consumers have color blindness, and every tile should look consistent. What should you do?",
+      "options": {
+        "A": "Set the tile opacity to zero",
+        "B": "Pin a live report page",
+        "C": "Switch to the mobile layout",
+        "D": "Apply the Color-blind friendly dashboard theme"
+      },
+      "correct": "D",
+      "explanation": "Dashboard themes make all tiles uniform. Select it from Edit > Dashboard theme."
+    }
+  },
+  {
+    "id": "68e66db8-b24e-576e-8604-487724a1d6ae",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Create dashboards in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "create-dashboards-in-power-bi",
+      "level-2",
+      "order:21",
+      "module:create-dashboards-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A team wants every visual on a report page on their dashboard, with the page's slicers and filters still working and report changes showing on refresh. What should you do?",
+      "options": {
+        "A": "Pin each visual as a separate tile",
+        "B": "Pin the report page with Pin live",
+        "C": "Take a screenshot and add it as an image tile",
+        "D": "Use Quick insights to recreate the visuals"
+      },
+      "correct": "B",
+      "explanation": "Pinning a live page brings all its visuals at once, keeps slicers and filters working, and reflects report changes. Separate tiles don't carry slicers along."
+    }
+  },
+  {
+    "id": "4ca141de-a25a-5485-9d2d-603f92523a86",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How does static row-level security (RLS) differ from dynamic RLS?",
+      "options": {
+        "A": "Static RLS works only in Power BI Desktop",
+        "B": "Static RLS uses a fixed value in the DAX filter, while dynamic RLS uses a DAX function",
+        "C": "Static RLS filters columns, while dynamic RLS filters tables",
+        "D": "Static RLS doesn't need roles"
+      },
+      "correct": "B",
+      "explanation": "For example, [Department] = \"Game\" is static. Adding a department means creating a new role with a new value."
+    }
+  },
+  {
+    "id": "c7a03ad9-ac54-51db-85c5-a0fb361aaeaa",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A data model has no roles. What can users with permission to query it see?",
+      "options": {
+        "A": "All the model data",
+        "B": "No data at all",
+        "C": "Only the data in dimension tables",
+        "D": "Only the data they loaded themselves"
+      },
+      "correct": "A",
+      "explanation": "A model has no roles by default, so anyone who can query it sees everything until you add roles."
+    }
+  },
+  {
+    "id": "1e310fa8-e58a-5736-84c2-c1102fed1adc",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "You define a role that has no rules. What do its members see?",
+      "options": {
+        "A": "No rows in any table",
+        "B": "Only the rows they created",
+        "C": "Only the first table in the model",
+        "D": "All rows of all model tables, which suits an admin user"
+      },
+      "correct": "D",
+      "explanation": "A role without rules gives full access."
+    }
+  },
+  {
+    "id": "9fdb4691-107b-51dc-a8ad-74fbf528188c",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Where do you create RLS roles in Power BI Desktop?",
+      "options": {
+        "A": "Home > Transform data",
+        "B": "View > Selection pane",
+        "C": "Modeling > Manage Roles",
+        "D": "File > Options and settings"
+      },
+      "correct": "C",
+      "explanation": "Select New, name the role, choose a table, and define the filter. Use Switch to DAX editor for complex expressions such as userprincipalname()."
+    }
+  },
+  {
+    "id": "b21ff278-da6f-5e60-ae94-76568f3b927e",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "How do you check in Power BI Desktop that an RLS role filters the data correctly?",
+      "options": {
+        "A": "Publish the report and ask a colleague to sign in",
+        "B": "Select Modeling > View as Roles, then choose the role",
+        "C": "Open Performance Analyzer",
+        "D": "Refresh the semantic model"
+      },
+      "correct": "B",
+      "explanation": "The report renders as if you were a member of the role. Choose None to remove the filter. In the service, use Test as role."
+    }
+  },
+  {
+    "id": "37b0dc95-a84f-531b-ba10-86f71d6d31f2",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which group type can't be added to an RLS role?",
+      "options": {
+        "A": "Distribution groups",
+        "B": "Mail-enabled groups",
+        "C": "Microsoft Entra security groups",
+        "D": "Microsoft 365 groups"
+      },
+      "correct": "D",
+      "explanation": "You can add distribution groups, mail-enabled groups, and Microsoft Entra security groups. Mapping roles to security groups means fewer mappings to maintain."
+    }
+  },
+  {
+    "id": "b6d98e81-4815-5383-9bc9-fc72c0984057",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which DAX function always returns the signed-in user in user principal name (UPN) format?",
+      "options": {
+        "A": "USERPRINCIPALNAME",
+        "B": "USERNAME",
+        "C": "CUSTOMDATA",
+        "D": "USEROBJECTID"
+      },
+      "correct": "A",
+      "explanation": "It returns the UPN in both Power BI Desktop and the service, which makes it a reliable choice for dynamic RLS."
+    }
+  },
+  {
+    "id": "740f462e-cbd8-56da-8fda-d113f44a14a5",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "In Power BI Desktop, what format does the USERNAME function return?",
+      "options": {
+        "A": "The user's display name",
+        "B": "The user's UPN, such as username@adventureworks.com",
+        "C": "DOMAIN\\username",
+        "D": "The user's object ID"
+      },
+      "correct": "C",
+      "explanation": "In the Power BI service, USERNAME returns the UPN instead, which is why USERPRINCIPALNAME is often preferred."
+    }
+  },
+  {
+    "id": "078266cf-444e-5a6b-b7a7-a3efe094b40e",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "When is the CUSTOMDATA function used?",
+      "options": {
+        "A": "To read the user's email address in the Power BI service",
+        "B": "To read a custom string that an embedding application passes in Power BI Embedded scenarios",
+        "C": "To filter by the user's workspace role",
+        "D": "To return the user's security group"
+      },
+      "correct": "B",
+      "explanation": "The application passes the string through the EffectiveIdentity object when it generates an embed token."
+    }
+  },
+  {
+    "id": "93976934-3f26-5b73-8966-9eaea9d9dd80",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Which permissions can object-level security (OLS) set on a table or column?",
+      "options": {
+        "A": "None or Read",
+        "B": "Read or Write",
+        "C": "Hide or Show",
+        "D": "Allow or Deny Export"
+      },
+      "correct": "A",
+      "explanation": "With None, the role's users can't access the object. When you restrict specific columns, make sure the table itself isn't set to None."
+    }
+  },
+  {
+    "id": "f03acdda-3c7a-5e96-b3cf-66b8d57aee88",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Power BI Desktop's graphical interface can't add OLS rules to a role. Which Power BI Desktop feature can?",
+      "options": {
+        "A": "Manage Roles",
+        "B": "Performance Analyzer",
+        "C": "TMDL view",
+        "D": "Power Query Editor"
+      },
+      "correct": "C",
+      "explanation": "TMDL view is a preview feature you turn on in Preview features. It lets you script roles with Tabular Model Definition Language, for example columnPermission Salary = none, and apply the script to the model."
+    }
+  },
+  {
+    "id": "0eec0c9e-6e28-5110-83b6-6dcbbac3616a",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "A report visual queries a column that OLS restricts for the current user. What does the user see?",
+      "options": {
+        "A": "The column with blank values",
+        "B": "The column with masked values, such as asterisks",
+        "C": "The report without that visual, and no message",
+        "D": "An error message saying the object doesn't exist"
+      },
+      "correct": "D",
+      "explanation": "To the user it can look like the report is broken, so separate models or reports may serve different audiences better."
+    }
+  },
+  {
+    "id": "324aa412-d0d9-5bef-ba84-2b97dfd2f4c7",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? RLS applies to users who have the Contributor role in the workspace.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "RLS applies only to Viewers. Admins, Members, and Contributors have edit permissions on the semantic model, so RLS doesn't apply to them. OLS behaves the same way."
+    }
+  },
+  {
+    "id": "d55ca96f-e368-5722-8d9b-5265423ae155",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? You can't secure a measure, but a measure that references secured objects is automatically restricted.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "Measures can't be secured directly, but one that references a secured table or column is restricted automatically."
+    }
+  },
+  {
+    "id": "e3e4e82c-2bb3-5d4a-98e2-e00264cf2f88",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? You can use Test as role to check data permissions for a DirectQuery model that has SSO enabled.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "B",
+      "explanation": "Test as role doesn't work for DirectQuery models with SSO enabled. Sign in as a real user with the Viewer role and open the report instead."
+    }
+  },
+  {
+    "id": "d5f7704a-9ba4-5843-af7c-a7b2975ca141",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 1,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-1",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "True or false? You can define and manage RLS roles for imported semantic models directly in the Power BI service, without Power BI Desktop. ---",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct": "A",
+      "explanation": "The Desktop-first workflow is recommended, but roles for imported models can also be managed in the service."
+    }
+  },
+  {
+    "id": "1fc46ae5-bda7-5f28-85cd-7bcd69d4481f",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-2",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Salespeople should see only their own sales. People join, leave, and change regions often, and the Employees table stores each person's email address. How should you set up RLS?",
+      "options": {
+        "A": "Create one role per salesperson with a fixed name in each filter",
+        "B": "Create one role with a filter that compares the Employees table's email column to USERPRINCIPALNAME()",
+        "C": "Create a separate report for each salesperson",
+        "D": "Hide the Sales table from report consumers"
+      },
+      "correct": "B",
+      "explanation": "Dynamic RLS is data-driven, so changes to the Employees table just work. Static roles would need updating and republishing every time."
+    }
+  },
+  {
+    "id": "6b8a6917-ff82-5e80-bafc-d80899c2ae2b",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-2",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "An Azure SQL Database in the same tenant as Power BI already enforces RLS. You build a DirectQuery model on it. How do you make reports honor the database's security?",
+      "options": {
+        "A": "Recreate every database rule as a Power BI role",
+        "B": "Switch the model to Import mode",
+        "C": "Add every user to the workspace as a Member",
+        "D": "Publish the model without roles, and enable SSO when you set the data source credentials in the service"
+      },
+      "correct": "D",
+      "explanation": "Power BI then passes each consumer's identity to the database, which enforces its own RLS."
+    }
+  },
+  {
+    "id": "67d13be8-d693-57d8-b4c2-d1eaa33619f4",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-2",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "General report consumers can see employee names and contact details, but only senior HR staff may see salaries. What should you do?",
+      "options": {
+        "A": "Use OLS so that a role for general consumers sets the Salary column's permission to None",
+        "B": "Use static RLS with a filter on the Salary column",
+        "C": "Hide the Salary column in Model view",
+        "D": "Apply a sensitivity label to the report"
+      },
+      "correct": "A",
+      "explanation": "OLS restricts access to columns and their metadata. Hiding a column in Model view doesn't secure it, and RLS filters rows, not columns."
+    }
+  },
+  {
+    "id": "b74b0b82-da1b-57d0-b6dc-ef4eca9bb7f7",
+    "type": "mcq",
+    "domain": "manage-secure",
+    "topic": "Secure data access in Power BI",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "manage-secure",
+      "secure-data-access-in-power-bi",
+      "level-2",
+      "order:22",
+      "module:row-level-security-power-bi",
+      "path:lp5",
+      "primary-path:lp5"
+    ],
+    "content": {
+      "question": "Tables A and B are related, and so are tables B and C. You want to secure table B with OLS. What happens?",
+      "options": {
+        "A": "Queries on table A still reach table C through table B",
+        "B": "Power BI secures table B and removes table C",
+        "C": "You can't secure table B because it breaks the relationship chain; you could add a separate relationship between tables A and C",
+        "D": "OLS converts the relationships to many-to-many"
+      },
+      "correct": "C",
+      "explanation": "If table B were secured, a query on table A couldn't pass through it to table C."
     }
   },
   {
