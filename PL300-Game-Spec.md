@@ -459,10 +459,11 @@ Target is **200 MCQ items**, weighted to the exam's domain weights
 | **Total** | | **200** |
 
 Current state — the PL-300 database holds **no questions yet**.
-`supabase/seed/content/mcq.json` and `bank/knowledge/` still contain the
-DP-700 material inherited from the port; it uses retired domain slugs and
-cannot be seeded into the PL-300 database. Both are replaced as PL-300 module
-quizzes are written. Launch needs roughly 30–50 items; the spaced-repetition
+`bank/knowledge/` is empty and ready for PL-300 module quizzes; the DP-700
+quiz files were moved to `bank/archive-dp700/`, which the importer ignores.
+`supabase/seed/content/mcq.json` still holds the DP-700 items until the first
+PL-300 import overwrites it; they use retired domain slugs and cannot be
+seeded into the PL-300 database. Launch needs roughly 30–50 items; the spaced-repetition
 loop feels rich from about 150.
 
 Content is sourced from the official Microsoft Learn PL-300 study guide and
@@ -509,7 +510,7 @@ Feature-level specs live under `specs/`.
 
 - [x] Port taxonomy, branding, and storage namespace to PL-300
 - [x] Provision Supabase (`PL-300`) and Vercel (`azure-pl-300`)
-- [ ] Replace the importer's DP-700 module map with the PL-300 Learn modules
+- [x] Replace the importer's DP-700 module map with the 23 PL-300 Learn modules
 - [ ] Write PL-300 module quizzes and seed the first 30–50 items
 - [ ] Grow the bank toward the 200-item target, all four domains covered
 - [ ] Decide whether to enable Code Review with DAX and M

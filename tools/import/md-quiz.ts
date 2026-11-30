@@ -3,13 +3,24 @@
  *
  * Source format (one file per Microsoft Learn module):
  *
- *   # DP-700 Practice Quiz — <module title>
+ *   # PL-300 Practice Quiz — <module title>
  *   Source module: <learn.microsoft.com URL>
- *   DP-700 domains: **<Domain>** (hint) | **<Domain>** (hint)
+ *   PL-300 domains: **<Domain>** (hint) | **<Domain>** (hint)
+ *
+ * The exam code in both header lines is matched generically (`[A-Z]{2,3}-\d{3}`),
+ * so a fork for another exam needs no change here. Domain prose must match
+ * DOMAIN_PROSE below; the first bold domain is the domain for every item in
+ * the file.
  *
  *   ## Section A — Multiple Choice
  *   **1.** <question>
- *   A. <option>  B. <option>  C. <option>  D. <option>
+ *   A. <option>
+ *   B. <option>
+ *   C. <option>
+ *   D. <option>
+ *
+ *   (Each option on its own line, starting "A. " to "D. " — options on one
+ *   shared line are not recognised and the question is skipped.)
  *
  *   ## Section B — True / False
  *   **11.** <statement> **(True/False)**
@@ -62,12 +73,15 @@ const DOMAIN_PROSE: ReadonlyArray<[RegExp, Domain]> = [
  *
  * A module usually belongs to several learning paths, so `paths` lists them
  * all (they become tags) and `primaryPath` is the one it is filed under in the
- * UI. The primary is the path the module was *studied* in — the one that
- * explains its `order:` number — so that grouping the picker by path
- * reproduces the sequence the quiz files were written in. Modules 1-4 were
- * worked through as lp3 and 5-11 as lp2, which is why the eventhouse module
- * is filed under lp3 rather than the more obvious lp4, and the introduction
- * under lp2 rather than lp1. Path ids match exams.config.json → learningPaths.
+ * UI. The primary is the path the module is *studied* in — the one that
+ * explains its `order:` number — so grouping the picker by path reproduces
+ * the study sequence. The order follows the five PL-300 learning paths
+ * (lp1 → lp5); a module that appears in two paths is filed under the first
+ * one reached. Path ids match exams.config.json → learningPaths.
+ *
+ * Name each quiz file `<order>-PL-300_<Module-Name>_Quiz.md` using the
+ * `study order` noted beside its entry. New idStems are `PL-300_<slug>` —
+ * independent of the filename, so a quiz file can be renamed freely.
  */
 interface ModuleInfo {
   title: string;
@@ -90,136 +104,148 @@ interface ModuleInfo {
 }
 
 const MODULES: Record<string, ModuleInfo> = {
-  'use-dataflow-gen-2-fabric': {
-    title: 'Ingest Data with Dataflows Gen2 in Microsoft Fabric',
-    paths: ['lp2', 'lp3'],
-    primaryPath: 'lp3',
-    idStem: '1-DP-700_Dataflows-Gen2_Quiz',
+  // lp1 — Get started with Microsoft data analytics
+  'data-analytics-microsoft': {
+    title: 'Discover data analysis',
+    paths: ['lp1'],
+    primaryPath: 'lp1',
+    idStem: 'PL-300_data-analytics-microsoft', // study order 1
   },
-  'use-data-factory-pipelines-fabric': {
-    title: 'Orchestrate processes and data movement with Microsoft Fabric',
-    paths: ['lp2', 'lp3'],
-    primaryPath: 'lp3',
-    idStem: '2-DP-700_Orchestrate-Pipelines_Quiz',
-  },
-  'use-apache-spark-work-files-lakehouse': {
-    title: 'Use Apache Spark in Microsoft Fabric',
-    paths: ['lp2', 'lp3'],
-    primaryPath: 'lp3',
-    idStem: '3-DP-700_Apache-Spark_Quiz',
-  },
-  'query-data-kql-database-microsoft-fabric': {
-    title: 'Work with real-time data in an Eventhouse in Microsoft Fabric',
-    paths: ['lp3', 'lp4'],
-    primaryPath: 'lp3',
-    idStem: '4-DP-700_Eventhouse-KQL_Quiz',
+  'get-started-with-power-bi': {
+    title: 'Get started building with Power BI',
+    paths: ['lp1'],
+    primaryPath: 'lp1',
+    idStem: 'PL-300_get-started-with-power-bi', // study order 2
   },
   'introduction-end-analytics-use-microsoft-fabric': {
     title: 'Introduction to end-to-end analytics using Microsoft Fabric',
-    paths: ['lp1', 'lp2', 'lp5'],
-    primaryPath: 'lp2',
-    idStem: '5-DP-700_Intro-End-to-End-Analytics_Quiz',
+    paths: ['lp1'],
+    primaryPath: 'lp1',
+    idStem: 'PL-300_introduction-end-analytics-use-microsoft-fabric', // study order 3
   },
-  'get-started-lakehouses': {
-    title: 'Get started with lakehouses in Microsoft Fabric',
-    paths: ['lp1', 'lp2'],
-    primaryPath: 'lp2',
-    idStem: '6-DP-700_Lakehouse-Basics_Quiz',
+  'power-bi-copilot': {
+    title: 'Get started with Copilot in Power BI',
+    paths: ['lp1'],
+    primaryPath: 'lp1',
+    idStem: 'PL-300_power-bi-copilot', // study order 4
   },
-  'work-delta-lake-tables-fabric': {
-    title: 'Work with Delta Lake tables in Microsoft Fabric',
+  // lp2 — Prepare data for analysis with Power BI
+  'get-data': {
+    title: 'Get data in Power BI',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: '8-DP-700_Delta-Lake-Tables_Quiz',
+    idStem: 'PL-300_get-data', // study order 5
   },
-  'describe-medallion-architecture': {
-    title: 'Organize a Fabric lakehouse using medallion architecture design',
+  'clean-data-power-bi': {
+    title: 'Clean, transform, and load data in Power BI',
     paths: ['lp2'],
     primaryPath: 'lp2',
-    idStem: '11-DP-700_Medallion-Architecture_Quiz',
+    idStem: 'PL-300_clean-data-power-bi', // study order 6
   },
-  'get-started-kusto-fabric': {
-    title: 'Get started with Real-Time Intelligence in Microsoft Fabric',
-    paths: ['lp1', 'lp3', 'lp4'],
-    primaryPath: 'lp4',
-    idStem: '12-DP-700_Real-Time-Intelligence_Quiz',
+  'choose-power-bi-model-framework': {
+    title: 'Choose a Power BI model framework',
+    paths: ['lp2'],
+    primaryPath: 'lp2',
+    idStem: 'PL-300_choose-power-bi-model-framework', // study order 7
   },
-  'explore-event-streams-microsoft-fabric': {
-    title: 'Use real-time eventstreams in Microsoft Fabric',
+  // lp3 — Model data with Power BI
+  'configure-semantic-model-power-bi': {
+    title: 'Configure a semantic model',
+    paths: ['lp3'],
+    primaryPath: 'lp3',
+    idStem: 'PL-300_configure-semantic-model-power-bi', // study order 8
+  },
+  'dax-power-bi-write-formulas': {
+    title: 'Write DAX formulas for semantic models',
+    paths: ['lp3'],
+    primaryPath: 'lp3',
+    idStem: 'PL-300_dax-power-bi-write-formulas', // study order 9
+  },
+  'dax-power-bi-create-calculations': {
+    title: 'Create DAX calculations in semantic models',
+    paths: ['lp3'],
+    primaryPath: 'lp3',
+    idStem: 'PL-300_dax-power-bi-create-calculations', // study order 10
+  },
+  'dax-power-bi-time-intelligence': {
+    title: 'Use DAX time intelligence functions in semantic models',
+    paths: ['lp3'],
+    primaryPath: 'lp3',
+    idStem: 'PL-300_dax-power-bi-time-intelligence', // study order 11
+  },
+  'power-bi-visual-calculations': {
+    title: 'Create visual calculations in Power BI Desktop',
     paths: ['lp3', 'lp4'],
-    primaryPath: 'lp4',
-    idStem: '13-DP-700_Eventstream_Quiz',
+    primaryPath: 'lp3',
+    idStem: 'PL-300_power-bi-visual-calculations', // study order 12
   },
-  'create-real-time-dashboards-microsoft-fabric': {
-    title: 'Create Real-Time Dashboards with Microsoft Fabric',
+  'optimize-model-power-bi': {
+    title: 'Optimize a model for performance in Power BI',
+    paths: ['lp3'],
+    primaryPath: 'lp3',
+    idStem: 'PL-300_optimize-model-power-bi', // study order 13
+  },
+  // lp4 — Build Power BI visuals and reports
+  'power-bi-effective-requirements': {
+    title: 'Scope report design requirements',
     paths: ['lp4'],
     primaryPath: 'lp4',
-    idStem: '15-DP-700_Real-Time-Dashboards_Quiz',
+    idStem: 'PL-300_power-bi-effective-requirements', // study order 14
   },
-  // Activator is an RTI capability but Learn files it in none of lp1-lp4, so
-  // it gets no path tags — see the primaryPath note on ModuleInfo.
-  'use-fabric-activator': {
-    title: 'Use Activator in Microsoft Fabric',
-    paths: [],
-    idStem: '16-DP-700_Activator_Quiz',
+  'power-bi-effective-reports': {
+    title: 'Design Power BI reports',
+    paths: ['lp4'],
+    primaryPath: 'lp4',
+    idStem: 'PL-300_power-bi-effective-reports', // study order 15
   },
-  'monitor-fabric-items': {
-    title: 'Monitor activities in Microsoft Fabric',
-    paths: ['lp6'],
-    primaryPath: 'lp6',
-    idStem: '24-DP-700_Monitoring-Hub_Quiz',
+  'power-bi-effective-filters': {
+    title: 'Configure Power BI report filters',
+    paths: ['lp4'],
+    primaryPath: 'lp4',
+    idStem: 'PL-300_power-bi-effective-filters', // study order 16
   },
-  'get-started-data-warehouse': {
-    title: 'Get started with data warehouses in Microsoft Fabric',
-    paths: ['lp1', 'lp5'],
-    primaryPath: 'lp5',
-    idStem: '17-DP-700_Data-Warehouse-Basics_Quiz',
+  'power-bi-effective-user-experience': {
+    title: 'Enhance Power BI report designs for the user experience',
+    paths: ['lp4'],
+    primaryPath: 'lp4',
+    idStem: 'PL-300_power-bi-effective-user-experience', // study order 17
   },
-  'load-data-into-microsoft-fabric-data-warehouse': {
-    title: 'Load data into a Microsoft Fabric data warehouse',
+  'perform-analytics-power-bi': {
+    title: 'Perform analytics in Power BI',
+    paths: ['lp4'],
+    primaryPath: 'lp4',
+    idStem: 'PL-300_perform-analytics-power-bi', // study order 18
+  },
+  // lp5 — Manage and secure Power BI
+  'manage-workspaces-power-bi-service': {
+    title: 'Manage workspaces in Power BI service',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: '18-DP-700_Load-Data-Warehouse_Quiz',
+    idStem: 'PL-300_manage-workspaces-power-bi-service', // study order 19
   },
-  'query-data-warehouse-microsoft-fabric': {
-    title: 'Query a data warehouse in Microsoft Fabric',
+  'manage-datasets-power-bi': {
+    title: 'Manage semantic models in Power BI',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: '19-DP-700_Query-Data-Warehouse_Quiz',
+    idStem: 'PL-300_manage-datasets-power-bi', // study order 20
   },
-  'monitor-fabric-data-warehouse': {
-    title: 'Monitor a Microsoft Fabric data warehouse',
+  'choose-content-distribution-method': {
+    title: 'Choose a content distribution method',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: '21-DP-700_Monitor-Data-Warehouse_Quiz',
+    idStem: 'PL-300_choose-content-distribution-method', // study order 21
   },
-  // Also in "Administer and govern Microsoft Fabric", which is not one of ours.
-  'secure-data-warehouse-in-microsoft-fabric': {
-    title: 'Secure a Microsoft Fabric data warehouse',
+  'create-dashboards-power-bi': {
+    title: 'Create dashboards in Power BI',
     paths: ['lp5'],
     primaryPath: 'lp5',
-    idStem: '22-DP-700_Secure-Data-Warehouse_Quiz',
+    idStem: 'PL-300_create-dashboards-power-bi', // study order 22
   },
-  // Studied alongside the warehouse path but not a member of it, and not an
-  // exam objective — so no path tags, like the other standalone modules.
-  'get-started-copilot-fabric-data-warehouse': {
-    title: 'Get started with Copilot in Microsoft Fabric for data warehouses',
-    paths: [],
-    idStem: '20-DP-700_Copilot-Data-Warehouse_Quiz',
-  },
-  // Lifecycle, monitoring and security in "Manage a Microsoft Fabric
-  // environment"; monitor-fabric-items above is the third module of the path.
-  'implement-cicd-in-fabric': {
-    title: 'Implement continuous integration and continuous delivery (CI/CD) in Microsoft Fabric',
-    paths: ['lp6'],
-    primaryPath: 'lp6',
-    idStem: '24-DP-700_CICD_Quiz',
-  },
-  'secure-data-access-in-fabric': {
-    title: 'Secure data access in Microsoft Fabric',
-    paths: ['lp6'],
-    primaryPath: 'lp6',
-    idStem: '26-DP-700_Secure-Data-Access_Quiz',
+  'row-level-security-power-bi': {
+    title: 'Secure data access in Power BI',
+    paths: ['lp5'],
+    primaryPath: 'lp5',
+    idStem: 'PL-300_row-level-security-power-bi', // study order 23
   },
 };
 
@@ -310,9 +336,9 @@ function capped(value: string, limit: number, label: string): string {
 }
 
 function parseDomain(body: string, file: string): Domain {
-  const line = body.match(/^DP-700 domains?:.*$/m)?.[0];
+  const line = body.match(/^[A-Z]{2,3}-\d{3} domains?:.*$/m)?.[0];
   if (!line) {
-    warn(`${file}: no "DP-700 domain(s):" header line; defaulted to model-data`);
+    warn(`${file}: no "PL-300 domain(s):" header line; defaulted to model-data`);
     return 'model-data';
   }
   // Headers may list several domains; the first is the module's primary one.
@@ -389,7 +415,7 @@ function buildItems(file: string, body: string): BankItem[] {
   const stem = file.replace(/\.md$/, '');
   const domain = parseDomain(body, file);
   const headingTitle = plain(body.match(/^#\s+(.+)$/m)?.[1] ?? stem).replace(
-    /^DP-700 Practice Quiz\s*[—–-]\s*/,
+    /^[A-Z]{2,3}-\d{3} Practice Quiz\s*[—–-]\s*/,
     '',
   );
   const sourceUrl = body.match(/^Source module:\s*(\S+)/m)?.[1];
