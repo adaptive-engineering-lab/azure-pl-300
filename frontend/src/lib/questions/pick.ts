@@ -16,6 +16,9 @@ import type { Question } from './types';
  */
 export const MIXED_QUIZ_LENGTH = 20;
 
+/** Length of the "quick study break" option, for any module or the mix. */
+export const QUICK_QUIZ_LENGTH = 5;
+
 export function pickRandom<T extends Question>(
   pool: T[],
   count: number,

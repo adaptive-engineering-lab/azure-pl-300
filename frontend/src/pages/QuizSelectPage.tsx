@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { MIXED_QUIZ_LENGTH } from '../lib/questions/pick';
+import { MIXED_QUIZ_LENGTH, QUICK_QUIZ_LENGTH } from '../lib/questions/pick';
 import { useModules } from '../lib/questions/useModules';
 import { ROUTES } from '../lib/routes';
 import { supabase } from '../lib/supabase';
@@ -37,11 +37,41 @@ export default function QuizSelectPage() {
   const willDeliver =
     poolSize === null ? null : topic === 'all' ? Math.min(poolSize, MIXED_QUIZ_LENGTH) : poolSize;
 
-  function start() {
+  // Only worth offering when it is actually shorter than the full quiz.
+  const showQuick = willDeliver !== null && willDeliver > QUICK_QUIZ_LENGTH;
+
+  function start(limit?: number) {
     const p = new URLSearchParams();
     if (topic !== 'all') p.set('topic', topic);
+    if (limit) p.set('n', String(limit));
     navigate(`${ROUTES.quiz}/session?${p.toString()}`);
   }
+
+  // Shown directly under the selected module so starting does not mean
+  // scrolling past the whole list.
+  const actions = (
+    <div className="flex gap-2">
+      <button
+        type="button"
+        onClick={() => start()}
+        disabled={poolSize === 0}
+        className="flex-1 rounded-md bg-accent px-4 py-3 text-base font-semibold text-accent-fg disabled:opacity-50"
+      >
+        {willDeliver
+          ? `Start quiz (${willDeliver} question${willDeliver === 1 ? '' : 's'})`
+          : 'Start quiz'}
+      </button>
+      {showQuick && (
+        <button
+          type="button"
+          onClick={() => start(QUICK_QUIZ_LENGTH)}
+          className="rounded-md bg-bg px-4 py-3 text-base font-semibold text-fg ring-1 ring-inset ring-fg-muted/40"
+        >
+          Quick {QUICK_QUIZ_LENGTH}
+        </button>
+      )}
+    </div>
+  );
 
   return (
     <section className="mx-auto w-full max-w-2xl">
@@ -68,6 +98,7 @@ export default function QuizSelectPage() {
                 {m.topic} <span className="opacity-70">({m.count})</span>
                 <AttemptCountBadge summary={summaries.get(m.topic)} />
               </Pill>
+              {topic === m.topic && actions}
             </Fragment>
           ))}
           {!modulesLoading && modules.length === 0 && (
@@ -79,6 +110,7 @@ export default function QuizSelectPage() {
             All modules
             <AttemptCountBadge summary={summaries.get(ALL_MODULES_KEY)} />
           </Pill>
+          {topic === 'all' && actions}
         </div>
       </Fieldset>
 
@@ -89,17 +121,6 @@ export default function QuizSelectPage() {
             : `${poolSize} MCQ${poolSize === 1 ? '' : 's'} available in ${topic === 'all' ? 'all modules' : topic}.`}
         </p>
       )}
-
-      <button
-        type="button"
-        onClick={start}
-        disabled={poolSize === 0}
-        className="mt-4 w-full rounded-md bg-accent px-4 py-3 text-base font-semibold text-accent-fg disabled:opacity-50"
-      >
-        {willDeliver
-          ? `Start quiz (${willDeliver} question${willDeliver === 1 ? '' : 's'})`
-          : 'Start quiz'}
-      </button>
     </section>
   );
 }
