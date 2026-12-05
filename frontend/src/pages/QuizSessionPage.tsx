@@ -32,8 +32,12 @@ interface Answer {
 export default function QuizSessionPage() {
   const [params] = useSearchParams();
   const topic = params.get('topic');
-  // A module quiz runs every question in the module, shuffled.
-  const count = topic ? Infinity : MIXED_QUIZ_LENGTH;
+  // A module quiz runs every question in the module, shuffled. `n` (the quick
+  // option on the picker) caps the length; anything but a positive integer is
+  // ignored.
+  const n = Number(params.get('n'));
+  const cap = Number.isInteger(n) && n > 0 ? n : null;
+  const count = cap ?? (topic ? Infinity : MIXED_QUIZ_LENGTH);
 
   const [questions, setQuestions] = useState<McqQuestion[] | null>(null);
   const [error, setError] = useState<string | null>(null);
